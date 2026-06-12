@@ -1,0 +1,11 @@
+@Documentation.md
+
+Read the referenced documentation and extract the key technical achievements, technologies, and structural decisions to create a comprehensive cheat sheet for a CV writer. 
+
+Format the output as a clean Markdown file and use your built-in tools to save it to the current directory as `cv_project_summary.md`. Ensure the file strictly follows this structure:
+
+1. **Executive Summary**: A 2-3 sentence overview of the project's overarching purpose, scope, and problem it solves.
+2. **Core Tech Stack**: A categorized breakdown of the languages, frameworks, libraries, databases, and tools utilized.
+3. **Architecture & Engineering**: Major design patterns, architectural decisions, and complex systems implemented.
+4. **Metrics & Impact**: Any quantifiable data, performance optimizations, scalability limits, or concrete metrics mentioned in the text.
+5. **Drafted CV Bullets**: Generate 4-5 strong, action-verb-led resume bullet points (e.g., "Architected...", "Optimized...", "Implemented...") that highlight the most complex and impressive aspects of the codebase.

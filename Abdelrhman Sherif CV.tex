@@ -1,0 +1,224 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Abdelrhman Sherif Mahmoud} \\ \vspace{4pt}
+    \small Full-Stack AI Engineer \\ \vspace{2pt}
+    \small +201152563361 $|$ \href{mailto:abdurrahman.sherif.24@outlook.com}{\underline{abdurrahman.sherif.24@outlook.com}} $|$ 
+    \href{https://linkedin.com/in/abdurrahman-sherif}{\underline{linkedin.com/in/abdurrahman-sherif}} $|$
+    Cairo, Egypt
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     Lifelong problem-solver obsessed with tech since 2008 and the web since 2021. I blend diversified skills with a creative design background to bridge the UI/UX gap flawlessly. High-potential and driven, I analyze business needs to deliver high-ROI technical solutions that slash costs and maximize profitability.
+    }}
+ \end{itemize}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {6th October University}{Cairo, Egypt}
+      {B.Sc. in Computer Science \& Information Systems (AI Department)}{Expected Graduation: 2027}
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Expertise \& Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Full-Stack Development}{: Django, TypeScript, Python, Next.js, RESTful API Design} \\
+     \textbf{Frontend Technologies}{: React.js, Tailwind CSS, Shadcn/UI, Radix UI, Zustand, Redux, TanStack Query} \\
+     \textbf{Backend \& Data}{: Agentic AI, MongoDB, Database Schema Design, Prompt Engineering (LangChain), RAG} \\
+     \textbf{DevOps \& Tools}{: Git/GitHub, Docker, CI/CD pipelines, Cypress (E2E Testing), Vercel, Keystatic (Headless CMS)} \\
+     \textbf{Core Competencies}{: Software Architecture, UI/UX Principles, Complex Problem-Solving, Agile/Scrum}
+    }}
+ \end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+  {Distributed AI Poll Generator}{May 2026 -- Present}
+  {\href{https://github.com/Solimany04/quiz-generator}{\underline{Faculty of Pharmacy of MUST University}}}{Cairo, Egypt}
+  \resumeItemListStart
+    \resumeItem{\textbf{Tech Stack:} Django, Celery, RESTful APIs, Gemma-4-e2b (4-bit), LM Studio, Redis, PostgreSQL.}
+    \resumeItem{Engineered a continuous Telegram bot for MUST pharmacy students, automating poll generation using a quantized Gemma-4-e2b model via LM Studio to achieve sub-second local inference and strict JSON schemas.}
+    \resumeItem{Architected a distributed BYOC pipeline using Django and Celery, ran continuously and processed over 900 polls and 100k tokens entirely on consumer hardware to completely eliminate expensive cloud computing costs.}
+  \resumeItemListEnd
+
+    \resumeSubheading
+  {Digital Transformation Specialist \& Software Engineer}{Feb 2026 -- Present}
+  {Tbarak Textiles}{Cairo, Egypt}
+  \resumeItemListStart
+    \resumeItem{\textbf{Tech Stack:} TypeScript, Next.js Server Actions, React, Keystatic, Cloudflare, WebGL}
+    \resumeItem{Established and directed a cross-functional marketing and design team to drive digital transformation for a major textile firm, cutting content management costs via Keystatic integration.}
+    \resumeItem{Engineered a hardware-accelerated WebGL particle system and Next.js server-side redirection, securing business communications and slashing total network page payloads by 95\% to under 45 KB.}
+  \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineer Trainee (React Track)}{Oct 2024 -- May 2025}
+      {Digital Egypt Pioneers Initiative (DEPI)}{Cairo, Egypt}
+      \resumeItemListStart
+        \resumeItem{\textbf{TaskLeed Graduation Project:} Engineered a highly seamless global dark mode utilizing React Context API and dynamicCSS custom variables. Prevented unstyled content flashes via synchronous local storage state retrieval.}
+        \resumeItem{\textbf{Team Collaboration:} Cultivated a highly collaborative and friendly project environment using empathic active listening and emotional intelligence, building deep, sustainable trust with cross-functional stakeholders.}
+        \resumeItem{\textbf{End-to-End Development:} Engineered lot of comprehensive React and Node.js applications, mastering advanced state management and building robust REST APIs with MongoDB and Firebase to drive seamless UIs.}      
+      \resumeItemListEnd
+
+\resumeSubheading
+      {Freelance Software Developer}{May 2025}
+      {Independent E-commerce Client}{Remote}
+      \resumeItemListStart
+        \resumeItem{Engineered a responsive e-commerce platform frontend using \textbf{React 19} and \textbf{Vite}, integrating \textbf{Tailwind CSS} and \textbf{Bootstrap 5} for styling, \textbf{React Router v7} for routing, and \textbf{EmailJS} for client-side email integration.}
+        \resumeItem{Designed structured category pages for product browsing and implemented interactive user notification modals via \textbf{SweetAlert2}, ensuring a highly polished, intuitive, and seamless single-page user experience.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Technical Projects}
+    \resumeSubHeadingListStart
+      
+      \resumeProjectHeading
+          {\href{https://link-to-your-project.com}{\underline{\textbf{Notely -- Full-Stack Notes Management System}}} $|$ \emph{React, Next.js, Vercel}}{July 2025 -- Sep 2025}
+          \resumeItemListStart
+            \resumeItem{\textbf{Architecture:} Designed and engineered a robust note-taking application featuring a live WYSIWYG editor and optimized client-side processing for fast data retrieval.}
+            \resumeItem{\textbf{Logic \& Data:} Implemented sophisticated filtering and sorting algorithms (date, priority, keywords) to handle large datasets with high performance.}
+            \resumeItem{\textbf{Deployment:} Managed the end-to-end lifecycle including CI/CD integration and cloud deployment on \textbf{Vercel}.}
+          \resumeItemListEnd
+      
+      \resumeProjectHeading
+          {\textbf{University Project: Artificial Intelligence} $|$ \emph{Python, TensorFlow, Scikit-learn}}{Spring 2026}
+          \resumeItemListStart
+            \resumeItem{Engineered CIFAR-10 image classification models, benchmarking SVM and KNN against CNN architectures.}
+            \resumeItem{Fine-tuned a pre-trained MobileNetV2 deep learning model via transfer learning, reaching a peak test accuracy of 74\% to substantially outperform baseline models across complex, multi-class object categorization tasks.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{University Project: Data Science} $|$ \emph{Python, Pandas, Facebook Prophet}}{Spring 2026}
+          \resumeItemListStart
+            \resumeItem{Analyzed regional hourly energy consumption datasets of over 1.09M records to uncover grid patterns.}
+            \resumeItem{Engineered Facebook Prophet additive regression models for robust long-term demand forecasting, achieving a Mean Absolute Error of 2883 to drive highly data-informed and efficient electrical grid management decisions.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{University Project: Information Retrieval} $|$ \emph{Python, NLTK}}{Spring 2025}
+          \resumeItemListStart
+            \resumeItem{Engineered a custom in-memory inverted index processing the AG News dataset with NLTK normalization.}
+            \resumeItem{Optimized query retrieval speed and drastically reduced cosine similarity latency by caching precomputed vector norms and replacing linear scans with a highly efficient O(1) time complexity hash map lookup architecture.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{University Project: Natural Language Processing} $|$ \emph{HuggingFace, PyTorch, Gradio}}{Spring 2025}
+          \resumeItemListStart
+            \resumeItem{Built a Named Entity Recognition pipeline to precisely classify entities in the CoNLL-2003 dataset.}
+            \resumeItem{Fine-tuned a pre-trained DistilBERT transformer model for optimal named entity capitalization recognition accuracy, and successfully deployed an interactive web demonstration interface utilizing the Gradio Python library.}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
