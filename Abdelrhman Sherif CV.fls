@@ -1,6 +1,6 @@
-PWD d:\Programming\CVs\General
+PWD d:\Programming\CVs\My-CV
 INPUT C:\Users\Abdelrahman\AppData\Local\MiKTeX\miktex\data\le\pdftex\pdflatex.fmt
-INPUT d:\Programming\CVs\General\Abdelrhman Sherif CV.tex
+INPUT d:\Programming\CVs\My-CV\Abdelrhman Sherif CV.tex
 OUTPUT Abdelrhman Sherif CV.log
 INPUT C:\Users\Abdelrahman\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
 INPUT C:\Users\Abdelrahman\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
