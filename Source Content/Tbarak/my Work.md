@@ -10,6 +10,8 @@
 9. Performance optimization
 10. solving the problem of current business constraints (exclusivly working using whatsapp) by Securing whatsapp no. from web scrappers (using NEXTjs Redirection and hiding the no. in the server side) and web crawlers (using cloudflare bot management settings)
 11. clean code architecture and easy documentation for future developers
+12. solved shadcn carousel recalculation onslide problem
+13. 
 
 # Problems
 1. Performance Issues from the designer:
