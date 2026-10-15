@@ -1,11 +1,10 @@
 # Concentrix — Customer Service Agent
 
-- Dates: unknown start – Present
-- Not on the current CV yet.
-- Handles more than one client account.
+- Dates: Jul 2026 – Present (stated 2026-10-15)
+- Handles more than one client account; accounts are English-speaking, retail / e-commerce customers (stated 2026-10-15).
+- On the 2026-10 general remote web developer CV as proof of English communication.
 - Took the role for experience, professional connections, and LinkedIn recommendations before returning to tech.
 - Performing well; good relationships with colleagues, team leader, quality analyst and operations manager. Plans to ask the quality analyst for a recommendation.
 
 ## Missing info
-- Start date, which accounts (industry/language), KPIs (CSAT, AHT, QA scores), any awards, any process/tooling improvements he made.
-- Whether to show it on tech CVs (can demonstrate communication, English, pressure handling).
+- KPIs (CSAT, AHT, QA scores), any awards, any process/tooling improvements he made.

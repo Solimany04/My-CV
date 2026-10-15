@@ -2,7 +2,7 @@
 
 ## 6th of October University — Cairo
 - B.Sc. Computer Science & Information Systems, AI department
-- Status on current CV: "Free time, Finished courses" — meaning unclear (graduated? courses done but graduation pending?). Graduation date and GPA unknown.
+- Status (stated 2026-10-15): all courses finished, graduation pending. Expected graduation date and GPA unknown.
 - University projects (Spring 2025 – Spring 2026): AI image classification, data science forecasting, NLP NER — see `03-projects/`.
 
 ## Digital Egypt Pioneers Initiative (DEPI) — React track

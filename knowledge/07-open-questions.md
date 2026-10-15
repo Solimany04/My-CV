@@ -8,15 +8,17 @@ Tick `[x]` and move the answer into the right module during Sync.
 - [ ] Are you still at Tbarak? Still running the quiz bot?
 
 ## Priority 2 — Fix what's on the CV
-- [ ] University: graduated? graduation date / expected date? GPA? What does "Free time, Finished courses" mean?
-- [ ] Notely: Next.js + WYSIWYG + backend + CI/CD (CV) or React + Vite + localStorage (project summary)? Which is true?
+- [x] University status: courses done, graduation pending (2026-10-15).
+- [ ] University: expected graduation date? GPA?
+- [ ] Notely: he says Next.js full-stack, but the notely-exam repo is React + Vite + mock REST/localStorage. Is there another repo with the Next.js backend? What backend/DB?
 - [ ] Freelance e-commerce: real repo/site link (currently points to the DEPI repo).
 - [ ] Quiz bot: are 1.1K quizzes / 140K tokens the latest numbers? How many students use it?
 - [ ] LangChain, RAG, agentic AI: which project shows each? If none, should they stay on the CV?
 - [ ] Udacity / egFWD front-end track — yours? When? Certificate?
 
 ## Priority 3 — Concentrix
-- [ ] Start date, accounts (industry, language), KPIs, recognition. Put it on tech CVs or not?
+- [x] Start Jul 2026; English-speaking retail/e-commerce accounts; yes, show on CVs (2026-10-15).
+- [ ] KPIs (CSAT, AHT, QA), recognition.
 
 ## Priority 4 — Depth for strong bullets
 - [ ] Tbarak: team size, full-time or contract, business results (leads, traffic, spam drop), Lighthouse before/after.

@@ -25,3 +25,4 @@ Modular, incremental record of everything CV-relevant. Read `../CLAUDE.md` for h
 ## Changelog
 
 - 2026-10-09 — Knowledge base created from the master CV (headline: "Fullstack & Applied AI Engineer") and `Source Content/`. Open-questions queue seeded.
+- 2026-10-15 — Built general remote web developer CV (`applications/2026-10-general-remote-web-developer/`). From his answers: Concentrix start Jul 2026 with English retail/e-commerce accounts; university courses done, graduation pending; Notely conflict narrowed (he says Next.js, repo shows Vite).

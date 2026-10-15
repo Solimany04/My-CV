@@ -1,0 +1,202 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  \textbf{\Huge \scshape Abdelrhman Sherif Mahmoud} \\ \vspace{4pt}
+  \small Full-Stack Web Developer $|$ Open to Remote Work $|$ Eligible for Full-Time Roles $|$ Cairo, Egypt \\ \vspace{2pt}
+  \small +201152563361 $|$ \href{mailto:abdurrahman.sherif.24@outlook.com}{\underline{abdurrahman.sherif.24@outlook.com}} $|$
+  \href{https://linkedin.com/in/abdurrahman-sherif}{\underline{linkedin.com/in/abdurrahman-sherif}} $|$
+  \href{https://github.com/Solimany04}{\underline{github.com/Solimany04}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+          Full-stack web developer building production websites and APIs with React, Next.js, TypeScript, Django and Node.js. I ship secure, fast, low-cost web solutions and work closely with designers and non-technical stakeholders. Fluent in English and comfortable communicating with native English speakers; seeking a full-time remote web development role.
+        }}
+\end{itemize}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+          \textbf{Frontend}{: React, Next.js (App Router), TypeScript, JavaScript, Tailwind CSS, shadcn/ui, Bootstrap, i18n/RTL} \\
+          \textbf{Backend}{: Node.js, Express, Python, Django, Django REST Framework, Celery, RESTful APIs, Zod} \\
+          \textbf{Data \& DevOps}{: PostgreSQL, MongoDB, Redis, Docker, Git/GitHub, Vercel, Cloudflare (Workers, Pages, Turnstile)} \\
+          \textbf{Also}{: Keystatic (headless CMS), Firebase, local LLM integration (LM Studio), UI/UX principles} \\
+          \textbf{Languages}{: Arabic (native), English (fluent -- comfortable working with native English speakers)}
+        }}
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{\href{https://tbarak-nine.vercel.app/}{\underline{Digital Transformation Specialist \& Software Engineer}}}{Feb 2026 -- Present}
+{Tbarak Textiles}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{\textbf{Tech Stack:} TypeScript, Next.js 16, React 19, Keystatic, Tailwind, next-intl, Zod, Redis, Resend, Cloudflare}
+\resumeItem{Built the company's bilingual English/Arabic (RTL) Next.js site with a git-based Keystatic CMS, letting staff edit content with no paid backend or database, while coordinating the designer, SEO and social media team.}
+\resumeItem{Replaced a 3--15 MB hero video with a WebGL particle system under 45 KB at a stable 60+ FPS, and hid the sales WhatsApp number from scrapers using server-side redirects and Cloudflare bot management.}
+\resumeItem{Built a zero-database serverless contact form with a 5-layer defense (request guards, honeypot, Zod validation, Redis rate limiting, Turnstile), dropping malicious traffic before any paid email API call.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Freelance Frontend Developer}{May 2025}
+{Independent E-commerce Client}{Remote}
+\resumeItemListStart
+\resumeItem{Built a responsive React 19 + Vite storefront for a mugs and t-shirts store with product, category and cart pages.}
+\resumeItem{Used React Router v7, Tailwind CSS 4, Bootstrap 5, EmailJS for the contact form and SweetAlert2 modals.}
+\resumeItemListEnd
+
+\resumeSubheading
+{\href{https://github.com/Solimany04/quiz-generator}{\underline{Backend Developer (Volunteer) -- Telegram Quiz Bot}}}{May 2026 -- Present}
+{Faculty of Pharmacy, MUST University}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{\textbf{Tech Stack:} Python, Django REST Framework, Celery, Redis, PostgreSQL, Docker Compose, Telegram Bot API}
+\resumeItem{Built a Django, Celery and Redis backend that converts raw quiz text sent on Telegram into quiz polls.}
+\resumeItem{Designed a bring-your-own-compute setup where machines running a 4-bit Gemma model in LM Studio register and pull jobs, processing 1.1K+ quizzes and 140K+ tokens with zero cloud spend.}
+\resumeItemListEnd
+
+\resumeSubheading
+{\href{https://github.com/MahmoudElhefnawyy/DEPI-Final-Project-Task-Management-System-}{\underline{Software Engineer Trainee (React Track)}}}{Oct 2024 -- May 2025}
+{Digital Egypt Pioneers Initiative (DEPI)}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Completed a full-stack track: React, Node.js, Express, MongoDB/Mongoose REST APIs and Firebase.}
+\resumeItem{Built global dark mode for the team's TaskLeed graduation project using React Context and CSS variables, reading the saved theme synchronously before render to prevent a wrong-theme flash.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Customer Service Agent}{Jul 2026 -- Present}
+{Concentrix}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Support English-speaking customers of retail and e-commerce brands across multiple client accounts.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\href{https://github.com/Solimany04/notely-exam}{\underline{\textbf{Notely -- Notes Management App}}} $|$ \emph{React 19, Vite, Axios, Context API, Vercel}}{Jul 2025 -- Sep 2025}
+\resumeItemListStart
+\resumeItem{Built categories, real-time search, filtering, sorting, a live edit preview and a responsive 1--4 column grid.}
+\resumeItem{Put CRUD behind a service layer, first a mock REST API via Axios, then localStorage, deployed on Vercel.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{6th of October University}{Cairo, Egypt}
+{B.Sc. in Computer Science \& Information Systems (AI Department)}{Coursework completed, graduation pending}
+\resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
