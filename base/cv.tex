@@ -1,0 +1,186 @@
+%-------------------------
+% Base CV for any technical role (full-stack, backend, frontend, AI)
+% Built from Jake Gutierrez's resume template (MIT), same as the master CV.
+% A4 for the European market. Tailor per job in applications/<folder>/cv.tex.
+%-------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\hypersetup{
+  pdftitle={Abdelrhman Sherif Mahmoud - CV},
+  pdfauthor={Abdelrhman Sherif Mahmoud},
+  pdfsubject={Full-Stack Developer},
+  pdfkeywords={Full-Stack Developer, Python, Django, React, Next.js, TypeScript, PostgreSQL, LLM}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% A short underlined link
+\newcommand{\lnk}[2]{\href{#1}{\underline{#2}}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  \textbf{\Huge \scshape Abdelrhman Sherif Mahmoud} \\ \vspace{4pt}
+  \small Full-Stack Developer $|$ Python/Django, React/Next.js, LLM Integration $|$ Cairo, Egypt $|$ Open to Remote \\ \vspace{2pt}
+  \small +201152563361 $|$ \lnk{mailto:abdurrahman.sherif.24@outlook.com}{abdurrahman.sherif.24@outlook.com} $|$
+  \lnk{https://linkedin.com/in/abdurrahman-sherif}{linkedin.com/in/abdurrahman-sherif} $|$
+  \lnk{https://github.com/Solimany04}{github.com/Solimany04}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    Full-stack developer who ships working products end to end: Django and PostgreSQL backends, React and Next.js frontends, and local LLMs on everyday hardware. Builds with AI coding agents under close review, backed by tests and CI. Native Arabic speaker, fluent in English and used to working with native English speakers.
+  }}
+\end{itemize}
+
+%-----------SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Backend}{: Python, Django, Django REST Framework, Channels (WebSockets), PostgreSQL, REST APIs, pytest} \\
+    \textbf{Frontend}{: TypeScript, React 19, Next.js (App Router), Tailwind CSS, shadcn/ui, i18n and RTL, Core Web Vitals} \\
+    \textbf{AI and LLMs}{: Local LLM inference (llama.cpp, LM Studio), quantization, JSON-schema output, prompting, MCP} \\
+    \textbf{DevOps and Tools}{: Git, GitHub Actions, Docker Compose, Cloudflare Pages, Vercel, Playwright, Claude Code}
+  }}
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{\lnk{https://github.com/Solimany04/AI-Platform}{Full-Stack AI Developer (Volunteer)}}{May 2026 -- Present}
+{Telegram Quiz Bot and AI Platform, Faculty of Pharmacy, MUST University}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{\textbf{Tech Stack:} Python, Django, Channels, PostgreSQL, Next.js, TypeScript, llama.cpp, Telegram Bot API}
+\resumeItem{Built a Telegram bot that turns students' raw quiz text into quiz polls using a 4-bit local model on consumer hardware; it has processed 1.1K+ quizzes with zero cloud spend.}
+\resumeItem{Rebuilt it as a general AI task platform: a Django and Next.js web app sends jobs over WebSocket to a paired PC worker that runs a local model (Qwen2.5 3B) and streams each result to Telegram.}
+\resumeItem{Made delivery safe under concurrency with PostgreSQL row locks (each job claimed once, no duplicate polls) within Telegram rate limits; 154 tests, CI on every PR, 19 PRs merged in 6 days.}
+\resumeItemListEnd
+
+\resumeSubheading
+{\lnk{https://tbarak.org}{Digital Transformation Specialist \& Software Engineer}}{Jan 2026 -- Present}
+{Tbarak Textiles (freelance)}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{\textbf{Tech Stack:} TypeScript, Next.js 16, React 19, Keystatic CMS, Tailwind CSS, next-intl, Cloudflare Pages}
+\resumeItem{Built tbarak.org, a bilingual Arabic/English (RTL) Next.js site for a Cairo textile manufacturer, with a git-based CMS for the owner's edits and zero monthly cost on Cloudflare Pages.}
+\resumeItem{Led a performance pass that raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\%, tracing a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs.}
+\resumeItem{Served as the technical voice for a non-technical owner, coordinating the designer and a DevOps engineer.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Digital Transformation Specialist (Founder)}{Oct 2026 -- Present}
+{RAVEN Agency, client eksaudi}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Founded an agency to take a 27-year-old Cairo blanket shop online; launched its bilingual site, \lnk{https://eksaudi.com}{eksaudi.com}.}
+\resumeItem{Ran a partner's multi-tenant CRM (NestJS, React, PostgreSQL) locally, mapped its architecture and merged a demo tenant; wrote the PRD and spec for its mobile inbox and AI chat review.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Customer Service Agent}{Jul 2026 -- Present}
+{Concentrix: support English-speaking customers of retail and e-commerce brands}{Cairo, Egypt}
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ \emph{Node.js, MCP, Browser Extension, Playwright}}{Nov 2026}
+\resumeItemListStart
+\resumeItem{Built an MCP server and Edge extension that let Claude generate images through a user's own Gemini, ChatGPT, Copilot or Grok account, which offer no API; it all runs on the user's machine.}
+\resumeItem{Shipped v2.1.0 with 80 tests, CI on Windows, macOS and Linux, and a one-click Windows installer.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04}{\textbf{University AI Projects}} $|$ \emph{Python, TensorFlow, PyTorch, Hugging Face, Pandas}}{2025 -- 2026}
+\resumeItemListStart
+\resumeItem{Fine-tuned MobileNetV2 on CIFAR-10 (74\% test accuracy), fine-tuned DistilBERT for named entity recognition on CoNLL-2003, and forecast energy demand from 1.09M hourly records with Prophet.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{6th of October University}{Cairo, Egypt}
+{B.Sc. Computer Science \& Information Systems (AI Department)}{Coursework completed, graduation pending}
+\resumeSubheading
+{Digital Egypt Pioneers Initiative (DEPI)}{Oct 2024 -- May 2025}
+{Software Engineer Trainee, React track: React, JavaScript, Node.js, REST APIs}{Cairo, Egypt}
+\resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
