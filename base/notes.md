@@ -51,7 +51,8 @@ Last updated 2026-12-02 (after AI Platform v2). This file goes with `base/cv.tex
 - v2 (2026-12-02) made the AI Platform entry backend-heavy: REST API, Celery + Redis, load test numbers from `docs/performance.md`, local chat summaries; 247 tests (194 backend, 53 worker), 32 merged PRs. To make room, the University AI Projects entry, the eksaudi CRM/spec bullet and the Tbarak Tech Stack line were dropped. Load-test numbers are quoted exactly as measured (52.9 req/s, not 53).
 - Projects dropped and why: **Notely** (old and weak, not worth rebuilding), **freelance e-commerce** (low value next to Tbarak). University ML work is compressed to one entry.
 - MUST role title "Full-Stack AI Developer (Volunteer)" is not yet confirmed by him (the October CV said "Backend Developer").
-- PAB: "Built an MCP server and Edge extension..." plus "Shipped v2.1.0 with 80 tests, CI on Windows, macOS and Linux, and a one-click Windows installer."
+- PAB: 3 bullets that show how the browser and the web work (his request, 2026-12-02): MCP server bridged over WebSocket to a Manifest V3 extension; full-resolution capture by intercepting downloads inside the page before the Save As dialog; 4 sites from one registry of per-site settings, 80 tests, CI on 3 OSes.
+- Skills section: kept (ATS keyword matching and a quick scan for recruiters) but squeezed to 3 one-line rows at the bottom.
 
 ## 5. Format rules (LaTeX)
 

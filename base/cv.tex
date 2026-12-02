@@ -148,8 +148,9 @@
 \resumeProjectHeading
 {\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ \emph{Node.js, MCP, Browser Extension, Playwright}}{Nov 2026}
 \resumeItemListStart
-\resumeItem{Built an MCP server and Edge extension that let Claude generate images through a user's own Gemini, ChatGPT, Copilot or Grok account, which offer no API; it all runs on the user's machine.}
-\resumeItem{Shipped v2.1.0 with 80 tests, CI on Windows, macOS and Linux, and a one-click Windows installer.}
+\resumeItem{Built an MCP server that bridges Claude over WebSocket to a Manifest V3 browser extension, so it can generate images through a user's own signed-in Gemini, ChatGPT, Copilot or Grok account, which offer no API.}
+\resumeItem{Captured full-resolution images by intercepting each site's download inside the page before the browser's Save As dialog, with a fallback that cancels any browser download.}
+\resumeItem{Drove 4 sites from one registry of per-site settings; 80 tests, CI on 3 OSes, one-click Windows installer.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -169,11 +170,9 @@
 \section{Technical Skills}
 \begin{itemize}[leftmargin=0.15in, label={}]
   \small{\item{
-    \textbf{Backend}{: Python, Django, DRF, Channels (WebSockets), PostgreSQL, Celery, Redis, REST APIs, OpenAPI, pytest} \\
-    \textbf{Frontend}{: TypeScript, React 19, Next.js (App Router), Tailwind CSS, shadcn/ui, i18n and RTL, Core Web Vitals} \\
-    \textbf{AI and LLMs}{: Local LLMs (llama.cpp), embeddings and semantic search (bge-m3), JSON-schema output, MCP} \\
-    \textbf{Automation and Testing}{: Webhooks, Celery beat, Playwright, Locust load testing, GitHub Actions} \\
-    \textbf{DevOps and Tools}{: Git, Docker Compose, Cloudflare Pages, Vercel, Claude Code}
+    \textbf{Backend}{: Python, Django, DRF, Channels (WebSockets), PostgreSQL, Celery, Redis, OpenAPI, pytest, Locust} \\
+    \textbf{Frontend and Web}{: TypeScript, React, Next.js, Tailwind CSS, RTL, Core Web Vitals, browser extensions} \\
+    \textbf{AI and Tools}{: llama.cpp, embeddings (bge-m3), MCP, Docker Compose, GitHub Actions, Playwright, Git}
   }}
 \end{itemize}
 
