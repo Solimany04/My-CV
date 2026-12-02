@@ -123,7 +123,7 @@
 {Digital Transformation Specialist (Founder)}{Oct 2026 -- Present}
 {RAVEN Agency, client eksaudi}{Cairo, Egypt}
 \resumeItemListStart
-\resumeItem{Founded an agency to take a 27-year-old Cairo blanket shop online; launched its bilingual Arabic/English (RTL, dark mode) site, \lnk{https://eksaudi.com}{eksaudi.com}, on Cloudflare Pages at zero hosting cost.}
+\resumeItem{Founded an agency to take a 27-year-old Cairo blanket shop online; launched its bilingual site, \lnk{https://eksaudi.com}{eksaudi.com}.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -146,11 +146,11 @@
 \resumeSubHeadingListStart
 
 \resumeProjectHeading
-{\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ \emph{Node.js, MCP, Browser Extension, Playwright}}{Nov 2026}
+{\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ \emph{Node.js, MCP, Django, Channels, Next.js}}{Nov -- Dec 2026}
 \resumeItemListStart
-\resumeItem{Built an MCP server that bridges Claude over WebSocket to a Manifest V3 browser extension, so it can generate images through a user's own signed-in Gemini, ChatGPT, Copilot or Grok account, which offer no API.}
-\resumeItem{Captured full-resolution images by intercepting each site's download inside the page before the browser's Save As dialog, with a fallback that cancels any browser download.}
-\resumeItem{Drove 4 sites from one registry of per-site settings; 80 tests, CI on 3 OSes, one-click Windows installer.}
+\resumeItem{Built an MCP server that bridges Claude over WebSocket to a Manifest V3 browser extension, so it can generate images through a user's own signed-in Gemini account (ChatGPT, Copilot, Grok in beta).}
+\resumeItem{Fixed Claude Desktop starting several server copies with hub/peer election: the first process holds the extension link, the others relay through it, and one takes over if the hub fails.}
+\resumeItem{Added a Django, DRF, Channels and Next.js dashboard that sends prompts to the PC and pushes finished images live (about 1.8 s after upload in a simulated test); 240 tests, CI on 3 OSes.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
