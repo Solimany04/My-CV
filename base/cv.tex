@@ -111,10 +111,12 @@
 {\lnk{https://github.com/Solimany04/AI-Platform}{Full-Stack AI Developer (Volunteer)}}{May 2026 -- Present}
 {AI Task Platform, Faculty of Pharmacy, MUST University}{Cairo, Egypt}
 \resumeItemListStart
-\resumeItem{\textbf{Tech Stack:} Python, Django, Channels, PostgreSQL, Next.js, TypeScript, llama.cpp, GitHub Actions}
-\resumeItem{Built a bring-your-own-compute AI task platform: a Django and Next.js app sends jobs over WebSocket to a user's paired PC, where a local LLM (Qwen2.5 3B) runs them, so no AI provider ever sees the data.}
-\resumeItem{Made job handling safe under concurrency with PostgreSQL row locks, so each job is claimed once and no result is sent twice; 154 tests, CI on every PR, 19 PRs merged in 6 days.}
-\resumeItem{Grew out of a workflow that automated quiz creation for pharmacy students: 1.1K+ quizzes, zero cloud spend.}
+\resumeItem{\textbf{Tech Stack:} Python, Django, DRF, Channels, PostgreSQL, Celery, Redis, Docker, Next.js, TypeScript}
+\resumeItem{Built a bring-your-own-compute AI task platform: a Django and Next.js app sends jobs over WebSocket to a user's paired PC, where a local LLM runs them, so no AI provider ever sees the data.}
+\resumeItem{Designed a versioned REST API with hashed API keys, idempotent job creation, cursor pagination, per-key rate limits and OpenAPI docs, so other apps can submit and track jobs.}
+\resumeItem{Moved delivery from threads to Celery and Redis with retries and backoff, and added scheduled reapers that requeue jobs and deliveries stuck on offline workers.}
+\resumeItem{Load-tested with Locust and 40 simulated workers on 10K jobs: 517 jobs/min end to end, zero duplicate claims; 4 server processes lifted reads from 52.9 to 120 req/s and p95 from 770 to 240 ms.}
+\resumeItem{Added private chat summaries and semantic search that run on the user's PC; 247 tests, CI on every PR.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -122,14 +124,12 @@
 {RAVEN Agency, client eksaudi}{Cairo, Egypt}
 \resumeItemListStart
 \resumeItem{Founded an agency to take a 27-year-old Cairo blanket shop online; launched its bilingual Arabic/English (RTL, dark mode) site, \lnk{https://eksaudi.com}{eksaudi.com}, on Cloudflare Pages at zero hosting cost.}
-\resumeItem{Ran a partner's multi-tenant CRM (NestJS, React, PostgreSQL) locally, mapped its architecture and merged a demo tenant; wrote the PRD and spec for its mobile inbox and AI chat review.}
 \resumeItemListEnd
 
 \resumeSubheading
 {\lnk{https://tbarak.org}{Digital Transformation Specialist \& Software Engineer}}{Jan 2026 -- Oct 2026}
 {Tbarak Textiles}{Cairo, Egypt}
 \resumeItemListStart
-\resumeItem{\textbf{Tech Stack:} TypeScript, Next.js 16, React 19, Keystatic CMS, Tailwind CSS, next-intl, Cloudflare Pages}
 \resumeItem{Built tbarak.org, a bilingual Arabic/English (RTL) Next.js site for a Cairo textile manufacturer, with a git-based CMS for the owner's edits and zero monthly cost on Cloudflare Pages.}
 \resumeItem{Led a performance pass that raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\%, tracing a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs.}
 \resumeItem{When the owner ruled out server fees, re-architected the site as a static export with WhatsApp contact, acting as the technical voice between him, the designer and a DevOps engineer.}
@@ -152,12 +152,6 @@
 \resumeItem{Shipped v2.1.0 with 80 tests, CI on Windows, macOS and Linux, and a one-click Windows installer.}
 \resumeItemListEnd
 
-\resumeProjectHeading
-{\lnk{https://github.com/Solimany04}{\textbf{University AI Projects}} $|$ \emph{Python, TensorFlow, PyTorch, Hugging Face, Pandas}}{2025 -- 2026}
-\resumeItemListStart
-\resumeItem{Fine-tuned MobileNetV2 on CIFAR-10 (74\% test accuracy), fine-tuned DistilBERT for named entity recognition on CoNLL-2003, and forecast energy demand from 1.09M hourly records with Prophet.}
-\resumeItemListEnd
-
 \resumeSubHeadingListEnd
 
 %-----------EDUCATION-----------
@@ -175,10 +169,10 @@
 \section{Technical Skills}
 \begin{itemize}[leftmargin=0.15in, label={}]
   \small{\item{
-    \textbf{Backend}{: Python, Django, Django REST Framework, Channels (WebSockets), PostgreSQL, REST APIs, pytest} \\
+    \textbf{Backend}{: Python, Django, DRF, Channels (WebSockets), PostgreSQL, Celery, Redis, REST APIs, OpenAPI, pytest} \\
     \textbf{Frontend}{: TypeScript, React 19, Next.js (App Router), Tailwind CSS, shadcn/ui, i18n and RTL, Core Web Vitals} \\
-    \textbf{AI and LLMs}{: Local LLM inference (llama.cpp, LM Studio), quantization, JSON-schema output, prompting, MCP} \\
-    \textbf{Automation}{: Webhooks, background job queues (Celery, Redis), browser automation (Playwright), GitHub Actions} \\
+    \textbf{AI and LLMs}{: Local LLMs (llama.cpp), embeddings and semantic search (bge-m3), JSON-schema output, MCP} \\
+    \textbf{Automation and Testing}{: Webhooks, Celery beat, Playwright, Locust load testing, GitHub Actions} \\
     \textbf{DevOps and Tools}{: Git, Docker Compose, Cloudflare Pages, Vercel, Claude Code}
   }}
 \end{itemize}

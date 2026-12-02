@@ -1,6 +1,6 @@
 # Base CV: why it looks like this (read before building any new CV)
 
-Last updated 2026-12-02. This file goes with `base/cv.tex` / `cv.pdf`. It explains every choice and every correction AbdurRahman made, so a new chat can build or tailor a CV without repeating the same mistakes. His corrections override anything in older CVs, older notes or the knowledge base.
+Last updated 2026-12-02 (after AI Platform v2). This file goes with `base/cv.tex` / `cv.pdf`. It explains every choice and every correction AbdurRahman made, so a new chat can build or tailor a CV without repeating the same mistakes. His corrections override anything in older CVs, older notes or the knowledge base.
 
 ## 1. Who he is and what he is after
 
@@ -48,6 +48,7 @@ Last updated 2026-12-02. This file goes with `base/cv.tex` / `cv.pdf`. It explai
 
 - Facts only from him or his own source docs (the CV knowledge base and the area knowledge bases). Never invent employers, dates, metrics or tech. Never round numbers up.
 - AI coding agents: Claude authored 28 of 47 commits on AI-Platform and 12 of 30 on PAB. He wrote the specs, reviewed and merged the PRs, and debugged on real hardware. Wording like "built", "led" or "directed" is fine. He must be ready to explain the split in interviews; don't hide it.
+- v2 (2026-12-02) made the AI Platform entry backend-heavy: REST API, Celery + Redis, load test numbers from `docs/performance.md`, local chat summaries; 247 tests (194 backend, 53 worker), 32 merged PRs. To make room, the University AI Projects entry, the eksaudi CRM/spec bullet and the Tbarak Tech Stack line were dropped. Load-test numbers are quoted exactly as measured (52.9 req/s, not 53).
 - Projects dropped and why: **Notely** (old and weak, not worth rebuilding), **freelance e-commerce** (low value next to Tbarak). University ML work is compressed to one entry.
 - MUST role title "Full-Stack AI Developer (Volunteer)" is not yet confirmed by him (the October CV said "Backend Developer").
 - PAB: "Built an MCP server and Edge extension..." plus "Shipped v2.1.0 with 80 tests, CI on Windows, macOS and Linux, and a one-click Windows installer."
@@ -65,7 +66,7 @@ Last updated 2026-12-02. This file goes with `base/cv.tex` / `cv.pdf`. It explai
 - Tbarak `perf` PR: open and merge it, or add "on the preview build".
 - Portfolio site is built (Next.js static export) but not online yet: he needs to create an empty GitHub repo `portfolio`; then its link goes in the CV header.
 - Demo GIFs for AI-Platform (recorded on his PC via Claude in Chrome) and PAB (his screen recording, trimmed).
-- After the backend sprint: add the API, queue, load-test and RAG bullets from the sprint notes, with measured numbers only.
+- Backend sprint (v2) is on the CV. Next numbers to add only once measured: chat summary speed on his PC.
 
 ## 7. How to use this file in a new chat
 
