@@ -111,9 +111,9 @@
 {\lnk{https://github.com/Solimany04/AI-Platform}{Full-Stack AI Developer (Volunteer)}}{May 2026 -- Present}
 {AI Task Platform, Faculty of Pharmacy, MUST University}{Cairo, Egypt}
 \resumeItemListStart
+\resumeItem{\textbf{Tech Stack:} Python, Django, Channels, PostgreSQL, Next.js, TypeScript, llama.cpp, GitHub Actions}
 \resumeItem{Built a bring-your-own-compute AI task platform: a Django and Next.js app sends jobs over WebSocket to a user's paired PC, where a local LLM (Qwen2.5 3B) runs them, so no AI provider ever sees the data.}
 \resumeItem{Made job handling safe under concurrency with PostgreSQL row locks, so each job is claimed once and no result is sent twice; 154 tests, CI on every PR, 19 PRs merged in 6 days.}
-\resumeItem{Traced a Windows crash on model load (0xc000001d) to a CPU without AVX-512, pinned a compatible llama.cpp build, and used that limit to choose the next model.}
 \resumeItem{Grew out of a workflow that automated quiz creation for pharmacy students: 1.1K+ quizzes, zero cloud spend.}
 \resumeItemListEnd
 
@@ -121,7 +121,7 @@
 {Digital Transformation Specialist (Founder)}{Oct 2026 -- Present}
 {RAVEN Agency, client eksaudi}{Cairo, Egypt}
 \resumeItemListStart
-\resumeItem{Founded an agency to take a 27-year-old Cairo blanket shop online: launched \lnk{https://eksaudi.com}{eksaudi.com} and reframed its ads from likes to orders, winning a paid trial judged on orders.}
+\resumeItem{Founded an agency to take a 27-year-old Cairo blanket shop online; launched its bilingual Arabic/English (RTL, dark mode) site, \lnk{https://eksaudi.com}{eksaudi.com}, on Cloudflare Pages at zero hosting cost.}
 \resumeItem{Ran a partner's multi-tenant CRM (NestJS, React, PostgreSQL) locally, mapped its architecture and merged a demo tenant; wrote the PRD and spec for its mobile inbox and AI chat review.}
 \resumeItemListEnd
 
@@ -129,6 +129,7 @@
 {\lnk{https://tbarak.org}{Digital Transformation Specialist \& Software Engineer}}{Jan 2026 -- Oct 2026}
 {Tbarak Textiles}{Cairo, Egypt}
 \resumeItemListStart
+\resumeItem{\textbf{Tech Stack:} TypeScript, Next.js 16, React 19, Keystatic CMS, Tailwind CSS, next-intl, Cloudflare Pages}
 \resumeItem{Built tbarak.org, a bilingual Arabic/English (RTL) Next.js site for a Cairo textile manufacturer, with a git-based CMS for the owner's edits and zero monthly cost on Cloudflare Pages.}
 \resumeItem{Led a performance pass that raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\%, tracing a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs.}
 \resumeItem{When the owner ruled out server fees, re-architected the site as a static export with WhatsApp contact, acting as the technical voice between him, the designer and a DevOps engineer.}
