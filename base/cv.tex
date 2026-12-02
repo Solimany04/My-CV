@@ -146,11 +146,12 @@
 \resumeSubHeadingListStart
 
 \resumeProjectHeading
-{\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ \emph{Node.js, MCP, Django, Channels, Next.js}}{Nov -- Dec 2026}
+{\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ \emph{Django, Channels, PostgreSQL, Next.js, MCP}}{Nov -- Dec 2026}
 \resumeItemListStart
-\resumeItem{Built an MCP server that bridges Claude over WebSocket to a Manifest V3 browser extension, so it can generate images through a user's own signed-in Gemini account (ChatGPT, Copilot, Grok in beta).}
-\resumeItem{Fixed Claude Desktop starting several server copies with hub/peer election: the first process holds the extension link, the others relay through it, and one takes over if the hub fails.}
-\resumeItem{Added a Django, DRF, Channels and Next.js dashboard that sends prompts to the PC and pushes finished images live (about 1.8 s after upload in a simulated test); 240 tests, CI on 3 OSes.}
+\resumeItem{Built a Django, DRF and PostgreSQL backend for a web dashboard where users send prompts to their own PC and keep a job history, gallery and prompt library, with device and site status pushed live over WebSockets.}
+\resumeItem{Kept job state correct across reconnects: repeated messages after a PC reconnects cannot overwrite a finished job, and each finished image reaches the dashboard about 1.8 s after upload (simulated test).}
+\resumeItem{Built the backend, Next.js frontend and PC link in parallel against one written API contract that could only change with the code; testing each part against the others' real code caught a reconnect loop.}
+\resumeItem{Bridged Claude to the user's signed-in Gemini (3 more sites in beta) through an MCP server and a Manifest V3 extension, with hub/peer election so server copies share one browser link; 240 tests.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
