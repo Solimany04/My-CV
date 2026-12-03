@@ -29,7 +29,7 @@ application, so a clear, specific CV counts for more than keyword density here.
   The paste did not show the job title; if the posting says "Software Engineer", change the headline to match.
   "Open to Remote" dropped: the role is in Cairo.
 - Summary (2 lines): shipping AI features end to end with the post's stack, backed by load tests and CI; English
-  customer support conversations every day (ties Concentrix to Chatbase's product).
+  client communications every day.
 - AI Platform: Tech Stack line reordered TypeScript-first; "end to end" and "LLM jobs" in the first bullet;
   reliability bullet opens "Made delivery reliable" and includes the row-lock detail; last bullet "Shipped".
 - Tbarak moved above eksaudi (stronger Next.js/TypeScript evidence); PageSpeed bullet says "on the preview build".
