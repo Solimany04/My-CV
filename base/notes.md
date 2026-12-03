@@ -75,3 +75,7 @@ Give the new chat `base/cv.tex` (or `cv.pdf`) plus this file. The new chat shoul
 1. Ask what job or job type the CV is for (or read the job post).
 2. Copy `base/cv.tex` to `applications/<YYYY-MM>-<company>-<role>/cv.tex` and tailor only there: headline, summary emphasis, bullet order, keywords.
 3. Keep every decision in section 2 unless he changes it, and avoid every mistake in section 3.
+
+## 8. His rule on relevance (2026-12-03)
+- Anything that does not help the target job comes off the CV (example: "retail and e-commerce client accounts" under Concentrix was removed as irrelevant to a full-stack application).
+- Never drop a tech-relevant entry (e.g. DEPI) to make room for a non-tech one (Concentrix). Shorten bullets first.
