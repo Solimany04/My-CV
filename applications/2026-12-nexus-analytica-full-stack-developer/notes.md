@@ -17,20 +17,17 @@ Stack: Django + DRF, React, PostgreSQL/MySQL, Celery + Redis, Django Channels, D
 - Tbarak PageSpeed: now says "on the preview build" (CV lessons item 8: the perf PR is still not merged as far as the KB knows).
 
 ## Keyword coverage (41 terms from the post)
-- Before (base CV): 20 / 41. After: 32 / 41.
-- Still missing (he lacks them, so they stay off the CV): JWT, Redux Toolkit, React Query, Material UI, Azure, Jest, React Testing Library, D3, MQTT.
+- Before (base CV): 20 / 41. After first pass: 32 / 41. After skills update (2026-12-03): 38 / 41.
+- Still missing (he lacks them, so they stay off the CV): Redux Toolkit, D3, MQTT.
+- 2026-12-03: he confirmed he has used JWT, multiple user roles, React Query, Material UI, Jest / React Testing Library, Azure and a charting library; added to Skills only (no bullet proves them yet). He asked not to record this in the knowledge base.
 
 ## Gaps (be ready to address)
 1. **Experience: 3+ years required; he has about 1 year of professional tech work** (Tbarak Jan-Oct 2026, AI Platform since May 2026). The lowest level they hire is Mid-level 3-6 yrs. This is the biggest risk; the CV cannot fix it. Apply anyway, but expect a junior conversation.
-2. JWT: his APIs use Django session cookies and hashed Bearer API keys, not JWT (simplejwt). A small JWT login in the AI Platform would close this in a day.
-3. Role-based permissions: only a read-only demo role (custom DRF permission class). No multi-role RBAC (admin / operator / viewer) yet.
-4. Redux Toolkit / React Query: none. His frontends use Context API and plain fetch.
-5. Material UI: none (Tailwind, shadcn/ui, Bootstrap instead; the post says "such as", so shadcn/ui counts as a component library).
-6. Azure: none (Vercel, Cloudflare, Neon, home PC behind Cloudflare Tunnel).
-7. Jest / React Testing Library: none; Vitest on PAB, pytest on the backends.
-8. Charts / data-heavy dashboards, D3: no charting library on record.
-9. MySQL: none (PostgreSQL only; fine).
-10. IoT (Modbus, MQTT, SCADA), Odoo, energy-sector work: none beyond the university forecasting project.
+2. JWT, multi-role permissions, React Query, Material UI, Jest / RTL, Azure, charts: he says he has used them (2026-12-03), so they are in Skills, but no public project shows them. The AI Platform uses session cookies + API keys and one demo role. Expect "where did you use X?"; have a concrete answer ready for each.
+3. Redux Toolkit: not used.
+4. D3: not used.
+5. MySQL: none (PostgreSQL only; fine).
+6. IoT (Modbus, MQTT, SCADA), Odoo, energy-sector work: none beyond the university forecasting project.
 
 ## Likely interview questions
 - Live meter readings for 50 sites: how would you design it with Django Channels, Redis channel layer and Celery? (Map it to his worker heartbeat, 90 s offline rule and reconnect with backoff.)
