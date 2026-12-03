@@ -115,7 +115,7 @@
 \resumeItem{Built a bring-your-own-compute AI task platform: a Python API and Next.js app send jobs over WebSockets to a user's paired PC, where a local LLM runs them, so no AI provider ever sees the data.}
 \resumeItem{Designed a versioned REST API with hashed API keys, idempotent job creation, cursor pagination, per-key rate limits and OpenAPI docs, so other apps and services can submit and track jobs.}
 \resumeItem{Moved delivery from threads to Celery and Redis with retries and backoff; PostgreSQL row locks stop two workers from claiming one job, and scheduled reapers requeue stuck jobs.}
-\resumeItem{Load-tested with Locust and 40 simulated workers on 10K jobs: 517 jobs/min end to end, zero duplicate claims; 4 server processes lifted reads from 52.9 to 120 req/s and p95 from 770 to 240 ms.}
+\resumeItem{Load-tested with Locust on a 10K-job database: 517.4 jobs/min end to end with 40 simulated workers and zero duplicate claims; 4 server processes lifted reads from 52.94 to 120 req/s and p95 from 770 to 240 ms.}
 \resumeItem{Integrated private chat summaries and semantic search into the live platform; 247 tests, CI on every PR.}
 \resumeItemListEnd
 
