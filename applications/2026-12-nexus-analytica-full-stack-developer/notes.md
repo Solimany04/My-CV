@@ -9,7 +9,7 @@ Stack: Django + DRF, React, PostgreSQL/MySQL, Celery + Redis, Django Channels, D
 - AI Platform bullets reframed around what they build: commands to remote devices over Django Channels with heartbeats, live status and reconnect; DRF permission classes; PostgreSQL row locks; Docker Compose; Claude Code (their must-have "AI coding tools").
 - Tbarak moved above eksaudi (stronger React/TypeScript and performance evidence; their dashboards must work on mobile).
 - Added the Energy Demand Forecasting project (time-series, pandas, Prophet, grid management): matches their domain and two nice-to-haves.
-- PAB cut to 2 bullets (dashboard backend over WebSockets, MCP tool integration). The reconnect/1.8 s bullet was dropped for space.
+- PAB cut to 2 one-line-ish bullets (dashboard backend over WebSockets, MCP integration); energy and Claude Code bullets shortened to 1 line each to keep DEPI on the page.
 - Skills renamed "Skills" and regrouped to mirror the post (Backend, Frontend, Databases and Delivery, Testing and AI). Languages row not used; Arabic is in the summary.
 
 ## Fixes made against the base CV (check and carry back if he agrees)

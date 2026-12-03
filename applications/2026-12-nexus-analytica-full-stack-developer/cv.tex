@@ -116,7 +116,7 @@
 \resumeItem{Designed a versioned REST API with hashed Bearer API keys, DRF permission classes (read-only demo role), idempotent job creation, cursor pagination, per-key rate limits and OpenAPI docs.}
 \resumeItem{Moved delivery from threads to Celery and Redis with retries and backoff; PostgreSQL row locks stop two workers from claiming the same job, and scheduled reapers requeue stuck jobs.}
 \resumeItem{Load-tested with Locust on a 10K-job database: 517.4 jobs/min end to end with 40 simulated workers and zero duplicate claims; 4 server processes lifted reads from 52.94 to 120 req/s and p95 from 770 to 240 ms.}
-\resumeItem{Wrote the specs for an AI coding agent (Claude Code), then reviewed and merged 32 PRs; 247 tests (pytest), GitHub Actions CI on every PR and a Docker Compose stack.}
+\resumeItem{Specified, reviewed and merged 32 PRs built with Claude Code; 247 pytest tests, CI on every PR.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -137,7 +137,7 @@
 
 \resumeSubheading
 {Customer Service Agent}{Jul 2026 -- Present}
-{Concentrix, retail and e-commerce client accounts}{Cairo, Egypt}
+{Concentrix}{Cairo, Egypt}
 \resumeItemListStart
 \resumeItem{Resolve English-speaking customers' voice and email cases in a top global tech company's enterprise CRM.}
 \resumeItem{Balance conflicting client policy, team lead, quality and HR demands under pressure, customer first.}
@@ -153,13 +153,13 @@
 {\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ \emph{Django, Channels, PostgreSQL, Next.js, MCP}}{Nov -- Dec 2026}
 \resumeItemListStart
 \resumeItem{Built a Django, DRF and PostgreSQL backend for a web dashboard where users send prompts to their own PC and keep a job history, gallery and prompt library, with device and site status pushed live over WebSockets.}
-\resumeItem{Integrated Claude with the user's signed-in Gemini through an MCP server (tool integration) and a Manifest V3 browser extension, with hub/peer election so server copies share one browser link; 240 tests.}
+\resumeItem{Connected Claude to the user's signed-in Gemini via an MCP server and a Manifest V3 extension; 240 tests.}
 \resumeItemListEnd
 
 \resumeProjectHeading
 {\lnk{https://github.com/Solimany04/Time-Series-Forecasting-Data-Science-University-Project}{\textbf{Energy Demand Forecasting}} $|$ \emph{Python, pandas, Prophet}}{Spring 2026}
 \resumeItemListStart
-\resumeItem{Forecast hourly regional energy consumption for grid management with Prophet time-series regression on 1.09M+ records, reaching a mean absolute error of 2,883.}
+\resumeItem{Forecast hourly regional energy demand for grid management with Prophet on 1.09M+ records (MAE 2,883).}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -170,6 +170,9 @@
 \resumeSubheading
 {6th of October University}{Cairo, Egypt}
 {B.Sc. Computer Science \& Information Systems (AI Department)}{Graduated 2026}
+\resumeSubheading
+{Digital Egypt Pioneers Initiative (DEPI)}{Oct 2024 -- May 2025}
+{Software Engineer Trainee, React track: React, JavaScript, Node.js, REST APIs}{Cairo, Egypt}
 \resumeSubHeadingListEnd
 
 %-----------SKILLS-----------
