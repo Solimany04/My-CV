@@ -13,6 +13,7 @@ https://claude.ai/artifact/AdiyNxTfFS83QLzXmd2Rzq (doc id `4e02e3cd-47e9-4d1b-a8
 | Path | What it is |
 |---|---|
 | `Abdelrhman Sherif CV.tex` / `.pdf` | Master CV (Jake's Resume LaTeX template) |
+| `base/cv.tex` / `.pdf` | Base CV for any technical role (Full-Stack Developer + LLM integration, A4). Start every tailored CV from this one |
 | `applications/<YYYY-MM>-<company>-<role>/` | One folder per job: `job.md`, `cv.tex`, `cv.pdf`, `notes.md` |
 | `Source Content/` | Raw project dumps; input only |
 | `Prompts/` | AbdurRahman's prompt templates (fact extractor, LaTeX bullet writer with CPL rules) |
