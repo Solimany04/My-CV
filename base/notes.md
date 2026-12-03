@@ -4,7 +4,7 @@ Last updated 2026-12-02 (after AI Platform v2). This file goes with `base/cv.tex
 
 ## 1. Who he is and what he is after
 
-- Abdelrhman Sherif Mahmoud ("AbdurRahman"), Cairo, Egypt. Junior. B.Sc. Computer Science & Information Systems (AI Department), 6th of October University: coursework done, graduation pending.
+- Abdelrhman Sherif Mahmoud ("AbdurRahman"), Cairo, Egypt. Junior. B.Sc. Computer Science & Information Systems (AI Department), 6th of October University, graduated 2026 (his statement, 2026-12-03).
 - Goal: **any technical job**: full-stack, backend, frontend or AI. Junior/entry level, remote, mainly Europe. Applying from January 2027.
 - **In his market "full-stack" means mostly backend.** Backend depth is what reviewers judge. Feedback already received: "the backend on the CV looks thin." A backend sprint on the AI Platform is planned (see `AI-Platform-backend-sprint-notes.md` in the CV knowledge base, "Backend sprint notes" tab of the BYOC KB).
 - Main stack: Python/Django + PostgreSQL + React/Next.js. TypeScript and Node second.
