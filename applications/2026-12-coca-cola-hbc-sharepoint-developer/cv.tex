@@ -115,7 +115,7 @@
 \resumeItem{Built a bring-your-own-compute AI platform end to end: a Django API and Next.js app send jobs over WebSockets to a user's paired PC, where a local LLM runs them, so no AI provider ever sees the data.}
 \resumeItem{Designed a secure, versioned REST API for third-party integrations, with hashed API keys, per-key rate limits, idempotent job creation, cursor pagination and OpenAPI docs for other apps and services.}
 \resumeItem{Troubleshot and fixed delivery: moved it from threads to Celery and Redis with retries and backoff; PostgreSQL row locks stop two workers from claiming one job, and reapers requeue stuck jobs.}
-\resumeItem{Load-tested with Locust and 40 simulated workers on 10K jobs: 517 jobs/min end to end, zero duplicate claims; 4 server processes lifted reads from 52.9 to 120 req/s and p95 from 770 to 240 ms.}
+\resumeItem{Load-tested with Locust on a 10K-job database: 517.4 jobs/min end to end with 40 simulated workers and zero duplicate claims; 4 server processes lifted reads from 52.94 to 120 req/s and p95 from 770 to 240 ms.}
 \resumeItem{Released features through pull requests with version control and CI on every PR, backed by 247 tests.}
 \resumeItemListEnd
 
