@@ -1,0 +1,183 @@
+%-------------------------
+% Base CV for any technical role (full-stack, backend, frontend, AI)
+% Built from Jake Gutierrez's resume template (MIT), same as the master CV.
+% A4 for the European market. Tailor per job in applications/<folder>/cv.tex.
+%-------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\hypersetup{
+  pdftitle={Abdelrhman Sherif Mahmoud - CV},
+  pdfauthor={Abdelrhman Sherif Mahmoud},
+  pdfsubject={Full-Stack Developer: React, TypeScript, Integrations},
+  pdfkeywords={Full-Stack Developer, React, TypeScript, JavaScript, Node.js, REST APIs, Python, Django, PostgreSQL, CI, Git}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% A short underlined link
+\newcommand{\lnk}[2]{\href{#1}{\underline{#2}}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  \textbf{\Huge \scshape Abdelrhman Sherif Mahmoud} \\ \vspace{4pt}
+  \small Full-Stack Developer $|$ React.js, TypeScript, Python/Django, Third-Party Integrations $|$ Cairo, Egypt \\ \vspace{2pt}
+  \small +201152563361 $|$ \lnk{mailto:abdurrahman.sherif.24@outlook.com}{abdurrahman.sherif.24@outlook.com} $|$
+  \lnk{https://linkedin.com/in/abdurrahman-sherif}{linkedin.com/in/abdurrahman-sherif} $|$
+  \lnk{https://github.com/Solimany04}{github.com/Solimany04}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    Full-stack developer building responsive React and TypeScript web apps and secure integrations, backed by tests and CI. Root-cause troubleshooter who turns business needs into working software with English-speaking stakeholders.
+  }}
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{\lnk{https://github.com/Solimany04/AI-Platform}{Full-Stack AI Developer (Volunteer)}}{May 2026 -- Present}
+{AI Task Platform, Faculty of Pharmacy, MUST University}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{\textbf{Tech Stack:} TypeScript, React, Next.js, Python, Django, DRF, Channels, PostgreSQL, Celery, Redis, Docker}
+\resumeItem{Built a bring-your-own-compute AI platform end to end: a Django API and Next.js app send jobs over WebSockets to a user's paired PC, where a local LLM runs them, so no AI provider ever sees the data.}
+\resumeItem{Designed a secure, versioned REST API for third-party integrations, with hashed API keys, per-key rate limits, idempotent job creation, cursor pagination and OpenAPI docs for other apps and services.}
+\resumeItem{Troubleshot and fixed delivery: moved it from threads to Celery and Redis with retries and backoff; PostgreSQL row locks stop two workers from claiming one job, and reapers requeue stuck jobs.}
+\resumeItem{Load-tested with Locust and 40 simulated workers on 10K jobs: 517 jobs/min end to end, zero duplicate claims; 4 server processes lifted reads from 52.9 to 120 req/s and p95 from 770 to 240 ms.}
+\resumeItem{Released features through pull requests with version control and CI on every PR, backed by 247 tests.}
+\resumeItemListEnd
+
+\resumeSubheading
+{\lnk{https://tbarak.org}{Software Engineer}}{Jan 2026 -- Oct 2026}
+{Tbarak Textiles}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Built tbarak.org, a responsive bilingual right-to-left (RTL) React, Next.js and TypeScript site, with a git-based CMS so the owner manages content himself, at zero monthly cost on Cloudflare Pages.}
+\resumeItem{Led a mobile performance pass on the preview build: PageSpeed from 61 to 94--97 and page weight down 65\%, after tracing a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs.}
+\resumeItem{When the owner ruled out server fees, re-architected the site as a static export with WhatsApp contact, acting as the technical voice between him, the designer and a DevOps engineer.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Founder \& Web Developer}{Oct 2026 -- Present}
+{RAVEN Agency, client eksaudi}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Founded an agency to take a 27-year-old Cairo blanket shop online; launched its bilingual site, \lnk{https://eksaudi.com}{eksaudi.com}.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Customer Service Agent}{Jul 2026 -- Present}
+{Concentrix}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{One of the floor's top performers in my first corporate job, resolving English cases under pressure and conflicting demands in a top global tech company's enterprise CRM, while exploring its software architecture.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ \emph{Next.js, Node.js, Django, PostgreSQL, MCP}}{Nov -- Dec 2026}
+\resumeItemListStart
+\resumeItem{Built a Django, DRF and PostgreSQL backend for a web dashboard where users send prompts to their own PC and keep a job history, gallery and prompt library, with device and site status pushed live over WebSockets.}
+\resumeItem{Integrated Claude with the user's signed-in Gemini (3 more sites in beta) through an MCP server and a Manifest V3 extension, with hub/peer election so server copies share one browser link; 240 tests.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{6th of October University}{Cairo, Egypt}
+{B.Sc. Computer Science \& Information Systems (AI Department)}{Graduated 2026}
+\resumeSubheading
+{Digital Egypt Pioneers Initiative (DEPI)}{Oct 2024 -- May 2025}
+{Software Engineer Trainee, React track: React, JavaScript, Node.js, REST APIs}{Cairo, Egypt}
+\resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Frontend}{: React.js, TypeScript, JavaScript, HTML/CSS, Next.js, Tailwind CSS, shadcn/ui, next-intl (i18n, RTL)} \\
+    \textbf{Backend and Integrations}{: Python, Django REST Framework, Node.js, REST APIs, WebSockets, PostgreSQL} \\
+    \textbf{Quality and DevOps}{: pytest, Vitest, Locust, Playwright, GitHub Actions (CI), Git (version control), Vercel} \\
+    \textbf{AI}{: Large Language Models (LLMs), llama.cpp, embeddings, MCP, Claude Code}
+  }}
+\end{itemize}
+
+%-------------------------------------------
+\end{document}
