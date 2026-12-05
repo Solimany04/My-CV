@@ -1,0 +1,184 @@
+%-------------------------
+% Tailored CV: Django + Angular full-stack role (2026-12-05), from base/cv.tex
+% Built from Jake Gutierrez's resume template (MIT), same as the master CV.
+% A4 for the European market. Tailor per job in applications/<folder>/cv.tex.
+%-------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\hypersetup{
+  pdftitle={Abdelrhman Sherif Mahmoud - CV},
+  pdfauthor={Abdelrhman Sherif Mahmoud},
+  pdfsubject={Full-Stack Developer},
+  pdfkeywords={Full-Stack Developer, Python, Django, Django REST Framework, Angular, TypeScript, RxJS, PostgreSQL, REST API, LLM}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% A short underlined link
+\newcommand{\lnk}[2]{\href{#1}{\underline{#2}}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  \textbf{\Huge \scshape Abdelrhman Sherif Mahmoud} \\ \vspace{4pt}
+  \small Full-Stack Developer $|$ Python/Django, Angular, TypeScript, LLM Integration $|$ Cairo, Egypt $|$ Open to Remote \\ \vspace{2pt}
+  \small +201152563361 $|$ \lnk{mailto:abdurrahman.sherif.24@outlook.com}{abdurrahman.sherif.24@outlook.com} $|$
+  \lnk{https://linkedin.com/in/abdurrahman-sherif}{linkedin.com/in/abdurrahman-sherif} $|$
+  \lnk{https://github.com/Solimany04}{github.com/Solimany04}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    Full-stack developer building AI products and automation with Django, PostgreSQL and Angular, including self-hosted LLMs for private data. Root-cause problem solver who works fluently with remote English teams.
+  }}
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{\lnk{https://github.com/Solimany04/AI-Platform/tree/angular-dashboard/frontend}{Full-Stack AI Developer (Volunteer)}}{May 2026 -- Present}
+{AI Task Platform, Faculty of Pharmacy, MUST University}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{\textbf{Tech Stack:} Python, Django, DRF, Channels, PostgreSQL, Celery, Docker, Angular, TypeScript, RxJS}
+\resumeItem{\textbf{Angular code:} \href{https://github.com/Solimany04/AI-Platform/tree/angular-dashboard/frontend}{github.com/Solimany04/AI-Platform/tree/angular-dashboard/frontend}}
+\resumeItem{Built a bring-your-own-compute AI task platform: an Angular and Django app sends jobs over WebSocket to a user's paired PC, where a local LLM runs them, so no AI provider ever sees the data.}
+\resumeItem{Rebuilt the dashboard from Next.js in Angular 22 with signals, RxJS and typed reactive forms: 9 lazy-loaded pages, Django session and CSRF auth in an HTTP interceptor; 99 unit, 25 Playwright tests.}
+\resumeItem{Designed a versioned REST API with hashed API keys, idempotent job creation, cursor pagination, per-key rate limits and OpenAPI docs, so other apps can submit and track jobs.}
+\resumeItem{Moved delivery from threads to Celery and Redis with retries and backoff, and added scheduled reapers that requeue jobs and deliveries stuck on offline workers.}
+\resumeItem{Load-tested with Locust on a 10K-job database: 517.4 jobs/min end to end with 40 simulated workers and zero duplicate claims; 4 server processes lifted reads from 52.94 to 120 req/s and p95 from 770 to 240 ms.}
+\resumeItem{Added on-device chat summaries and semantic search; 247 backend and worker tests, CI on every PR.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Founder \& Web Developer}{Oct 2026 -- Present}
+{RAVEN Agency, client eksaudi}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Founded an agency to take a 27-year-old Cairo blanket shop online; launched its bilingual site, \lnk{https://eksaudi.com}{eksaudi.com}.}
+\resumeItemListEnd
+
+\resumeSubheading
+{\lnk{https://tbarak.org}{Software Engineer}}{Jan 2026 -- Oct 2026}
+{Tbarak Textiles}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Built tbarak.org, a bilingual right-to-left (RTL) Next.js site for a Cairo textile manufacturer, with a git-based CMS for the owner's edits and zero monthly cost on Cloudflare Pages.}
+\resumeItem{Led a mobile performance pass on the preview build: PageSpeed from 61 to 94--97 and page weight down 65\%, after tracing a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs.}
+\resumeItem{When the owner ruled out server fees, re-architected the site as a static export with WhatsApp contact, acting as the technical voice between him, the designer and a DevOps engineer.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Customer Service Agent}{Jul 2026 -- Present}
+{Concentrix}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Explored the software architecture of a top global tech company's enterprise CRM while resolving English cases in it under pressure and conflicting demands, as one of the floor's top performers in my first corporate job.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ \emph{Django, Channels, PostgreSQL, Next.js, MCP}}{Nov -- Dec 2026}
+\resumeItemListStart
+\resumeItem{Built a Django, DRF and PostgreSQL backend for a web dashboard where users send prompts to their own PC and keep a job history, gallery and prompt library, with device and site status pushed live over WebSockets.}
+\resumeItem{Kept job state correct across reconnects: repeated messages after a PC reconnects cannot overwrite a finished job, and each finished image reaches the dashboard about 1.8 s after upload (simulated test).}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{6th of October University}{Cairo, Egypt}
+{B.Sc. Computer Science \& Information Systems (AI Department)}{Graduated 2026}
+\resumeSubheading
+{Digital Egypt Pioneers Initiative (DEPI)}{Oct 2024 -- May 2025}
+{Software Engineer Trainee, React track: React, JavaScript, Node.js, REST APIs}{Cairo, Egypt}
+\resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Additional Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Backend and Tools}{: pytest, ASGI (Daphne, uvicorn), webhooks, Git, GitHub Actions, Cloudflare Tunnel, Vercel} \\
+    \textbf{Frontend}{: HTML, CSS, Tailwind CSS, React, next-intl (i18n, RTL), Keystatic CMS, Lighthouse, Bootstrap 5} \\
+    \textbf{AI and Data}{: llama.cpp, bge-m3 embeddings, JSON-schema output, PyTorch, TensorFlow, Hugging Face, Pandas}
+  }}
+\end{itemize}
+
+%-------------------------------------------
+\end{document}
