@@ -108,18 +108,6 @@
 \resumeSubHeadingListStart
 
 \resumeSubheading
-{\lnk{https://github.com/Solimany04/AI-Platform}{Full-Stack AI Developer (Volunteer)}}{May 2026 -- Present}
-{AI Task Platform, Faculty of Pharmacy, MUST University}{Cairo, Egypt}
-\resumeItemListStart
-\resumeItem{\textbf{Tech Stack:} Python, Django, DRF, Channels, PostgreSQL, Celery, Redis, Docker, Next.js, TypeScript}
-\resumeItem{Built a bring-your-own-compute AI task platform: a Django and Next.js app sends jobs over WebSocket to a user's paired PC, where a local LLM runs them, so no AI provider ever sees the data.}
-\resumeItem{Designed a versioned REST API with hashed API keys, idempotent job creation, cursor pagination, per-key rate limits and OpenAPI docs, so other apps can submit and track jobs.}
-\resumeItem{Moved delivery from threads to Celery and Redis with retries and backoff, and added scheduled reapers that requeue jobs and deliveries stuck on offline workers.}
-\resumeItem{Load-tested with Locust and 40 simulated workers on 10K jobs: 517 jobs/min end to end, zero duplicate claims; 4 server processes lifted reads from 52.9 to 120 req/s and p95 from 770 to 240 ms.}
-\resumeItem{Added private chat summaries and semantic search that run on the user's PC; 247 tests, CI on every PR.}
-\resumeItemListEnd
-
-\resumeSubheading
 {Founder \& Web Developer}{Oct 2026 -- Present}
 {RAVEN Agency, client eksaudi}{Cairo, Egypt}
 \resumeItemListStart
@@ -130,9 +118,10 @@
 {\lnk{https://tbarak.org}{Software Engineer}}{Jan 2026 -- Oct 2026}
 {Tbarak Textiles}{Cairo, Egypt}
 \resumeItemListStart
-\resumeItem{Built tbarak.org, a bilingual right-to-left (RTL) Next.js site for a Cairo textile manufacturer, with a git-based CMS for the owner's edits and zero monthly cost on Cloudflare Pages.}
+\resumeItem{Built tbarak.org in Next.js and TypeScript for a Cairo textile manufacturer, with a git-based CMS (Keystatic) the owner's team edits without a developer, at zero monthly hosting cost on Cloudflare Pages.}
 \resumeItem{Led a performance pass that raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\%, tracing a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs.}
-\resumeItem{When the owner ruled out server fees, re-architected the site as a static export with WhatsApp contact, acting as the technical voice between him, the designer and a DevOps engineer.}
+\resumeItem{Built a bot-resistant contact form: a Next.js route handler chaining a honeypot, Zod and phone validation, Upstash rate limiting and Cloudflare Turnstile before Resend emails.}
+\resumeItem{When the owner ruled out server fees, re-architected the site as a static export with WhatsApp contact and kept the form on its own branch, acting as the technical voice between him, the designer and a DevOps engineer.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -149,11 +138,21 @@
 \resumeSubHeadingListStart
 
 \resumeProjectHeading
+{\lnk{https://github.com/Solimany04/AI-Platform}{\textbf{AI Task Platform}} $|$ \emph{Django, DRF, Channels, PostgreSQL, Celery, Redis, Docker, Next.js}}{May 2026 -- Present}
+\resumeItemListStart
+\resumeItem{Built a bring-your-own-compute AI platform for MUST University's Faculty of Pharmacy (volunteer): Django and Next.js send jobs via WebSocket to a user's PC running a local LLM, so no AI provider ever sees the data.}
+\resumeItem{Built a versioned REST API with hashed keys, idempotent jobs, rate limits, paging and OpenAPI docs.}
+\resumeItem{Moved delivery to Celery and Redis with retries, backoff and scheduled reapers that requeue stuck jobs.}
+\resumeItem{Load-tested with Locust and 40 simulated workers on 10K jobs: 517 jobs/min end to end, zero duplicate claims; 4 server processes lifted reads from 52.9 to 120 req/s and p95 from 770 to 240 ms.}
+\resumeItem{Added private chat summaries and semantic search that run on the user's PC; 247 tests, CI on every PR.}
+\resumeItemListEnd
+
+\resumeProjectHeading
 {\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ \emph{Django, Channels, PostgreSQL, Next.js, MCP}}{Nov -- Dec 2026}
 \resumeItemListStart
 \resumeItem{Built a Django, DRF and PostgreSQL backend for a web dashboard where users send prompts to their own PC and keep a job history, gallery and prompt library, with device and site status pushed live over WebSockets.}
-\resumeItem{Kept job state correct across reconnects: repeated messages after a PC reconnects cannot overwrite a finished job, and each finished image reaches the dashboard about 1.8 s after upload (simulated test).}
-\resumeItem{Built the backend, Next.js frontend and PC link in parallel against one written API contract that could only change with the code; testing each part against the others' real code caught a reconnect loop.}
+\resumeItem{Kept job state correct across PC reconnects; images reach the dashboard 1.8 s after upload (simulated).}
+\resumeItem{Built backend, frontend and PC link in parallel on one API contract; cross-testing caught a reconnect loop.}
 \resumeItem{Bridged Claude to the user's signed-in Gemini (3 more sites in beta) through an MCP server and a Manifest V3 extension, with hub/peer election so server copies share one browser link; 240 tests.}
 \resumeItemListEnd
 
@@ -164,7 +163,7 @@
 \resumeSubHeadingListStart
 \resumeSubheading
 {6th of October University}{Cairo, Egypt}
-{B.Sc. Computer Science \& Information Systems (AI Department)}{Graduated 2026}
+{B.Sc. Computer Science \& Information Systems (AI Department)}{Coursework completed, graduation pending}
 \resumeSubheading
 {Digital Egypt Pioneers Initiative (DEPI)}{Oct 2024 -- May 2025}
 {Software Engineer Trainee, React track: React, JavaScript, Node.js, REST APIs}{Cairo, Egypt}
@@ -174,8 +173,8 @@
 \section{Additional Skills}
 \begin{itemize}[leftmargin=0.15in, label={}]
   \small{\item{
-    \textbf{Backend and Testing}{: pytest, Vitest, ASGI (Daphne, uvicorn), webhooks, Telegram Bot API, Zod, Fernet} \\
-    \textbf{Frontend}{: Tailwind CSS, shadcn/ui, next-intl (i18n, RTL), Keystatic CMS, Lighthouse, Bootstrap 5} \\
+    \textbf{Backend and Testing}{: pytest, Vitest, ASGI (Daphne, uvicorn), webhooks, Telegram Bot API, Fernet} \\
+    \textbf{Frontend}{: Tailwind CSS, shadcn/ui, next-intl (i18n, RTL), Lighthouse, Bootstrap 5} \\
     \textbf{AI and Data}{: llama.cpp, bge-m3 embeddings, JSON-schema output, PyTorch, TensorFlow, Hugging Face, Pandas} \\
     \textbf{Tools}{: Git, GitHub Actions, Playwright, Cloudflare Tunnel, Vercel, Linux CLI, Claude Code}
   }}

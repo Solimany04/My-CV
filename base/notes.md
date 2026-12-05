@@ -1,10 +1,10 @@
 # Base CV: why it looks like this (read before building any new CV)
 
-Last updated 2026-12-02 (after AI Platform v2). This file goes with `base/cv.tex` / `cv.pdf`. It explains every choice and every correction AbdurRahman made, so a new chat can build or tailor a CV without repeating the same mistakes. His corrections override anything in older CVs, older notes or the knowledge base.
+Last updated 2026-12-05 (AI Platform moved to Projects, Tbarak expanded, education wording). This file goes with `base/cv.tex` / `cv.pdf`. It explains every choice and every correction AbdurRahman made, so a new chat can build or tailor a CV without repeating the same mistakes. His corrections override anything in older CVs, older notes or the knowledge base.
 
 ## 1. Who he is and what he is after
 
-- Abdelrhman Sherif Mahmoud ("AbdurRahman"), Cairo, Egypt. Junior. B.Sc. Computer Science & Information Systems (AI Department), 6th of October University, graduated 2026 (his statement, 2026-12-03).
+- Abdelrhman Sherif Mahmoud ("AbdurRahman"), Cairo, Egypt. Junior. B.Sc. Computer Science & Information Systems (AI Department), 6th of October University, CV says "Coursework completed, graduation pending" (his choice, 2026-12-05; replaces "Graduated 2026").
 - Goal: **any technical job**: full-stack, backend, frontend or AI. Junior/entry level, remote, mainly Europe. Applying from January 2027.
 - **In his market "full-stack" means mostly backend.** Backend depth is what reviewers judge. Feedback already received: "the backend on the CV looks thin." A backend sprint on the AI Platform is planned (see `AI-Platform-backend-sprint-notes.md` in the CV knowledge base, "Backend sprint notes" tab of the BYOC KB).
 - Main stack: Python/Django + PostgreSQL + React/Next.js. TypeScript and Node second.
@@ -18,9 +18,9 @@ Last updated 2026-12-02 (after AI Platform v2). This file goes with `base/cv.tex
 | Summary | Exactly 2 lines. Current text: "Full-stack developer building AI products and automation with Django, PostgreSQL and Next.js, including self-hosted LLMs for private data. Root-cause problem solver who works fluently with remote English teams." | He wants it short, catchy, professional. It must mention working with English-speaking remote teams. It must show mindset in a few words. |
 | Local LLMs | Pitch them on **privacy**, never on cost | His view, and correct: cloud GPUs are better except for people who won't send their data to a data center. "Instead of paid cloud GPUs" was rejected. |
 | Privacy wording | "so no AI provider ever sees the data" | Accurate. Do **not** write "data never leaves the PC": job inputs pass through his Django server and are stored in Neon PostgreSQL (a cloud database). |
-| Lead entry | AI Task Platform (Full-Stack AI Developer, Volunteer, Faculty of Pharmacy, MUST University) | His strongest full-stack evidence: Django + Channels + PostgreSQL + Next.js + local LLM worker, 154 tests, CI, 19 PRs merged in 6 days. |
+| AI Task Platform | First entry under **Projects** (his request 2026-12-05), volunteer for MUST University's Faculty of Pharmacy named in the first bullet | His strongest full-stack evidence: Django + Channels + PostgreSQL + Next.js + local LLM worker, 154 tests, CI, 19 PRs merged in 6 days. |
 | "Telegram bot" | Never as a headline or first bullet | His words: a Telegram bot is not an achievement in this field and is bad for marketing. Lead with the platform. The old bot is one short last line: "Grew out of a workflow that automated quiz creation for pharmacy students: 1.1K+ quizzes, zero cloud spend." |
-| Experience order | Current tech roles, then past tech role, then Concentrix | AI Platform (May 2026 to present), RAVEN/eksaudi (Oct 2026 to present), Tbarak (Jan to Oct 2026), Concentrix (one line). |
+| Experience order | RAVEN/eksaudi (Oct 2026 to present), Tbarak (Jan to Oct 2026), Concentrix (one bullet) | AI Platform moved to Projects on 2026-12-05. |
 | Tbarak | "Software Engineer" (2026-12-03: "Digital Transformation Specialist &" dropped, reads as non-tech to full-stack reviewers and ATS; eksaudi title is "Founder & Web Developer" for the same reason), **Tbarak Textiles, Jan 2026 to Oct 2026** | It was a **job, not freelance**, and it **ended in October 2026**. Older notes saying "freelance, fixed fee, on call" are wrong. |
 | Concentrix | One two-line bullet (2026-12-04, his corrections): "Explored the software architecture of a top global tech company's enterprise CRM while resolving English cases in it under pressure and conflicting demands, as one of the floor's top performers in my first corporate job." | Written for a technical recruiter: keep "enterprise CRM" (a tech word in a non-tech job), "under pressure", "conflicting demands" and exploring the CRM's software architecture (his addition). "First corporate job", not "first professional job": Tbarak (Jan 2026) was an earlier job. Do NOT add KPIs, quality audits or other call-center terms. Still last in Experience. Don't name the client company. "Top performers" is his own assessment; no formal ranking. |
 | Skills section | At the **bottom** of the page | HR does not read skills first. It stays for ATS keyword matching. Each tech entry also opens with its own "Tech Stack" line. |
@@ -62,9 +62,14 @@ Last updated 2026-12-02 (after AI Platform v2). This file goes with `base/cv.tex
 - 2 to 4 bullets per tech entry: action verb, what, how, measurable result.
 - Links: name headings link to the repo or live site (AI-Platform repo, tbarak.org, PAB repo, eksaudi.com).
 
+## 5b. Tbarak entry (2026-12-05, his corrections)
+
+- Do **not** sell "bilingual / right-to-left" as an achievement (his words: "not a thing"). next-intl (i18n, RTL) stays only in Additional Skills.
+- 4 bullets: site + Keystatic CMS at $0 on Cloudflare Pages; performance pass (perf branch merged into master 2026-12-02, so the numbers are live); bot-resistant contact form; static-export decision with WhatsApp contact.
+- Contact form is real code on branch `draft/contact-form` of Solimany04/tbarak-landing-page: Next.js route handler with honeypot, shared Zod schema, strict phone check (libphonenumber-js), Upstash sliding-window rate limit (5 per 10 min), Cloudflare Turnstile, Resend notification + auto-reply. Not deployed (the live site is a static export); the bullet says it was kept on its own branch.
+
 ## 6. Open items
 
-- Tbarak `perf` PR: open and merge it, or add "on the preview build".
 - Portfolio site is built (Next.js static export) but not online yet: he needs to create an empty GitHub repo `portfolio`; then its link goes in the CV header.
 - Demo GIFs for AI-Platform (recorded on his PC via Claude in Chrome) and PAB (his screen recording, trimmed).
 - Backend sprint (v2) is on the CV. Next numbers to add only once measured: chat summary speed on his PC.
