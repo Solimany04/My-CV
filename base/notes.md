@@ -1,6 +1,6 @@
 # Base CV: why it looks like this (read before building any new CV)
 
-Last updated 2026-12-05 (AI Platform moved to Projects, Tbarak expanded, education wording). This file goes with `base/cv.tex` / `cv.pdf`. It explains every choice and every correction AbdurRahman made, so a new chat can build or tailor a CV without repeating the same mistakes. His corrections override anything in older CVs, older notes or the knowledge base.
+Last updated 2026-12-06 (eksaudi: title Software Engineer, Oct to Dec 2026, website rebuild and Ordira bullets). This file goes with `base/cv.tex` / `cv.pdf`. It explains every choice and every correction AbdurRahman made, so a new chat can build or tailor a CV without repeating the same mistakes. His corrections override anything in older CVs, older notes or the knowledge base.
 
 ## 1. Who he is and what he is after
 
@@ -20,8 +20,8 @@ Last updated 2026-12-05 (AI Platform moved to Projects, Tbarak expanded, educati
 | Privacy wording | "so no AI provider ever sees the data" | Accurate. Do **not** write "data never leaves the PC": job inputs pass through his Django server and are stored in Neon PostgreSQL (a cloud database). |
 | AI Task Platform | First entry under **Projects** (his request 2026-12-05), volunteer for MUST University's Faculty of Pharmacy named in the first bullet | His strongest full-stack evidence: Django + Channels + PostgreSQL + Next.js + local LLM worker, 154 tests, CI, 19 PRs merged in 6 days. |
 | "Telegram bot" | Never as a headline or first bullet | His words: a Telegram bot is not an achievement in this field and is bad for marketing. Lead with the platform. The old bot is one short last line: "Grew out of a workflow that automated quiz creation for pharmacy students: 1.1K+ quizzes, zero cloud spend." |
-| Experience order | eksaudi (Oct 2026 to present), Tbarak (Jan to Oct 2026), Concentrix (one bullet) | AI Platform moved to Projects on 2026-12-05. |
-| Tbarak | "Software Engineer" (2026-12-03: "Digital Transformation Specialist &" dropped, reads as non-tech to full-stack reviewers and ATS; eksaudi entry is "Web Developer, eksaudi" with no RAVEN Agency mention (his request 2026-12-06)), **Tbarak Textiles, Jan 2026 to Oct 2026** | It was a **job, not freelance**, and it **ended in October 2026**. Older notes saying "freelance, fixed fee, on call" are wrong. |
+| Experience order | eksaudi (Oct to Dec 2026, ended 2026-12-06), Tbarak (Jan to Oct 2026), Concentrix (one bullet) | AI Platform moved to Projects on 2026-12-05. |
+| Tbarak | "Software Engineer" (2026-12-03: "Digital Transformation Specialist &" dropped, reads as non-tech to full-stack reviewers and ATS; eksaudi entry is "Software Engineer, eksaudi" (his request 2026-12-06, was Web Developer) with no RAVEN Agency mention), **Tbarak Textiles, Jan 2026 to Oct 2026** | It was a **job, not freelance**, and it **ended in October 2026**. Older notes saying "freelance, fixed fee, on call" are wrong. |
 | Concentrix | One two-line bullet (2026-12-04, his corrections): "Explored the software architecture of a top global tech company's enterprise CRM while resolving English cases in it under pressure and conflicting demands, as one of the floor's top performers in my first corporate job." | Written for a technical recruiter: keep "enterprise CRM" (a tech word in a non-tech job), "under pressure", "conflicting demands" and exploring the CRM's software architecture (his addition). "First corporate job", not "first professional job": Tbarak (Jan 2026) was an earlier job. Do NOT add KPIs, quality audits or other call-center terms. Still last in Experience. Don't name the client company. "Top performers" is his own assessment; no formal ranking. |
 | Skills section | At the **bottom** of the page | HR does not read skills first. It stays for ATS keyword matching. Each tech entry also opens with its own "Tech Stack" line. |
 | Automation keywords | Allowed only with proof | Webhooks (Telegram webhooks), background job queues with Celery and Redis (first quiz bot), browser automation with Playwright (PAB), GitHub Actions. **Never** add n8n, Zapier, Make, Airflow, RPA or UiPath unless he has used them. |
@@ -61,6 +61,12 @@ Last updated 2026-12-05 (AI Platform moved to Projects, Tbarak expanded, educati
 - Bullet length on A4: a line holds about 108 to 110 characters. Aim for one full line (90 to 105) or two near-full lines (190 to 210). **No orphan words** on a last line; render the page and look.
 - 2 to 4 bullets per tech entry: action verb, what, how, measurable result.
 - Links: name headings link to the repo or live site (AI-Platform repo, tbarak.org, PAB repo, eksaudi.com).
+
+## 5a. eksaudi entry (2026-12-06, his requests)
+
+- Title Software Engineer, Oct 2026 to Dec 2026 (work ended 2026-12-06). 3 bullets: the eksaudi.com rebuild (Next.js 16, TypeScript, Tailwind v4, shadcn/ui, type-checked build, $0 on Cloudflare; auto-deploy not claimed, first Workers build pending); Ordira deployment, framed by him as "side work for eksaudi"; one line on the mobile inbox system design and AI chat-quality review planning (specs and PRDs, not built).
+- Ordira facts come from his Ordira HANDOFF.md section 11: deployment and DevOps lead on Hagar's multi-tenant CRM (React 19, NestJS 11, PostgreSQL 18); live on Northflank + Neon on 2026-11-22, zero cost, in one day; PR #1 (build fixes) and PR #2 (single-container Docker setup) merged, Claude wrote and tested the files, he reviewed and deployed. Interview answers: one container for the SameSite cookie and live updates, Neon pooling off for LISTEN/NOTIFY, Postgres 18 for uuidv7().
+- Tailwind and shadcn/ui left Additional Skills (now named in the eksaudi bullet).
 
 ## 5b. Tbarak entry (2026-12-05, his corrections)
 
