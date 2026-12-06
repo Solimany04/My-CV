@@ -1,0 +1,184 @@
+%-------------------------
+% Tailored for Cyparta Software House (Django software house, 6th of October City), 2026-12-06
+% Built from Jake Gutierrez's resume template (MIT), same as the master CV.
+% A4 for the European market. Tailor per job in applications/<folder>/cv.tex.
+%-------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\hypersetup{
+  pdftitle={Abdelrhman Sherif Mahmoud - CV},
+  pdfauthor={Abdelrhman Sherif Mahmoud},
+  pdfsubject={Python/Django Full-Stack Developer},
+  pdfkeywords={Python, Django, Django REST Framework, PostgreSQL, Docker, Celery, Redis, React, Next.js, LLM}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% A short underlined link
+\newcommand{\lnk}[2]{\href{#1}{\underline{#2}}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  \textbf{\Huge \scshape Abdelrhman Sherif Mahmoud} \\ \vspace{4pt}
+  \small Full-Stack Developer $|$ Python, Django REST Framework, PostgreSQL, Docker, Next.js, LLM Integration $|$ Cairo, Egypt \\ \vspace{2pt}
+  \small +201152563361 $|$ \lnk{mailto:abdurrahman.sherif.24@outlook.com}{abdurrahman.sherif.24@outlook.com} $|$
+  \lnk{https://linkedin.com/in/abdurrahman-sherif}{linkedin.com/in/abdurrahman-sherif} $|$
+  \lnk{https://github.com/Solimany04}{github.com/Solimany04}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    Full-stack developer building Django REST APIs with PostgreSQL, Celery and Docker, plus Next.js and self-hosted LLM features for private data. Root-cause problem solver who works fluently with English-speaking teams.
+  }}
+\end{itemize}
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/AI-Platform}{\textbf{AI Task Platform}} $|$ \emph{Django, DRF, Channels, PostgreSQL, Celery, Redis, Docker, Next.js}}{May 2026 -- Present}
+\resumeItemListStart
+\resumeItem{Built a bring-your-own-compute AI platform for MUST University's Faculty of Pharmacy (volunteer): Django and Next.js send jobs via WebSocket to a user's PC running a local LLM, so no AI provider ever sees the data.}
+\resumeItem{Built a versioned REST API with hashed keys, idempotent jobs, rate limits, paging and OpenAPI docs.}
+\resumeItem{Moved delivery to Celery and Redis with retries, backoff and scheduled reapers that requeue stuck jobs.}
+\resumeItem{Load-tested with Locust on a 10K-job database: 517.4 jobs/min end to end with 40 simulated workers and zero duplicate claims; 4 server processes lifted reads from 52.94 to 120 req/s and p95 from 770 to 240 ms.}
+\resumeItem{Added private chat summaries and semantic search that run on the user's PC; 247 tests, CI on every PR.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ \emph{Django, Channels, PostgreSQL, Next.js, MCP}}{Nov -- Dec 2026}
+\resumeItemListStart
+\resumeItem{Built a Django, DRF and PostgreSQL backend for a web dashboard where users send prompts to their own PC and keep a job history, gallery and prompt library, with device and site status pushed live over WebSockets.}
+\resumeItem{Kept job state correct across PC reconnects; images reach the dashboard 1.8 s after upload (simulated).}
+\resumeItem{Bridged Claude to the user's signed-in Gemini (3 more sites in beta) through an MCP server and a Manifest V3 extension, with hub/peer election so server copies share one browser link; 240 tests.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{\lnk{https://eksaudi.com}{Web Developer}}{Oct 2026 -- Dec 2026}
+{eksaudi}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Rebuilt \lnk{https://eksaudi.com}{eksaudi.com} for a 27-year-old Cairo blanket shop as a Next.js 16 and TypeScript static site with Tailwind v4 and shadcn/ui, type-checked on every build, at zero hosting cost on Cloudflare.}
+\resumeItem{Ran a partner's multi-tenant CRM (NestJS, PostgreSQL, Docker) locally, mapped its architecture and database access, and built a demo tenant with customers, orders and chats, merged into its repo.}
+\resumeItemListEnd
+
+\resumeSubheading
+{\lnk{https://tbarak.org}{Software Engineer}}{Jan 2026 -- Oct 2026}
+{Tbarak Textiles}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Built tbarak.org in Next.js and TypeScript for a Cairo textile manufacturer, with a git-based CMS (Keystatic) the owner's team edits without a developer, at zero monthly hosting cost on Cloudflare Pages.}
+\resumeItem{Led a performance pass that raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\%, tracing a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs.}
+\resumeItem{Built a bot-resistant contact form: a Next.js route handler chaining a honeypot, Zod and phone validation, Upstash rate limiting and Cloudflare Turnstile before Resend emails.}
+\resumeItem{When the owner ruled out server fees, re-architected the site as a static export with WhatsApp contact and kept the form on its own branch, acting as the technical voice between him, the designer and a DevOps engineer.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Customer Service Agent}{Jul 2026 -- Present}
+{Concentrix}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Explored the software architecture of a top global tech company's enterprise CRM while resolving English cases in it under pressure and conflicting demands, as one of the floor's top performers in my first corporate job.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{6th of October University}{Cairo, Egypt}
+{B.Sc. Computer Science \& Information Systems (AI Department)}{Coursework completed, graduation pending}
+\resumeSubheading
+{Digital Egypt Pioneers Initiative (DEPI)}{Oct 2024 -- May 2025}
+{Software Engineer Trainee, React track: React, JavaScript, Node.js, REST APIs}{Cairo, Egypt}
+\resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Additional Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Backend and Testing}{: pytest, Vitest, ASGI (Daphne, uvicorn), webhooks, Telegram Bot API, Fernet} \\
+    \textbf{Frontend}{: next-intl (i18n, RTL), Lighthouse, Bootstrap 5} \\
+    \textbf{AI and Data}{: llama.cpp, bge-m3 embeddings, JSON-schema output, PyTorch, TensorFlow, Hugging Face, Pandas} \\
+    \textbf{Tools}{: Git, GitHub Actions, Playwright, Cloudflare Tunnel, Vercel, Linux CLI, Claude Code}
+  }}
+\end{itemize}
+
+%-------------------------------------------
+\end{document}
