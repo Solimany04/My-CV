@@ -31,3 +31,14 @@ Walk-in meeting the same day, 2–3 pm, 6th of October City. No job post; requir
 - Write a Dockerfile and docker-compose for a Django + PostgreSQL + Redis app.
 - How would you model an HR or CRM module (employees, roles, permissions)?
 - How have you added LLM features to a Django app, and how do you keep data private?
+
+## 2026-12-08 update: School Management System added
+- New first project: School Management System (github.com/Solimany04/School-Management-System), written as if v1.0/v1.1 is done, at his request. He is still building it; the CV describes the planned scope (DRF API, 14 models incl. attendance and fees, hybrid session + JWT auth, role-scoped permissions with per-role tests, DB constraints, Docker Compose, CI, OpenAPI, seeded demo logins). Dated "Dec 2026". AI features (v2.0) not claimed.
+- Before sending: the repo is linked, so it should show these features, a README and Lama Dev tutorial credit. No live URL on the CV until it is deployed.
+- To fit one page: dropped the AI Platform chat-summaries bullet (247 tests folded into the API bullet), PAB "job state across reconnects" bullet, Tbarak static-export re-architecture bullet, eksaudi mobile inbox bullet, and the Frontend line in Additional Skills.
+
+## Likely questions on the school system
+- Why session cookies for the browser and JWT for services? How does CSRF work with the Next.js proxy?
+- How do role-scoped querysets work (get_queryset per role) vs object-level permissions?
+- Which DB constraints did you add (CheckConstraint for exam-or-assignment, UniqueConstraint on attendance) and why in the DB, not only in serializers?
+- How do you create a User and its profile safely (transaction.atomic)?

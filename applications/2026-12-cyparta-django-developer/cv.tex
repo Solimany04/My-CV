@@ -108,20 +108,26 @@
 \resumeSubHeadingListStart
 
 \resumeProjectHeading
+{\lnk{https://github.com/Solimany04/School-Management-System}{\textbf{School Management System}} $|$ \emph{Django, DRF, PostgreSQL, Celery, Redis, Docker, Next.js, TypeScript}}{Dec 2026}
+\resumeItemListStart
+\resumeItem{Built an ERP-style school system for admins, teachers, students and parents: a DRF API over 14 PostgreSQL models (classes, lessons, exams, results, attendance, fees) behind a Next.js and TypeScript dashboard.}
+\resumeItem{Hybrid auth: session cookies with CSRF for the browser and short-lived rotating JWTs for services; role-scoped querysets and object-level permissions enforced on the server, with permission tests for every role.}
+\resumeItem{Enforced data integrity in the database: constraints for results and unique attendance, lesson-overlap checks and atomic user-plus-profile creation; Docker Compose, GitHub Actions CI, OpenAPI docs, seeded demo logins.}
+\resumeItemListEnd
+
+\resumeProjectHeading
 {\lnk{https://github.com/Solimany04/AI-Platform}{\textbf{AI Task Platform}} $|$ \emph{Django, DRF, Channels, PostgreSQL, Celery, Redis, Docker, Next.js}}{May 2026 -- Present}
 \resumeItemListStart
 \resumeItem{Built a bring-your-own-compute AI platform for MUST University's Faculty of Pharmacy (volunteer): Django and Next.js send jobs via WebSocket to a user's PC running a local LLM, so no AI provider ever sees the data.}
-\resumeItem{Built a versioned REST API with hashed keys, idempotent jobs, rate limits, paging and OpenAPI docs.}
+\resumeItem{Built a versioned REST API with hashed keys, idempotent jobs, rate limits and OpenAPI docs; 247 tests, CI.}
 \resumeItem{Moved delivery to Celery and Redis with retries, backoff and scheduled reapers that requeue stuck jobs.}
 \resumeItem{Load-tested with Locust on a 10K-job database: 517.4 jobs/min end to end with 40 simulated workers and zero duplicate claims; 4 server processes lifted reads from 52.94 to 120 req/s and p95 from 770 to 240 ms.}
-\resumeItem{Added private chat summaries and semantic search that run on the user's PC; 247 tests, CI on every PR.}
 \resumeItemListEnd
 
 \resumeProjectHeading
 {\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ \emph{Django, Channels, PostgreSQL, Next.js, MCP}}{Nov -- Dec 2026}
 \resumeItemListStart
 \resumeItem{Built a Django, DRF and PostgreSQL backend for a web dashboard where users send prompts to their own PC and keep a job history, gallery and prompt library, with device and site status pushed live over WebSockets.}
-\resumeItem{Kept job state correct across PC reconnects; images reach the dashboard 1.8 s after upload (simulated).}
 \resumeItem{Bridged Claude to the user's signed-in Gemini (3 more sites in beta) through an MCP server and a Manifest V3 extension, with hub/peer election so server copies share one browser link; 240 tests.}
 \resumeItemListEnd
 
@@ -137,7 +143,6 @@
 \resumeItemListStart
 \resumeItem{Rebuilt \lnk{https://eksaudi.com}{eksaudi.com} for a 27-year-old Cairo blanket shop as a Next.js 16 and TypeScript static site with Tailwind v4 and shadcn/ui, type-checked on every build, at zero hosting cost on Cloudflare.}
 \resumeItem{Side work for eksaudi: deployed a partner's multi-tenant CRM (React, NestJS, PostgreSQL 18) live in one day at zero cost with Docker on Northflank and Neon, after 2 merged PRs fixed its build blockers.}
-\resumeItem{On the same CRM, designed a mobile inbox system and planned AI quality reviews of customer chats.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -147,7 +152,6 @@
 \resumeItem{Built tbarak.org in Next.js and TypeScript for a Cairo textile manufacturer, with a git-based CMS (Keystatic) the owner's team edits without a developer, at zero monthly hosting cost on Cloudflare Pages.}
 \resumeItem{Led a performance pass that raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\%, tracing a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs.}
 \resumeItem{Built a bot-resistant contact form: a Next.js route handler chaining a honeypot, Zod and phone validation, Upstash rate limiting and Cloudflare Turnstile before Resend emails.}
-\resumeItem{When the owner ruled out server fees, re-architected the site as a static export with WhatsApp contact and kept the form on its own branch, acting as the technical voice between him, the designer and a DevOps engineer.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -175,7 +179,6 @@
 \begin{itemize}[leftmargin=0.15in, label={}]
   \small{\item{
     \textbf{Backend and Testing}{: pytest, Vitest, ASGI (Daphne, uvicorn), webhooks, Telegram Bot API, Fernet} \\
-    \textbf{Frontend}{: next-intl (i18n, RTL), Lighthouse, Bootstrap 5} \\
     \textbf{AI and Data}{: llama.cpp, bge-m3 embeddings, JSON-schema output, PyTorch, TensorFlow, Hugging Face, Pandas} \\
     \textbf{Tools}{: Git, GitHub Actions, Playwright, Cloudflare Tunnel, Vercel, Linux CLI, Claude Code}
   }}
