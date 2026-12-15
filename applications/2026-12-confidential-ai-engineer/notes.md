@@ -32,6 +32,11 @@ Keywords (26): AI Engineer, Python, Large Language Models, LLM APIs, AI agents, 
 - After: 23/26 on the first count; with the eksaudi review bullet, "evaluate", "review" and "flags" language is added, but "monitor" and "troubleshoot" are still not literal words on the CV (missing: banking / financial services, monitor, troubleshoot)
 - Some matches are partial: "AI agents" is matched by AI coding agents he directed and the course's ReAct agents; "orchestration" by job dispatch; "state management" by job state; "evaluate performance" by manual checks and a load test.
 
+## Keyword round 2 (2026-12-15, his gap table)
+
+Added with real evidence: "AI agents" built with LangGraph (ReAct) and LangChain (Training, course work); "workflow" and "job execution" (AI Platform job workflow); "task completion" (a bad question is skipped so the job still completes); "performance" (2,000-job Locust load test); "secure system design" (AI Platform bullet and Skills); "analyzed and evaluated output" and "problem-solving" (RAG bullet, Concentrix); "integrated ... as an MCP tool" (PAB).
+Not claimed, no evidence: enterprise integrations (a CRM deploy and webhooks are not enterprise integrations), banking and financial services, and agent orchestration frameworks in his own code. "Agent execution management" is covered only as job execution management.
+
 ## Gaps (not on the CV)
 
 - No independent AI agent project. The LangGraph ReAct agents are NVIDIA course exercises, so they are on the CV as training, not as a project. He said he built course projects (a semantic analysis one) but gave no name, so none is listed.

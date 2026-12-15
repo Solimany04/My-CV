@@ -111,17 +111,17 @@
 {\lnk{https://github.com/Solimany04/AI-Platform}{\textbf{AI Task Platform}} $|$ \emph{Python, Django, Channels, PostgreSQL, Celery, Redis, llama.cpp}}{May 2026 -- Present}
 \resumeItemListStart
 \resumeItem{Built an AI platform for MUST University's Faculty of Pharmacy (volunteer): Django orchestrates LLM jobs over WebSocket on a user's PC running a local model, so no AI provider ever sees the data.}
-\resumeItem{Engineered prompts, English and Arabic few-shot examples and a strict JSON schema so a 3B local model returns valid structured quizzes; a bad question is skipped instead of failing the job.}
-\resumeItem{Added retrieval-augmented generation (RAG) for private chat summaries (bge-m3, cosine search, all local); evaluated output against the chat, caught an invented voice-note quote and added prompt guardrails.}
-\resumeItem{Managed job state, error handling and failure recovery: Celery retries, stuck-job reapers, worker heartbeats with reconnect backoff, and row locks for zero duplicate claims in a 2,000-job load test.}
-\resumeItem{Secured it with hashed API keys, Fernet-encrypted secrets, per-key rate limits and owner-scoped jobs.}
+\resumeItem{Engineered prompts, English and Arabic few-shot examples and a strict JSON schema so a 3B local model returns valid structured quizzes; a bad question is skipped, so the job still completes.}
+\resumeItem{Added retrieval-augmented generation (RAG) for chat summaries (bge-m3, cosine search, all local); analyzed and evaluated output against the chat, caught an invented voice-note quote and added prompt guardrails.}
+\resumeItem{Designed the job workflow and managed job execution, state, error handling and failure recovery: Celery retries, stuck-job reapers, heartbeats, row locks; zero duplicate claims in a 2,000-job Locust load test.}
+\resumeItem{Applied secure system design: hashed API keys, encrypted secrets, per-key rate limits, owner-scoped jobs.}
 \resumeItem{Directed AI coding agents through 32 merged PRs, each held for my code review, tests and approval.}
 \resumeItemListEnd
 
 \resumeProjectHeading
 {\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ \emph{Django, DRF, Channels, PostgreSQL, MCP}}{Nov -- Dec 2026}
 \resumeItemListStart
-\resumeItem{Exposed the user's signed-in Gemini to Claude as a Model Context Protocol (MCP) tool through a Manifest V3 extension; hub/peer election lets server copies share one browser link; 240 tests.}
+\resumeItem{Integrated the user's signed-in Gemini with Claude as a Model Context Protocol (MCP) tool through a Manifest V3 extension; hub/peer election lets server copies share one browser link; 240 tests.}
 \resumeItemListEnd
 
 \resumeProjectHeading
@@ -155,7 +155,7 @@
 {Customer Service Agent}{Jul 2026 -- Present}
 {Concentrix}{Cairo, Egypt}
 \resumeItemListStart
-\resumeItem{Explored the software architecture of a top global tech company's enterprise CRM while resolving English cases in it under pressure and conflicting demands, as one of the floor's top performers in my first corporate job.}
+\resumeItem{Explored the software architecture of a top global tech company's enterprise CRM while solving customer problems in English under pressure, as one of the floor's top performers in my first corporate job.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -179,7 +179,7 @@
 \resumeProjectHeading
 {\textbf{NVIDIA AI for All: Generative AI} $|$ \emph{10-day track promoted by ITI}}{Sep 2025}
 \resumeItemListStart
-\resumeItem{Hands-on LangChain (LCEL, chains), LangGraph ReAct agents, Pydantic output schemas, LLM APIs through the OpenAI library and prompt engineering.}
+\resumeItem{Built AI agents with LangGraph (ReAct) and LangChain (LCEL chains), with Pydantic output schemas, LLM APIs through the OpenAI library and prompt engineering.}
 \resumeItemListEnd
 \resumeSubHeadingListEnd
 
@@ -189,7 +189,7 @@
   \small{\item{
     \textbf{AI and MLOps}{: llama.cpp, Qwen2.5, bge-m3, JSON-schema output, MLOps, PyTorch, TensorFlow, Hugging Face} \\
     \textbf{Backend and Data}{: Python, Django, DRF, REST APIs, PostgreSQL, Celery, Redis, webhooks, Telegram Bot API} \\
-    \textbf{Security}{: access control, CSRF, JWT rotation, hashed API keys, Fernet encryption, rate limiting, data privacy} \\
+    \textbf{Security}{: access control, secure system design, data privacy, CSRF, JWT rotation, Fernet encryption, rate limiting} \\
     \textbf{Cloud Platforms and Tools}{: Docker, GitHub Actions, Cloudflare, Vercel, Git, Linux CLI, Claude Code}
   }}
 \end{itemize}
