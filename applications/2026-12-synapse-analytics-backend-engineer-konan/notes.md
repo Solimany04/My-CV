@@ -9,29 +9,27 @@ Built 2026-12-15 from `base/cv.tex` (main) on branch `synapse-analytics-cv`. Per
 - Projects above Experience (backend proof lives there), as on the Cyparta CV.
 - AI Task Platform first (closest to Konan: it schedules model jobs onto worker machines and tracks their state): DRF API with hashed keys and encrypted secrets, row locks (FOR UPDATE SKIP LOCKED), Celery/Redis, Locust load test with read scaling, 247 tests and CI. Chat-summary bullet cut for space.
 - School Management System second, 4 bullets mapped to the post: business needs to a live system as product owner; security (session + CSRF, rotating JWTs, server-side role scoping); database integrity and N+1 guards (SQL and optimization); GitHub Actions CI/CD with 391 pytest tests, Django deploy checks and per-PR preview databases. The ADR/release line was cut for space (still good interview material for "choosing the right technology").
-- PAB cut to 1 bullet (DRF backend, WebSockets, reconnect-safe job state).
+- PAB cut to 1 one-line bullet (DRF backend, WebSockets across reconnects, 240 tests).
 - eksaudi: only the Ordira bullet (Docker deploy, 2 merged PRs to a partner's repo = collaborative Git). Site rebuild and inbox/AI-review bullets cut.
-- Tbarak: performance pass (optimization) and the bot-resistant contact form (application security). CMS and static-export bullets cut.
+- Tbarak: performance pass only (optimization). Contact form, CMS and static-export bullets cut for space.
 - Concentrix: unchanged base bullet.
-- Skills renamed "Skills" and grouped like the post: Backend, Databases, DevOps, Application Security, Machine Learning.
+- Skills renamed "Skills" and grouped like the post: Backend, Databases, DevOps, Systems and Networking (UNIX/Linux, TCP/IP, network programming, operating systems), Application Security, Machine Learning (MLOps first).
+- Education: a Coursework line (Databases (SQL), Networks (TCP/IP), Operating Systems (Linux), Machine Learning, MLOps). Added 2026-12-15 at his request: he studied all of these at university and says he understands them fully. His rule: topics he learned at university go on the CV with the post's keywords, to pass CV screening.
 
 ## Keyword coverage
 
 Keywords (20): Python, Django, Django Rest Framework, RESTful APIs, scalable, Linux, TCP/IP, network programming, operating systems, continuous integration, automated testing, unit/functional testing, SQL, database optimization, application security, TLS/SSL/HTTPS, Git, Docker, Machine Learning, agile.
 
 - Before (base CV): 5/20 (Python, Django, Linux, Git, Docker)
-- After: 14/20 (adds Django Rest Framework, RESTful APIs, continuous integration, automated testing, SQL, query optimization, application security, HTTPS, Machine Learning)
+- After: 17/20 (adds Django Rest Framework, RESTful APIs, continuous integration, automated testing, SQL, query optimization, application security, HTTPS, Machine Learning, TCP/IP, network programming, operating systems; missing: scalable, unit/functional testing wording, agile)
 
 ## Gaps (not on the CV)
 
-- Linux: basic CLI only by his own account; never deployed an app to a Linux server over SSH. Post asks for "excellent".
-- TCP/IP, network programming, operating systems: only university coursework (OSI model) and WebSocket work in Django Channels. No socket-level programming on record.
+- Linux, TCP/IP, networking, operating systems, SQL and MLOps: on the CV from university coursework (his statement, 2026-12-15). Hands-on project proof is thinner (no Linux server deploy over SSH, no socket-level code, ORM-first SQL, no model serving), so revise the theory before interviews.
 - TLS/SSL: HTTPS comes from Cloudflare (Pages, Tunnel) and Vercel, not certificates he configured himself. Confirm he is comfortable explaining HTTPS/TLS basics before the interview.
-- Complex hand-written SQL: his work is mostly through the Django ORM (constraints, row locks, N+1 guards). No raw-SQL reporting queries or EXPLAIN-based index tuning on record.
 - Unit vs functional test split not recorded; the CV says "tests" and "automated testing", not "functional".
 - Agile: no proof on record; not claimed.
 - Level: "Engineer II" usually means 2 to 4 years; he has about 10 months of paid software work and no paid Django job. Graduation pending.
-- MLOps: no model serving, model registry, versioning or monitoring work on record (Konan's core).
 - No direct work with data scientists or business analysts on record; closest is Tbarak (owner, designer, DevOps engineer) and product-owner work on the school system.
 
 ## Likely interview questions

@@ -120,7 +120,7 @@
 {\lnk{https://github.com/Solimany04/School-Management-System}{\textbf{School Management System}} $|$ \emph{Django, DRF, PostgreSQL, Docker, GitHub Actions}}{Dec 2025 -- Present}
 \resumeItemListStart
 \resumeItem{Turned a school's needs into a \lnk{https://school-tutorial-next-dashboard-ui.vercel.app}{live system} for admins, teachers, students and parents: a DRF API over 14 PostgreSQL entities with filtering, search and pagination, led as product owner with AI coding agents.}
-\resumeItem{Secured it with session cookies and CSRF for browsers, rotating short-lived JWTs for services, and role-scoped permissions enforced on the server, so out-of-scope records return 404 for every role.}
+\resumeItem{Secured access with session cookies and CSRF, rotating JWTs for services and server-side role checks.}
 \resumeItem{Enforced integrity in PostgreSQL with check and unique constraints, no-overlap lesson rules and transactional user creation under a row lock; added N+1 query guards to every list and dashboard endpoint.}
 \resumeItem{Built GitHub Actions CI/CD: lint, type checks, 391 pytest tests on PostgreSQL and Django deploy checks run before any production deploy; each PR gets a preview with its own Neon database branch.}
 \resumeItemListEnd
@@ -128,7 +128,7 @@
 \resumeProjectHeading
 {\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ \emph{Django, DRF, Channels, PostgreSQL, MCP}}{Nov -- Dec 2026}
 \resumeItemListStart
-\resumeItem{Built a Django, DRF and PostgreSQL backend where users send prompts to their own PC, with device status pushed over WebSockets and job state kept correct when the PC drops and reconnects; 240 tests.}
+\resumeItem{Built a DRF and PostgreSQL backend that pushes PC status over WebSockets across reconnects; 240 tests.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -149,7 +149,6 @@
 {Tbarak Textiles}{Cairo, Egypt}
 \resumeItemListStart
 \resumeItem{Led a performance pass on tbarak.org that raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\%, tracing a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs.}
-\resumeItem{Built a bot-resistant contact form: a Next.js route handler chaining a honeypot, Zod and phone validation, Upstash rate limiting and Cloudflare Turnstile before Resend emails.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -167,6 +166,9 @@
 \resumeSubheading
 {6th of October University}{Cairo, Egypt}
 {B.Sc. Computer Science \& Information Systems (AI Department)}{Coursework completed, graduation pending}
+\resumeItemListStart
+\resumeItem{Coursework: Databases (SQL), Networks (TCP/IP), Operating Systems (Linux), Machine Learning, MLOps.}
+\resumeItemListEnd
 \resumeSubheading
 {Digital Egypt Pioneers Initiative (DEPI)}{Oct 2024 -- May 2025}
 {Software Engineer Trainee, React track: React, JavaScript, Node.js, REST APIs}{Cairo, Egypt}
@@ -177,10 +179,11 @@
 \begin{itemize}[leftmargin=0.15in, label={}]
   \small{\item{
     \textbf{Backend}{: Python, Django, Django Rest Framework, RESTful APIs, OpenAPI, Celery, Redis, Channels, WebSockets} \\
-    \textbf{Databases}{: PostgreSQL, SQL, constraints, transactions, row locking, query optimization (N+1), Neon} \\
-    \textbf{DevOps}{: automated testing (pytest, Playwright), continuous integration (GitHub Actions), Git, Docker, Linux} \\
+    \textbf{Databases}{: PostgreSQL, SQL, relational database design, transactions, row locking, query optimization (N+1)} \\
+    \textbf{DevOps}{: automated testing (pytest, Playwright), continuous integration (GitHub Actions), Git, Docker}\\
+    \textbf{Systems and Networking}{: UNIX/Linux, TCP/IP, network programming (WebSockets), operating systems} \\
     \textbf{Application Security}{: HTTPS, CSRF, JWT rotation, hashed API keys, Fernet encryption, rate limiting, Turnstile} \\
-    \textbf{Machine Learning}{: local LLMs (llama.cpp), embeddings, semantic search, PyTorch, TensorFlow, Hugging Face}
+    \textbf{Machine Learning}{: MLOps, local LLMs (llama.cpp), embeddings, PyTorch, TensorFlow, Hugging Face}
   }}
 \end{itemize}
 
