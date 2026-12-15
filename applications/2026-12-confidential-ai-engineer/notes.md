@@ -41,6 +41,10 @@ Not claimed, no evidence: enterprise integrations (a CRM deploy and webhooks are
 
 New from him: evaluation in the AI Platform used logs, test sets and manual review (now in the RAG bullet); he connected a local Gemma model to Claude Code and Cursor for coding and code completion (now in the last AI Platform bullet). He skipped the enterprise-integration question, so none is claimed. "AI agent I built": he named the Telegram bot and the Gemma-with-Claude-Code/Cursor setup; neither is an agent with tools he built, so the CV says "connected", not "built an agent". "Finance": he said the School Management System, but the KB says it has no fees module yet (planned for v1.4), so no finance claim is made.
 
+## Problem solving (his request, 2026-12-15)
+
+He says problem solving is critical and he has been a technical problem solver since childhood. The CV now says it in three places: the Summary opens with "Technical problem solver and AI engineer", a new Skills row "Strengths: technical problem solving, debugging, analytical thinking, communication, collaboration", and the Concentrix bullet ("solving customer problems"). The childhood detail is not on the CV (no dated evidence); it is a good answer for the interview.
+
 ## Gaps (not on the CV)
 
 - No independent AI agent project. The LangGraph ReAct agents are NVIDIA course exercises, so they are on the CV as training, not as a project. He said he built course projects (a semantic analysis one) but gave no name, so none is listed.
