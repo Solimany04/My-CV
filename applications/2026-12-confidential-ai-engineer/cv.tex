@@ -114,7 +114,7 @@
 \resumeItem{Engineered prompts, English and Arabic few-shot examples and a strict JSON schema so a 3B local model returns valid structured quizzes; a bad question is skipped instead of failing the job.}
 \resumeItem{Added retrieval-augmented generation (RAG) for private chat summaries (bge-m3, cosine search, all local); evaluated output against the chat, caught an invented voice-note quote and added prompt guardrails.}
 \resumeItem{Managed job state, error handling and failure recovery: Celery retries, stuck-job reapers, worker heartbeats with reconnect backoff, and row locks for zero duplicate claims in a 2,000-job load test.}
-\resumeItem{Secured the pipeline with hashed API keys, Fernet-encrypted secrets, per-key rate limits and owner-scoped jobs; 247 tests and CI on every PR.}
+\resumeItem{Secured it with hashed API keys, Fernet-encrypted secrets, per-key rate limits and owner-scoped jobs.}
 \resumeItem{Directed AI coding agents through 32 merged PRs, each held for my code review, tests and approval.}
 \resumeItemListEnd
 
@@ -127,7 +127,7 @@
 \resumeProjectHeading
 {\textbf{University AI Projects} $|$ \emph{PyTorch, TensorFlow, Hugging Face, Pandas, Prophet}}{2025 -- 2026}
 \resumeItemListStart
-\resumeItem{Fine-tuned DistilBERT for named entity recognition (Gradio demo), MobileNetV2 for image classification (74\% test accuracy) and Prophet for energy demand forecasting on 1.09M records.}
+\resumeItem{Fine-tuned DistilBERT (NER), MobileNetV2 (74\% image accuracy) and Prophet forecasting on 1.09M records.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -140,14 +140,15 @@
 {\lnk{https://eksaudi.com}{Software Engineer}}{Oct 2026 -- Dec 2026}
 {eksaudi}{Cairo, Egypt}
 \resumeItemListStart
-\resumeItem{Side work for eksaudi: deployed a partner's multi-tenant CRM (React, NestJS, PostgreSQL 18) live in one day at zero cost with Docker on Northflank and Neon, after 2 merged PRs to her repo fixed its build blockers.}
+\resumeItem{Side work for eksaudi: deployed a partner's multi-tenant CRM (React, NestJS, PostgreSQL 18) live in one day at zero cost with Docker on Northflank and Neon, after 2 merged PRs fixed its build blockers.}
+\resumeItem{Specified an AI quality review of customer chats for the same CRM: an AI model flags tone, wrong info and missed sales with quotes, and owners confirm or dismiss disputes that feed later reviews (spec, not built).}
 \resumeItemListEnd
 
 \resumeSubheading
 {\lnk{https://tbarak.org}{Software Engineer}}{Jan 2026 -- Oct 2026}
 {Tbarak Textiles}{Cairo, Egypt}
 \resumeItemListStart
-\resumeItem{Acted as the technical voice between the owner, the designer and a DevOps engineer; re-architected the site as a static export when the owner ruled out server fees.}
+\resumeItem{Technical voice between owner, designer and DevOps; moved the site to a static export to drop server fees.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -168,9 +169,8 @@
 \resumeItemListStart
 \resumeItem{Coursework: Databases (SQL), Networks (TCP/IP), Operating Systems (Linux), Machine Learning, MLOps.}
 \resumeItemListEnd
-\resumeSubheading
-{Digital Egypt Pioneers Initiative (DEPI)}{Oct 2024 -- May 2025}
-{Software Engineer Trainee, React track: React, JavaScript, Node.js, REST APIs}{Cairo, Egypt}
+\resumeProjectHeading
+{\textbf{Digital Egypt Pioneers Initiative (DEPI)} $|$ \emph{Software Engineer Trainee, React track}}{Oct 2024 -- May 2025}
 \resumeSubHeadingListEnd
 
 %-----------TRAINING-----------

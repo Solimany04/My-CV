@@ -17,7 +17,8 @@ Built 2026-12-15 from `base/cv.tex` on branch `ai-engineer-cv`. Persona: Applied
 - PAB: 1 bullet, the MCP tool bridge (tool calling).
 - School Management System cut entirely: it is a Django CRUD system with no AI work, so it only proved access control, which the AI Platform bullet now carries. CSRF and JWT rotation stay in Skills (proven there).
 - University AI Projects added as one line (Persona strategy rule: one line on the AI CV): DistilBERT NER with a Gradio demo, MobileNetV2 at 74% test accuracy, Prophet forecasting on 1.09M records.
-- Experience: eksaudi Ordira deploy only (cloud platforms, Docker); Tbarak as the technical voice between owner, designer and DevOps (collaboration with technical and business teams); Concentrix unchanged.
+- Experience: eksaudi has two bullets: the Ordira CRM deploy (cloud platforms, Docker) and, added after his question on 2026-12-15, the AI quality review of customer chats, worded "Specified ... (spec, not built)" because it exists only as a PRD (Quality Review PRD, R-82 to R-96): daily AI review for tone, wrong info and missed sales with quotes, owner confirms or dismisses disputes, decided disputes feed later reviews. It covers "evaluate agent performance" and "monitor" honestly as design work. Tbarak as the technical voice between owner, designer and DevOps (collaboration with technical and business teams); Concentrix unchanged.
+- Cut for the one page to fit the eksaudi bullet: "247 tests and CI on every PR" (AI Platform), the Gradio demo and Prophet detail (University line), and the DEPI skills list (DEPI is now one line).
 - Education: Coursework line with MLOps, SQL, TCP/IP, Linux (his rule, 2026-12-15).
 - Training section (his request, 2026-12-15): NVIDIA AI for All: LangChain (LCEL, chains), LangGraph ReAct agents, Pydantic output schemas, LLM APIs through the OpenAI library, prompt engineering. Listed once, here only; the Skills section does not repeat them.
 - Skills grouped like the post, AI first: AI and MLOps, Backend and Data, Security, Cloud Platforms and Tools.
@@ -28,13 +29,13 @@ Built 2026-12-15 from `base/cv.tex` on branch `ai-engineer-cv`. Persona: Applied
 Keywords (26): AI Engineer, Python, Large Language Models, LLM APIs, AI agents, agent orchestration, tool calling, workflow, API integrations, enterprise, state management, error handling, retries, failure recovery, access control, data privacy, secure, human approval, evaluate performance, reliability, cloud platforms, MLOps, RAG, banking / financial services, monitor, troubleshoot.
 
 - Before (base CV): 9/26
-- After: 23/26 (missing: banking / financial services, monitor, troubleshoot)
+- After: 23/26 on the first count; with the eksaudi review bullet, "evaluate", "review" and "flags" language is added, but "monitor" and "troubleshoot" are still not literal words on the CV (missing: banking / financial services, monitor, troubleshoot)
 - Some matches are partial: "AI agents" is matched by AI coding agents he directed and the course's ReAct agents; "orchestration" by job dispatch; "state management" by job state; "evaluate performance" by manual checks and a load test.
 
 ## Gaps (not on the CV)
 
 - No independent AI agent project. The LangGraph ReAct agents are NVIDIA course exercises, so they are on the CV as training, not as a project. He said he built course projects (a semantic analysis one) but gave no name, so none is listed.
-- No agent orchestration framework in his own code, and no formal agent evaluation (task-completion rate, eval sets, monitoring or tracing). His evaluation was manual checking plus the Locust load test.
+- No agent orchestration framework in his own code, and no formal agent evaluation (task-completion rate, eval sets, monitoring or tracing). His evaluation was manual checking plus the Locust load test. The eksaudi AI quality review is a specification only (no model chosen yet, per the PRD's open questions); say so in the interview.
 - No runtime human-approval step in any code he wrote. The CV claims a human review gate on AI-written pull requests, which is what he does.
 - No hosted LLM API in his own projects. Gemma e4b for quiz generation runs locally; OpenAI API use is course-level only.
 - No banking or financial-services experience; no enterprise system integrations (the closest is the partner CRM deploy and the Telegram Bot API).
@@ -49,6 +50,7 @@ Keywords (26): AI Engineer, Python, Large Language Models, LLM APIs, AI agents, 
 
 ## Likely interview questions
 
+- Tell me about the AI quality review you specified for the CRM. How would you evaluate its own judgments? (Rules for timing faults, AI for tone, wrong info and missed sales; owner disputes become examples for later reviews; model and score weights still open. It is a spec, not shipped.)
 - Walk me through an AI agent from request to result: what are the tools, the state, the loop, the stop condition? (Answer from the LangGraph course exercises and the PAB MCP bridge, and say plainly which is which.)
 - How does tool calling work in PAB's MCP server? What does the model send, and what runs?
 - How would you add a human approval step before an agent sends an email or moves money? (He has the review-gate habit, not the code; talk through a pause-and-confirm state in the job table.)
