@@ -37,6 +37,10 @@ Keywords (26): AI Engineer, Python, Large Language Models, LLM APIs, AI agents, 
 Added with real evidence: "AI agents" built with LangGraph (ReAct) and LangChain (Training, course work); "workflow" and "job execution" (AI Platform job workflow); "task completion" (a bad question is skipped so the job still completes); "performance" (2,000-job Locust load test); "secure system design" (AI Platform bullet and Skills); "analyzed and evaluated output" and "problem-solving" (RAG bullet, Concentrix); "integrated ... as an MCP tool" (PAB).
 Not claimed, no evidence: enterprise integrations (a CRM deploy and webhooks are not enterprise integrations), banking and financial services, and agent orchestration frameworks in his own code. "Agent execution management" is covered only as job execution management.
 
+## Keyword round 3 (2026-12-15, his extra info)
+
+New from him: evaluation in the AI Platform used logs, test sets and manual review (now in the RAG bullet); he connected a local Gemma model to Claude Code and Cursor for coding and code completion (now in the last AI Platform bullet). He skipped the enterprise-integration question, so none is claimed. "AI agent I built": he named the Telegram bot and the Gemma-with-Claude-Code/Cursor setup; neither is an agent with tools he built, so the CV says "connected", not "built an agent". "Finance": he said the School Management System, but the KB says it has no fees module yet (planned for v1.4), so no finance claim is made.
+
 ## Gaps (not on the CV)
 
 - No independent AI agent project. The LangGraph ReAct agents are NVIDIA course exercises, so they are on the CV as training, not as a project. He said he built course projects (a semantic analysis one) but gave no name, so none is listed.
