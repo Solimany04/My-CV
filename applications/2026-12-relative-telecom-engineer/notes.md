@@ -10,7 +10,12 @@
 - Languages row added back: English matters for Motorola documentation and training.
 
 ## Cut to fit one page
-- PAB entry, Tbarak contact-form bullet, AI Platform retries bullet, "Work Style" skills row (mindset is shown in the summary and bullets).
+- PAB entry, Tbarak contact-form bullet, eksaudi site-rebuild bullet, AI Platform retries bullet, "Work Style" skills row (mindset is shown in the summary and bullets).
+
+## Taken from the IT Operations CV (2026-12-18), because they show hardware and network troubleshooting
+- AVX-512 crash diagnosis (0xc000001d on an i7-10870H) and the one-path Cloudflare tunnel.
+- Load test worded as 2,000 jobs end to end (the 10K figure on the base CV is wrong).
+- Tbarak PageSpeed numbers marked "on the preview build", as on the newest CVs.
 
 ## Keyword coverage (from his description, no written post)
 - Matched with real evidence or coursework: networking, TCP/IP, embedded systems, troubleshooting, team coordination, working under pressure, on-call work, English.

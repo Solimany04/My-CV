@@ -125,7 +125,6 @@
 {eksaudi}{Cairo, Egypt}
 \resumeItemListStart
 \resumeItem{Took over deployment of a partner's multi-tenant business system and had it live in one day at zero cost, using Docker on Northflank with a Neon PostgreSQL database, after 2 merged fixes cleared its build blockers.}
-\resumeItem{Rebuilt \lnk{https://eksaudi.com}{eksaudi.com} for a 27-year-old Cairo blanket shop as a fast static site at zero hosting cost.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -133,7 +132,7 @@
 {Tbarak Textiles}{Cairo, Egypt}
 \resumeItemListStart
 \resumeItem{Acted as the technical lead between a non-technical owner, a designer and a DevOps engineer, turning business needs into technical decisions and keeping all three working toward one plan.}
-\resumeItem{Traced a 1--2 second loading stall to its root cause (font loading) with Chrome traces and 57 test runs; the fix raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\%.}
+\resumeItem{Traced a 1--2 second loading stall to its root cause (font loading) with Chrome traces and 57 test runs; on the preview build the fix raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\%.}
 \resumeItem{When the owner ruled out server fees, re-engineered the site to run with no server, at zero monthly cost.}
 \resumeItemListEnd
 
@@ -155,7 +154,9 @@
 {\lnk{https://github.com/Solimany04/AI-Platform}{\textbf{AI Task Platform}} $|$ \emph{Python, Django, PostgreSQL, Redis, Docker, WebSockets}}{May 2026 -- Present}
 \resumeItemListStart
 \resumeItem{Engineered a distributed system for MUST University's Faculty of Pharmacy (volunteer) that sends jobs over WebSockets to users' own PCs running a local AI model, so no AI provider ever sees the data.}
-\resumeItem{Stress-tested it with 40 simulated workers on 10,000 jobs: 517 jobs per minute with zero duplicate jobs; scaling to 4 server processes cut the slowest responses (p95) from 770 to 240 ms. 247 automated tests.}
+\resumeItem{Diagnosed a crash (0xc000001d, illegal instruction) down to the hardware: new library builds needed AVX-512, which the PC's i7-10870H CPU lacks; pinned a compatible build to fix it.}
+\resumeItem{Published a home-PC service through a Cloudflare tunnel that opens one path and checks a secret header.}
+\resumeItem{Load-tested with Locust: 2,000 jobs end to end at 517 jobs per minute with zero duplicates; running 4 server processes cut p95 response time from 770 to 240 ms.}
 \resumeItemListEnd
 
 
