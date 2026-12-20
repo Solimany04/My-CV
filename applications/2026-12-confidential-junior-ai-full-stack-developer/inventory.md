@@ -45,11 +45,10 @@ Note: CV lessons says never list n8n, Make or Zapier without proof. Your 2026-12
 4. **MAYBE:** Trained his team in person; with no ads or social media, the site brought about 30 inbound B2B inquiries.
 
 ### Concentrix | Customer Service Agent | Jul 2026 - Present
-1. **KEEP:** Resolve English voice and email cases in a top global tech company's enterprise CRM, balancing client policy, team lead, quality and HR demands under pressure, as one of the floor's top performers.
-2. **KEEP:** Explored the CRM's architecture from the agent's seat: the support workflows that AI agents and chatbots automate. *Ties the job to chatbots.*
+1. **KEEP (one bullet, 2 lines):** Resolve English cases in a top global tech company's enterprise CRM under pressure and conflicting demands as one of the floor's top performers, mapping the support workflows that AI agents and chatbots automate. *Merges the two old bullets.*
 
-### Revolution Media | Freelance Frontend Developer | May 2025
-1. **MAYBE:** Built the frontend of an e-commerce store (React, Vite, Tailwind CSS): product and category pages, cart, login and an EmailJS contact form. *Shows HTML/CSS/JavaScript, but costs a full entry on one page.*
+### Revolution Media | Freelance Frontend Developer | May 2025 | Remote
+1. **KEEP:** Built a client's e-commerce frontend in React, JavaScript, HTML and Tailwind CSS: product and category pages, cart, login and an EmailJS contact form. *Paid client work; covers HTML, CSS and JavaScript.*
 
 ## AI and Full Stack Projects
 
