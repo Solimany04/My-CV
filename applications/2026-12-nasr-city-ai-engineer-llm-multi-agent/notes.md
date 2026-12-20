@@ -29,3 +29,6 @@ Missing: Azure DevOps, Semantic Kernel, vector databases (CV says vector search)
 - Why local models? (privacy, never cost)
 - RAG design: chunking, embeddings choice (bge-m3 for Arabic and English), what you would change for a vector database.
 - CI/CD: what your GitHub Actions pipeline runs; how you'd move it to Azure DevOps.
+
+## 2026-12-20 update (his request)
+Added two "In progress" bullets under AI Task Platform: a LangGraph multi-agent system (planner, writer, reviewer agents) and moving source control and CI/CD to Azure DevOps (Repos, Boards, Pipelines); Azure DevOps added to the Engineering skills line. He will build both before the interview. Once shipped, rewrite both bullets in past tense with real numbers and drop "In progress".
