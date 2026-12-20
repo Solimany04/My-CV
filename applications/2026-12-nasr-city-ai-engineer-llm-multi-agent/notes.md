@@ -9,6 +9,7 @@ Built 2026-12-20 from the 2026-12-15 AI Engineer CV, updated with the newest fac
 - NVIDIA track: LangGraph ReAct agents and LangChain chains (preferred frameworks).
 - eksaudi: business requirements turned into an LLM chat-review spec for an enterprise CRM, plus production deploy.
 - Coursework adds Intelligent Autonomous Systems.
+- Summary: hands-on with AI agents in all his work since 2022 and technical problem solver since childhood (his words, 2026-12-20).
 
 ## Keyword coverage (hand count, 30 terms from the post)
 Before (2026-12-15 CV): 11/30. After: 26/30.
