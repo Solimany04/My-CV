@@ -54,7 +54,7 @@
 % Custom commands
 \newcommand{\resumeItem}[1]{
   \item\small{
-    {#1 \vspace{1pt}}
+    {#1 \vspace{-2pt}}
   }
 }
 
@@ -113,7 +113,7 @@
 \resumeItemListStart
 \resumeItem{Took a 27-year-old Cairo shop online with its owner; led a team of 7 to 100+ orders in 15 days.}
 \resumeItem{Designed an AI quality review for its Egyptian Arabic sales chats (PRD): rule checks for reply time, an LLM flagging tone, wrong info and missed sales with quoted evidence, and human dispute of each flag.}
-\resumeItem{Deployed a partner's multi-tenant CRM (React, NestJS, PostgreSQL 18) to production in one day with Docker on Northflank and Neon, built its customer demo tenant and specced an agent inbox with reply timers.}
+\resumeItem{Deployed a partner's multi-tenant CRM to production in one day with Docker; built its demo tenant.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -121,7 +121,7 @@
 {Tbarak Textiles}{Cairo, Egypt}
 \resumeItemListStart
 \resumeItem{Interviewed the non-technical owner, wrote the requirements and shipped tbarak.org with AI coding agents, a designer and a DevOps engineer: Next.js and a CMS his team edits, at \$0 hosting.}
-\resumeItem{When the owner ruled out server fees, re-architected the site as a static export as the technical voice between him, the designer and the DevOps engineer; raised mobile PageSpeed from 61 to 94--97.}
+\resumeItem{Re-architected as a static export when the owner ruled out server fees; mobile PageSpeed 61 to 94--97.}
 \resumeItem{Trained his team in person; with no ads or social media, the site brought about 30 inbound B2B inquiries.}
 \resumeItemListEnd
 
@@ -144,35 +144,26 @@
 \resumeItemListStart
 \resumeItem{Built an LLM platform for MUST University's Faculty of Pharmacy (volunteer): a Django orchestrator sends AI jobs over WebSocket to open-weight models on users' own PCs, so no AI provider ever sees the data.}
 \resumeItem{Integrated via REST and event-driven APIs: versioned DRF API, Telegram webhooks, Celery/Redis queues.}
-\resumeItem{Tuned Arabic and English few-shot prompts and a strict JSON schema until a 3B local model returned valid structured output; added RAG with multilingual bge-m3 embeddings and vector search.}
-\resumeItem{Evaluated LLM output against the source chats, caught a hallucinated quote and added guardrails so a bad answer is skipped, not fatal; load-tested 2,000 jobs at 517 jobs/min with zero duplicate claims.}
-\resumeItem{In progress: vLLM serving, a vector store for RAG and OCR for scanned lecture PDFs.}
-\resumeItem{In progress: a contact center channel so Genesys Cloud and Avaya chats can trigger AI jobs.}
+\resumeItem{Tuned Arabic/English few-shot prompts for a 3B model; added RAG with bge-m3 vector search.}
+\resumeItem{Evaluated output against source chats, caught a hallucination and added guardrails; load-tested 2,000 jobs.}
+\resumeItem{In progress: vLLM serving, a vector store, OCR and a Genesys Cloud/Avaya contact center channel.}
 \resumeItemListEnd
 
 \resumeProjectHeading
 {\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ \emph{MCP, Node.js, Chrome Extension}}{Nov -- Dec 2026}
 \resumeItemListStart
-\resumeItem{Connected systems never built to talk to each other: Claude, as a tool-using agent, drives Gemini, ChatGPT, Copilot and Grok web accounts through 3 MCP tools and a Chrome extension, with no APIs.}
-\resumeItem{Returned refusals as tool errors and streamed progress so the agent retries another provider; 240 tests.}
+\resumeItem{Connected systems with no APIs: Claude as a tool-using agent drives Gemini, ChatGPT and Grok via MCP.}
 \resumeItemListEnd
 
 \resumeProjectHeading
 {\lnk{https://github.com/Solimany04/School-Management-System}{\textbf{School Management System}} $|$ \emph{DRF, PostgreSQL, Next.js 16, GitHub Actions}}{Dec 2025 -- Present}
 \resumeItemListStart
 \resumeItem{Ran deep market research with AI research agents on Greater Cairo international schools and turned it into 13 data-model changes and rules for teachers in several schools and students without a phone.}
-\resumeItem{Led the AI-agent-built \lnk{https://school-tutorial-next-dashboard-ui.vercel.app}{live system} as product owner, architect and reviewer: repository reset to a production v1.0 in 3 days, with 14 entities and 4 server-enforced roles (admin, teacher, student, parent).}
-\resumeItem{Directed the AI coding agent through 28 merged PRs, 5 releases and 16 architecture decision records, with a written explainer for every step (22) so each change was reviewed and understood before merging.}
-\resumeItem{Building multi-school tenancy in reviewed mini-versions: school-scoped queries, one login with a role per school, an append-only audit log and a test matrix attacking every endpoint from another school (679 tests).}
-\resumeItem{Secured it with hybrid auth (session and CSRF for browsers, rotating JWT for services and future AI agents); CI/CD in GitHub Actions with 450 tests and a preview database per PR, at \$0 hosting.}
-\resumeItem{Designed v2 for 50 schools and about 50,000 students (930-line design, 14 diagrams), including an AI assistant that answers questions only from data the caller is allowed to see.}
+\resumeItem{Led the AI-agent-built \lnk{https://school-tutorial-next-dashboard-ui.vercel.app}{live system} as product owner, architect and reviewer: production v1.0 in 3 days, 14 entities, 4 server-enforced roles, 28 merged PRs, 16 decision records and 22 explainers.}
+\resumeItem{Building multi-school tenancy: school-scoped queries, a role per school, audit log, 679 isolation tests.}
+\resumeItem{Hybrid auth (sessions, rotating JWT); CI/CD with 450 tests and a preview database per PR.}
+\resumeItem{Designed v2 for 50 schools with an AI assistant that answers only from data the caller may see.}
 \resumeItem{In progress: Kubernetes deployment for v2, with data residency aligned with Saudi PDPL and NCA.}
-\resumeItemListEnd
-
-\resumeProjectHeading
-{\textbf{University AI Projects} $|$ \emph{PyTorch, TensorFlow, Hugging Face, Pandas, Prophet}}{2025 -- 2026}
-\resumeItemListStart
-\resumeItem{Built with AI agents: DistilBERT NER, MobileNetV2 (74\% accuracy), Prophet forecasting on 1.09M records.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -184,7 +175,7 @@
 {6th of October University}{Cairo, Egypt}
 {B.Sc. Computer Science \& Information Systems (Artificial Intelligence Department)}{Graduated 2026}
 \resumeItemListStart
-\resumeItem{Coursework: Machine Learning, MLOps, Databases (SQL), Operating Systems (Linux), Networks (TCP/IP), Intelligent Autonomous Systems.}
+\resumeItem{Coursework: Machine Learning, MLOps, Databases (SQL), Operating Systems (Linux), Networks (TCP/IP).}
 \resumeItemListEnd
 \resumeProjectHeading
 {\textbf{NVIDIA AI for All: Generative AI} $|$ \emph{LangGraph agents, LangChain, tool calling, OpenAI API}}{Sep 2025}

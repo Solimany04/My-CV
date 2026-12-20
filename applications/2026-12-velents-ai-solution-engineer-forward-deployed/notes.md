@@ -47,3 +47,8 @@ Built from the 2026-12-20 Nasr City AI Engineer CV (AI projects) and the 2026-12
 - Keywords: 40/40.
 - Hardest in-progress items to defend: Genesys Cloud/Avaya (enterprise platforms; needs a developer sandbox or a recorded integration) and PDPL/NCA (read the regulations first).
 - Still to add: v2 work he built while designing (repo is empty; facts not yet on file).
+
+## Update 2026-12-20, later (his requests)
+- Bullet spacing set to Jake's Resume default (`\vspace{-2pt}` after each item, standard itemize); the base CV's `\vspace{1pt}` removed. Standing rule for every CV.
+- Back to one full page: he asked whether a page and a bit would be accepted; one full page reads better than 1 and 1/8. Cut: University AI Projects, PAB retry bullet, Copilot from PAB, School system v2 design detail; merged School system PR/ADR bullets; in-progress items combined into one line per project.
+- Keywords still 40/40.
