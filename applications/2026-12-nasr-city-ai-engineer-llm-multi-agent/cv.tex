@@ -120,6 +120,7 @@
 \resumeItem{Directed AI coding agents (Claude Code, Cursor, a local Gemma model) through 32 merged PRs, each held for my review, 247 tests and GitHub Actions CI; documented decisions and performance results.}
 \resumeItem{In progress: a LangGraph multi-agent system where planner, writer and reviewer agents collaborate on each quiz, with the reviewer agent checking every answer against the source text.}
 \resumeItem{In progress: moving source control and CI/CD pipelines to Azure DevOps (Repos, Boards, Pipelines).}
+\resumeItem{In progress: moving RAG embeddings into a vector database (pgvector on PostgreSQL).}
 \resumeItemListEnd
 
 \resumeProjectHeading
@@ -139,6 +140,7 @@
 \resumeItem{Secured it with hybrid auth (session and CSRF for browsers, rotating JWT for services and future AI agents) and integrity in PostgreSQL: constraints, transactions, row locks and N+1 query guards.}
 \resumeItem{Set up CI/CD in GitHub Actions: lint, type checks and 450 tests on every PR, migrate-then-deploy, and a preview environment with its own database branch per PR, all at \$0 hosting cost.}
 \resumeItem{Designed v2 for 50 schools and about 50,000 students (930-line design, 14 diagrams), including an AI assistant that answers questions only from data the caller is allowed to see.}
+\resumeItem{In progress: building that assistant with Semantic Kernel on Microsoft Azure (Azure OpenAI), with each data lookup exposed as a permission-checked tool.}
 \resumeItemListEnd
 
 \resumeProjectHeading
@@ -216,7 +218,8 @@
     \textbf{AI Agents and LLMs}{: LLMs, AI agents, multi-agent systems, LangGraph, LangChain, MCP, tool calling, n8n} \\
     \textbf{RAG and Models}{: RAG, vector search, embeddings, prompt engineering, LLM evaluation, llama.cpp, PyTorch} \\
     \textbf{Integration}{: Python, APIs, system integration, Django REST Framework, PostgreSQL, Celery, Redis, webhooks} \\
-    \textbf{Engineering}{: CI/CD pipelines (GitHub Actions, Azure DevOps), Git, Docker, pytest, technical documentation} \\
+    \textbf{Engineering}{: CI/CD pipelines (GitHub Actions), Git, Docker, pytest, Locust, technical documentation} \\
+    \textbf{In progress}{: Azure DevOps, Microsoft Azure (Azure OpenAI), Semantic Kernel, vector databases (pgvector)} \\
     \textbf{Strengths}{: analytical problem solving, AI-assisted development, scalable AI architecture, fluent English, teamwork}
   }}
 \end{itemize}

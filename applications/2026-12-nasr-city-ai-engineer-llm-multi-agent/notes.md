@@ -39,3 +39,9 @@ Added two "In progress" bullets under AI Task Platform: a LangGraph multi-agent 
 - TaskLeed (DEPI) and the university AI projects marked as built with AI agents (his statement).
 - Tbarak build bullet: built with AI coding agents under his direction.
 - Revolution Media added as Freelance Frontend Developer (May 2025, remote) with the storefront bullet and his 2026-12-20 statement that he used AI to document the work. Check github.com/Solimany04/e-commerce is public.
+
+## 2026-12-20 update 3 (his rule: skills he lacks go in as In progress under the best-fit project)
+- AI Task Platform: In progress, RAG embeddings into a vector database (pgvector on PostgreSQL).
+- School Management System: In progress, the permission-aware assistant built with Semantic Kernel on Microsoft Azure (Azure OpenAI).
+- Skills: new "In progress" line (Azure DevOps, Microsoft Azure / Azure OpenAI, Semantic Kernel, pgvector).
+- Every post keyword is now on the CV (30/30). Build list before the interview: LangGraph multi-agent, Azure DevOps pipeline, pgvector, Semantic Kernel + Azure OpenAI assistant.
