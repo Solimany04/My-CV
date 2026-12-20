@@ -40,3 +40,40 @@ Built 2026-12-18 from the latest tailored layout (PwC ETIC CV), rewritten for an
 6. What is Active Directory used for? How would you reset a user's password or unlock an account?
 7. You work the floor today: what IT problems do agents hit most, and how would you reduce them?
 8. A team leader asks you to bypass a security rule to get an agent working fast. What do you do? (Conflicting-demands story.)
+
+---
+
+# v2 (2026-12-20): rebuilt after a /context session
+
+The research and his answers are in the KB "Context" tab. He confirmed: Technical I, IT Operations; internal move on Workday; IT Ops first, development as a bonus.
+
+## What changed from v1
+
+- Summary is now 3 short lines (he said lines are fine for this CV): solves colleagues' technical issues on the floor; builds his own PCs and fixes hardware, connectivity and network faults; trained in networks, OS, security and cloud, fluent English.
+- Concentrix: 3 bullets. New: he troubleshoots colleagues' day-to-day technical issues (stated 2026-12-20). "Enterprise CRM ticketing system" (Amazon's CRM case system; client not named).
+- eksaudi and Tbarak are titled "IT Operations & Systems Specialist". His rule is the post's exact title, but "Technical I" is a Concentrix internal grade, so he picked this title instead (2026-12-20).
+- Tbarak PageSpeed bullet: "on the preview build" removed. CV lessons say the perf branch was merged on 2026-12-02.
+- New project "Home IT Lab": PCs he built and upgraded; hardware, connectivity and network faults he fixed; home router, Wi-Fi and cabling; user accounts and permissions on Windows and Linux; a PowerShell script that maps a partition's largest folders as a size-sorted tree; In progress: AD lab and CCNA prep.
+- AI Task Platform: first bullet now covers worker PCs joined to the server over LAN or the one-path Cloudflare tunnel.
+- School Management System cut to make room.
+- Coursework adds Computer Security, Cloud Computing, Embedded Systems (self-built ESP32 robot; he built the hardware himself) and Data Science (Excel).
+- Skills: IT Operations, Hardware and Systems, Networking, Scripting (PowerShell, Python, C++ (Arduino), Assembly, SQL, Excel), In progress (Active Directory, ITSM incident and problem management (ITIL), CCNA, advanced Excel), Languages.
+
+## Keyword coverage (pdftotext, 43 terms from R1620226 and other Technical I, IT Operations posts)
+
+- v1: 17 of an older 36-term list. v2: 28/43.
+- Still missing: work orders, peripherals, switches/IDF, inventory, antivirus, desktop, telephony, SLAs, L1, escalation, MCSA, SCCM, BigFix, documentation.
+
+## In progress items to make real before the interview
+
+- Active Directory: a Windows Server evaluation VM with a domain, users, groups and one Group Policy is enough to talk about it honestly.
+- CCNA: start Cisco Networking Academy / Packet Tracer; know VLANs, subnetting, DHCP, switch vs router.
+- ITSM/ITIL: incident vs problem vs change, priority and SLA, ticket lifecycle.
+- Advanced Excel: XLOOKUP, pivot tables (the post asks for complex functions).
+
+## Open details (ask when he has time)
+
+- Scale of the home network and account work (devices, users). How many PCs he has built.
+- Exact PowerShell script features (recursion depth, output format); whether it's on GitHub.
+- What technical issues colleagues bring him on the floor (examples, how often).
+- Robot: Wi-Fi or Bluetooth, firmware language.

@@ -24,7 +24,7 @@
   pdftitle={Abdelrhman Sherif Mahmoud - CV},
   pdfauthor={Abdelrhman Sherif Mahmoud},
   pdfsubject={Technical I, IT Operations},
-  pdfkeywords={Technical I, IT Operations, IT Support, Troubleshooting, Break/Fix, Trouble Tickets, Networking, TCP/IP, Windows, Linux}
+  pdfkeywords={Technical I, IT Operations, IT Support, Troubleshooting, Break/Fix, Incident, Networking, TCP/IP, Windows, Linux, PowerShell, Active Directory, Hardware}
 }
 
 \pagestyle{fancy}
@@ -83,6 +83,7 @@
 % A short underlined link
 \newcommand{\lnk}[2]{\href{#1}{\underline{#2}}}
 
+
 %-------------------------------------------
 \begin{document}
 
@@ -99,7 +100,9 @@
 \section{Summary}
 \begin{itemize}[leftmargin=0.15in, label={}]
   \small{\item{
-    Computer Science graduate already on the Concentrix floor, moving into IT Operations. Traces Windows, network and application faults to the root cause and fixes them; clears user cases under pressure in fluent English.
+    Computer Science graduate on the Concentrix floor who already solves colleagues' technical issues day to day. \\
+    Builds his own PCs and fixes hardware, connectivity and network faults; a hands-on problem solver since childhood. \\
+    Trained in networks, operating systems, security and cloud; clears cases under pressure in fluent English.
   }}
 \end{itemize}
 
@@ -111,22 +114,23 @@
 {Customer Service Agent}{Jul 2026 -- Present}
 {Concentrix}{Cairo, Egypt}
 \resumeItemListStart
-\resumeItem{Resolved English voice and email cases for several client accounts in a top global tech company's enterprise CRM, exploring its software architecture, as one of the floor's top performers in my first call center role.}
-\resumeItem{Balanced conflicting client policy, team lead, quality and HR demands under pressure, user problem first.}
+\resumeItem{Resolve English voice and email cases in a top global tech company's enterprise CRM ticketing system, exploring its software architecture, as one of the floor's top performers in my first call center role.}
+\resumeItem{Troubleshoot colleagues' day-to-day technical issues on the floor, researching and testing fixes.}
+\resumeItem{Balance conflicting client policy, team lead, quality and HR demands under pressure, user problem first.}
 \resumeItemListEnd
 
 \resumeSubheading
-{\lnk{https://eksaudi.com}{Software Engineer}}{Oct 2026 -- Dec 2026}
+{\lnk{https://eksaudi.com}{IT Operations \& Systems Specialist}}{Oct 2026 -- Dec 2026}
 {eksaudi}{Cairo, Egypt}
 \resumeItemListStart
 \resumeItem{Installed and configured a partner's multi-tenant CRM (React, NestJS, PostgreSQL) in production in one day at zero cost with Docker on Northflank and Neon, after 2 merged fixes cleared its build blockers.}
 \resumeItemListEnd
 
 \resumeSubheading
-{\lnk{https://tbarak.org}{Software Engineer}}{Jan 2026 -- Oct 2026}
+{\lnk{https://tbarak.org}{IT Operations \& Systems Specialist}}{Jan 2026 -- Oct 2026}
 {Tbarak Textiles}{Cairo, Egypt}
 \resumeItemListStart
-\resumeItem{Traced a 1--2 s first-paint stall on tbarak.org to font loading with Chrome traces and 57 test runs; on the preview build the fix raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\%.}
+\resumeItem{Traced a 1--2 s first-paint stall on tbarak.org to font loading with Chrome traces and 57 test runs; the fix raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\%.}
 \resumeItem{When the owner ruled out server fees, re-architected the site as a static export on Cloudflare Pages at zero running cost, coordinating the owner, a designer and a DevOps engineer.}
 \resumeItemListEnd
 
@@ -137,19 +141,21 @@
 \resumeSubHeadingListStart
 
 \resumeProjectHeading
-{\lnk{https://github.com/Solimany04/AI-Platform}{\textbf{AI Task Platform}} $|$ \emph{Windows, Python, Django, PostgreSQL, Docker, Cloudflare Tunnel}}{May 2026 -- Present}
+{\textbf{Home IT Lab} $|$ \emph{PC hardware, Windows, Linux, PowerShell, LAN and Wi-Fi}}{Ongoing}
 \resumeItemListStart
-\resumeItem{Diagnosed a Windows crash (0xc000001d, illegal instruction): new library builds needed AVX-512, which the PC's i7-10870H CPU lacks; pinned a compatible build and resolved a Windows port error.}
-\resumeItem{Published a home-PC service safely: the Cloudflare tunnel opens one path only and checks a secret header.}
-\resumeItem{Secured credentials with hashed tokens and encryption; added retries and auto-recovery for stuck jobs.}
-\resumeItem{Load-tested with Locust: 2,000 jobs, 0 duplicates; running 4 server processes cut p95 from 770 to 240 ms.}
+\resumeItem{Built and upgraded my own PCs; diagnosed and fixed hardware errors, connectivity faults and network errors.}
+\resumeItem{Set up a home router and Wi-Fi, ran cabling, managed user accounts and permissions on Windows and Linux.}
+\resumeItem{Wrote a PowerShell script that maps a disk partition's largest folders as a size-sorted tree for storage upkeep.}
+\resumeItem{In progress: a Windows Server Active Directory lab (users, groups, Group Policy) and CCNA preparation.}
 \resumeItemListEnd
 
 \resumeProjectHeading
-{\lnk{https://github.com/Solimany04/School-Management-System}{\textbf{School Management System}} $|$ \emph{Django, PostgreSQL, Next.js, GitHub Actions}}{Dec 2025 -- Present}
+{\lnk{https://github.com/Solimany04/AI-Platform}{\textbf{AI Task Platform}} $|$ \emph{Windows, Python, Django, PostgreSQL, Docker, Cloudflare Tunnel}}{May 2026 -- Present}
 \resumeItemListStart
-\resumeItem{Controlled access for 4 user roles in a \lnk{https://school-tutorial-next-dashboard-ui.vercel.app}{live system} with session cookies, CSRF, rotating JWTs and role scoping.}
-\resumeItem{Gated every deploy behind 391 automated tests in GitHub Actions; reviewed all 24 change requests (PRs).}
+\resumeItem{Linked worker PCs to the server over LAN or a one-path Cloudflare tunnel guarded by a secret header.}
+\resumeItem{Diagnosed a Windows crash (0xc000001d, illegal instruction): new library builds needed AVX-512, which the PC's i7-10870H CPU lacks; pinned a compatible build and resolved a Windows port error.}
+\resumeItem{Secured credentials with hashed tokens and encryption; added retries and auto-recovery for stuck jobs.}
+\resumeItem{Load-tested with Locust: 2,000 jobs, 0 duplicates; running 4 server processes cut p95 from 770 to 240 ms.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -161,7 +167,7 @@
 {6th of October University}{Cairo, Egypt}
 {B.Sc. Computer Science \& Information Systems (AI Department)}{Graduated 2026}
 \resumeItemListStart
-\resumeItem{Coursework: Computer Networks (TCP/IP, OSI model), Operating Systems, Linux, Databases (SQL).}
+\resumeItem{Coursework: Computer Networks (TCP/IP, OSI model), Operating Systems, Computer Security, Cloud Computing, Linux, Embedded Systems (self-built ESP32 robot), Databases (SQL), Data Science (Excel).}
 \resumeItemListEnd
 \resumeProjectHeading
 {\textbf{Digital Egypt Pioneers Initiative (DEPI)} $|$ \emph{React track: React, Node.js, REST APIs}}{Oct 2024 -- May 2025}
@@ -173,11 +179,11 @@
 \section{Skills}
 \begin{itemize}[leftmargin=0.15in, label={}]
   \small{\item{
-    \textbf{IT Support}{: troubleshooting, root-cause analysis, break/fix, case and ticket handling in an enterprise CRM, end-user support in English (voice and email), documentation} \\
-    \textbf{Systems}{: Windows (troubleshooting, batch scripts), Linux command line, software installation and configuration, Docker, hardware and software compatibility} \\
-    \textbf{Networking}{: TCP/IP, OSI model, Cloudflare (Tunnel, Pages, Turnstile), webhooks, WebSockets} \\
-    \textbf{Security}{: role-based access control, hashed and encrypted credentials, CSRF protection, bot protection} \\
-    \textbf{Tools}{: Python scripting, SQL (PostgreSQL), Git, GitHub Actions (CI/CD)} \\
+    \textbf{IT Operations}{: troubleshooting, root-cause analysis, break/fix, incidents, trouble tickets, end-user support} \\
+    \textbf{Hardware and Systems}{: PC building, hardware troubleshooting, Windows (installation, drivers, patches), Linux} \\
+    \textbf{Networking}{: TCP/IP, OSI model, LAN and Wi-Fi setup, routers, network cabling, Cloudflare Tunnel, WebSockets} \\
+    \textbf{Scripting}{: PowerShell, Python, C++ (Arduino), Assembly, SQL, Excel} \\
+    \textbf{In progress}{: Active Directory, ITSM incident and problem management (ITIL), CCNA, advanced Excel} \\
     \textbf{Languages}{: Arabic (native), English (fluent)}
   }}
 \end{itemize}
