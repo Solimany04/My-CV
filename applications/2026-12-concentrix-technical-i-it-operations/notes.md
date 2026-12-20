@@ -83,3 +83,9 @@ The research and his answers are in the KB "Context" tab. He confirmed: Technica
 - Added the Tbarak contact-form security bullet (honeypot, Zod input and phone validation, Upstash rate limiting, Cloudflare Turnstile, Resend) and a Security skills row. He was right: it is security work and belongs on an IT Ops CV.
 - Cut to make room: the AI Task Platform load-test bullet.
 - Interview note: the form lives on its own branch since the static-export decision; be ready to say it was built and tested but the live site uses WhatsApp contact.
+
+## v3 (2026-12-20): rebuilt content-first
+
+- Full bullet inventory in content-inventory.md; he picked all 7 MAYBE bullets.
+- All picks at full wording need about 1.3 pages (cv-2page.tex/pdf), which breaks his "one page or two well-filled pages" rule. Squeezing them onto one page meant gutting the strongest bullets, so it was not done.
+- cv.tex/pdf (one page): v2.1 plus Concentrix colleague bullet first, Tbarak training bullet (T4), ESP32 robot as its own entry (R1). Not fitted: E2, A6, S1, S2, P1. NVIDIA line and Languages row cut (English is in the summary).
