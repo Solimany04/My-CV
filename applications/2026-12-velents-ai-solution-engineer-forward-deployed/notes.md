@@ -34,3 +34,16 @@ Built from the 2026-12-20 Nasr City AI Engineer CV (AI projects) and the 2026-12
 - How would you deploy an LLM on-prem with no data leaving the customer? (AI Task Platform local workers; be honest about vLLM and Kubernetes)
 - What did the contact center job teach you about what agents need? (Concentrix CRM, conflicting demands)
 - How do you know the 100+ orders came from the ads?
+
+## Update 2026-12-20 (his requests)
+- Past titles for eksaudi and Tbarak match the post: AI Solution Engineer (Forward Deployed). Standing rule for every tailoring.
+- The 7 missing keywords added as "In progress" on the best-fit projects (his request; switch to past tense once shipped, before the interview):
+  - AI Task Platform: vLLM serving, a vector store for RAG, OCR for scanned lecture PDFs; a contact center channel so Genesys Cloud and Avaya chats can trigger AI jobs.
+  - School Management System: Kubernetes deployment for v2, data residency aligned with Saudi PDPL and NCA.
+  - Headline: "Open to Travel, On-site and KSA". Skills: vector stores and Kubernetes marked (in progress).
+- School Management System expanded to 7 bullets, led by the deep market research with AI research agents (13 data-model changes), then v1.0 in 3 days, 28 PRs, 16 ADRs, 22 explainers, tenancy mini-versions (679 tests), hybrid auth and CI/CD (450 tests), v2 design, in-progress line.
+- Restored: PAB retry bullet, eksaudi CRM details and agent inbox, Tbarak "technical voice" wording, University AI Projects, RAG vector search.
+- Now two pages (one page could not hold the expanded School Management System).
+- Keywords: 40/40.
+- Hardest in-progress items to defend: Genesys Cloud/Avaya (enterprise platforms; needs a developer sandbox or a recorded integration) and PDPL/NCA (read the regulations first).
+- Still to add: v2 work he built while designing (repo is empty; facts not yet on file).
