@@ -1,0 +1,209 @@
+%-------------------------
+% AI Engineer (LLM & Multi-Agent Systems), Nasr City, tailored 2026-12-20 from the 2026-12-15 AI Engineer CV
+% Built from Jake Gutierrez's resume template (MIT), same as the master CV.
+% A4 for the European market. Tailor per job in applications/<folder>/cv.tex.
+%-------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\hypersetup{
+  pdftitle={Abdelrhman Sherif Mahmoud - CV},
+  pdfauthor={Abdelrhman Sherif Mahmoud},
+  pdfsubject={AI Engineer (LLM and Multi-Agent Systems)},
+  pdfkeywords={AI Engineer, Large Language Models, LLMs, AI Agents, Multi-Agent Systems, LangGraph, LangChain, RAG, prompt engineering, MCP, Python, APIs, CI/CD}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{1pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% A short underlined link
+\newcommand{\lnk}[2]{\href{#1}{\underline{#2}}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  \textbf{\Huge \scshape Abdelrhman Sherif Mahmoud} \\ \vspace{4pt}
+  \small AI Engineer $|$ LLMs, AI Agents, Multi-Agent Systems, RAG, Python $|$ Cairo, Egypt \\ \vspace{2pt}
+  \small +201152563361 $|$ \lnk{mailto:abdurrahman.sherif.24@outlook.com}{abdurrahman.sherif.24@outlook.com} $|$
+  \lnk{https://linkedin.com/in/abdurrahman-sherif}{linkedin.com/in/abdurrahman-sherif} $|$
+  \lnk{https://github.com/Solimany04}{github.com/Solimany04}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    AI engineer building Large Language Model (LLM) applications and AI agents in Python: tool calling over the Model Context Protocol (MCP), retrieval-augmented generation (RAG), prompt engineering, structured output and scalable job orchestration. Problem solver since childhood who turns business requirements into shipped AI, and works fluently with English-speaking clients and teams.
+  }}
+\end{itemize}
+
+%-----------PROJECTS-----------
+\section{AI Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/AI-Platform}{\textbf{AI Task Platform}} $|$ \emph{Python, Django, DRF, PostgreSQL, Celery, Redis, llama.cpp, bge-m3}}{May 2026 -- Present}
+\resumeItemListStart
+\resumeItem{Built an LLM platform for MUST University's Faculty of Pharmacy (volunteer): a Django orchestrator sends AI jobs over WebSocket to users' PCs running local models, so no AI provider ever sees the data.}
+\resumeItem{Integrated LLMs with a versioned REST API (Django REST Framework), PostgreSQL and the Telegram Bot API through webhooks, so users start AI tasks from the web, scripts or chat; hashed keys, per-key rate limits.}
+\resumeItem{Engineered prompts, English and Arabic few-shot examples and a strict JSON schema so a 3B local model returns valid structured output; tuned model size and per-call token budget until long Arabic inputs passed.}
+\resumeItem{Implemented retrieval-augmented generation (RAG) with multilingual bge-m3 embeddings and vector similarity search; verified cross-language retrieval (same meaning 0.78 vs different meaning 0.56).}
+\resumeItem{Evaluated LLM output against the source chats, caught a hallucinated quote from a voice note and added prompt guardrails that forbid inventing unseen content; a bad answer is skipped, not fatal.}
+\resumeItem{Scaled orchestration across distributed LLM workers with Celery retries, reapers and heartbeats: 2,000 jobs at 517 jobs/min, zero duplicate claims; 4 server processes cut p95 reads from 770 to 240 ms.}
+\resumeItem{Monitored workers in live runs: 30 s heartbeats mark a PC offline after 90 s of silence, reconnects back off, and a reaper re-queues stuck jobs once.}
+\resumeItem{Directed AI coding agents (Claude Code, Cursor, a local Gemma model) through 32 merged PRs, each held for my review, 247 tests and GitHub Actions CI; documented decisions and performance results.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ \emph{MCP, Node.js, Chrome Extension}}{Nov -- Dec 2026}
+\resumeItemListStart
+\resumeItem{Built a multi-agent bridge: Claude, as the orchestrating agent, hands image tasks to Gemini, ChatGPT, Copilot and Grok through 3 MCP tools (generate, status, diagnose) in the user's signed-in accounts.}
+\resumeItem{Streamed agent progress as MCP notifications and returned refusals as tool errors, so the orchestrating agent can react and retry with another provider.}
+\resumeItem{Let several server copies share one browser link through hub/peer election; 240 automated tests.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/School-Management-System}{\textbf{School Management System}} $|$ \emph{Django, DRF, PostgreSQL, Next.js, GitHub Actions}}{Dec 2025 -- Present}
+\resumeItemListStart
+\resumeItem{Delivered a \lnk{https://school-tutorial-next-dashboard-ui.vercel.app}{live system} for admins, teachers, students and parents: role-based Next.js views over a Django REST API with 14 PostgreSQL entities.}
+\resumeItem{Led it as product owner directing AI coding agents: 16 decision records written, 24 PRs reviewed.}
+\resumeItem{Built CI/CD in GitHub Actions: 391 pytest tests gate each deploy; every PR gets a preview database.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{University AI Projects} $|$ \emph{PyTorch, TensorFlow, Hugging Face, Pandas, Prophet}}{2025 -- 2026}
+\resumeItemListStart
+\resumeItem{Fine-tuned DistilBERT (NER), MobileNetV2 (74\% image accuracy) and Prophet forecasting on 1.09M records.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{\lnk{https://eksaudi.com}{Software Engineer}}{Oct 2026 -- Dec 2026}
+{eksaudi}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Turned the owners' needs into an AI solution spec for their CRM: an LLM reviews customer chats and flags tone, wrong info and missed sales with quotes; owners confirm or dismiss each flag to improve later reviews.}
+\resumeItem{Deployed that multi-tenant CRM (React, NestJS, PostgreSQL 18) to production in one day at zero cost with Docker on Northflank and Neon, after 2 merged PRs fixed its build blockers.}
+\resumeItem{Rebuilt eksaudi.com in Next.js 16, React, TypeScript, Tailwind CSS v4 and shadcn/ui at \$0 on Cloudflare.}
+\resumeItemListEnd
+
+\resumeSubheading
+{\lnk{https://tbarak.org}{Software Engineer}}{Jan 2026 -- Oct 2026}
+{Tbarak Textiles}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Built tbarak.org in Next.js, React and TypeScript for a Cairo textile manufacturer, with a git-based CMS the owner's team edits without a developer, at zero monthly hosting cost on Cloudflare Pages.}
+\resumeItem{Led a performance pass that raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\%, debugging a 1--2 s first-paint stall down to font loading with Chrome traces and 57 test runs.}
+\resumeItem{When the owner ruled out server fees, re-architected the site as a static export, acting as the technical voice between him, the designer and a DevOps engineer.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Customer Service Agent}{Jul 2026 -- Present}
+{Concentrix}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Explored the software architecture of a top global tech company's enterprise CRM while resolving English cases in it under pressure and conflicting demands, as one of the floor's top performers.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education and Training}
+\resumeSubHeadingListStart
+\resumeSubheading
+{6th of October University}{Cairo, Egypt}
+{B.Sc. Computer Science \& Information Systems (Artificial Intelligence Department)}{Graduated 2026}
+\resumeItemListStart
+\resumeItem{Coursework: Machine Learning, Intelligent Autonomous Systems, MLOps, Databases (SQL), Operating Systems (Linux), Networks (TCP/IP).}
+\resumeItemListEnd
+\resumeProjectHeading
+{\textbf{NVIDIA AI for All: Generative AI} $|$ \emph{10-day track promoted by ITI}}{Sep 2025}
+\resumeItemListStart
+\resumeItem{Built AI agents with LangGraph (ReAct reason-and-act loop) and LangChain (LCEL chains): tool calling, Pydantic structured output, the OpenAI API, few-shot and chain-of-thought prompting.}
+\resumeItemListEnd
+\resumeProjectHeading
+{\textbf{Digital Egypt Pioneers Initiative (DEPI)} $|$ \emph{Software Engineer Trainee, React track}}{Oct 2024 -- May 2025}
+\resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{AI Agents and LLMs}{: LLMs, AI agents, multi-agent systems, LangGraph, LangChain, MCP, tool calling, n8n} \\
+    \textbf{RAG and Models}{: RAG, vector search, embeddings, prompt engineering, LLM evaluation, llama.cpp, PyTorch} \\
+    \textbf{Integration}{: Python, APIs, system integration, Django REST Framework, PostgreSQL, Celery, Redis, webhooks} \\
+    \textbf{Engineering}{: CI/CD pipelines (GitHub Actions), Git, Docker, pytest, Locust, technical documentation, code review} \\
+    \textbf{Strengths}{: analytical problem solving, scalable AI architecture, fluent English, teamwork, working independently}
+  }}
+\end{itemize}
+
+%-------------------------------------------
+\end{document}

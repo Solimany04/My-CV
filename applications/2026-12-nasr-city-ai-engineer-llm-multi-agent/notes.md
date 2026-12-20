@@ -1,0 +1,30 @@
+# Notes: AI Engineer (LLM & Multi-Agent Systems), Nasr City
+
+Built 2026-12-20 from the 2026-12-15 AI Engineer CV, updated with the newest facts (Graduated 2026, eksaudi rebuild, School Management System). Two pages at his request (less dense).
+
+## Emphasized
+- Headline in the post's words: AI Engineer | LLMs, AI Agents, Multi-Agent Systems, RAG, Python.
+- AI Task Platform, 8 bullets mapped to the responsibilities: LLM integration with APIs and databases, prompt engineering and optimization, RAG with vector search, evaluation and guardrails, scalability (load test, p95), worker monitoring, AI coding agents with CI and documentation.
+- PAB as the multi-agent proof: Claude orchestrates Gemini, ChatGPT, Copilot and Grok through 3 MCP tools.
+- NVIDIA track: LangGraph ReAct agents and LangChain chains (preferred frameworks).
+- eksaudi: business requirements turned into an LLM chat-review spec for an enterprise CRM, plus production deploy.
+- Coursework adds Intelligent Autonomous Systems.
+
+## Keyword coverage (hand count, 30 terms from the post)
+Before (2026-12-15 CV): 11/30. After: 26/30.
+Missing: Azure DevOps, Semantic Kernel, vector databases (CV says vector search), Microsoft Azure.
+
+## Gaps (interview prep, not a reason to skip)
+- 3+ years asked; about 1 year of paid tech work.
+- Azure DevOps (repos, boards, pipelines): none; CI/CD is GitHub Actions. Fix: import AI-Platform into a free Azure DevOps project and port the CI to Azure Pipelines, then add it.
+- Multi-agent: PAB delegation and LangGraph course agents only; no system where several LLM agents share a task. Fix: add a planner, writer and reviewer agent flow (LangGraph) to the AI Task Platform quiz pipeline.
+- No vector database (embeddings searched in code), no Azure AI services.
+- eksaudi AI review is a spec, not built.
+
+## Likely interview questions
+- Walk through an agent you built: tools, state, how it decides, how it fails.
+- How would you make several agents collaborate? Supervisor vs handoff; how to stop loops.
+- How do you evaluate LLM output? (the voice-note hallucination story)
+- Why local models? (privacy, never cost)
+- RAG design: chunking, embeddings choice (bge-m3 for Arabic and English), what you would change for a vector database.
+- CI/CD: what your GitHub Actions pipeline runs; how you'd move it to Azure DevOps.
