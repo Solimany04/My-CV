@@ -77,3 +77,9 @@ The research and his answers are in the KB "Context" tab. He confirmed: Technica
 - Exact PowerShell script features (recursion depth, output format); whether it's on GitHub.
 - What technical issues colleagues bring him on the floor (examples, how often).
 - Robot: Wi-Fi or Bluetooth, firmware language.
+
+## v2.1 (2026-12-20, his correction)
+
+- Added the Tbarak contact-form security bullet (honeypot, Zod input and phone validation, Upstash rate limiting, Cloudflare Turnstile, Resend) and a Security skills row. He was right: it is security work and belongs on an IT Ops CV.
+- Cut to make room: the AI Task Platform load-test bullet.
+- Interview note: the form lives on its own branch since the static-export decision; be ready to say it was built and tested but the live site uses WhatsApp contact.

@@ -132,6 +132,7 @@
 \resumeItemListStart
 \resumeItem{Traced a 1--2 s first-paint stall on tbarak.org to font loading with Chrome traces and 57 test runs; the fix raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\%.}
 \resumeItem{When the owner ruled out server fees, re-architected the site as a static export on Cloudflare Pages at zero running cost, coordinating the owner, a designer and a DevOps engineer.}
+\resumeItem{Built a bot-resistant contact form: a server-side handler chaining a honeypot, Zod input and phone validation, Upstash rate limiting and Cloudflare Turnstile before Resend sends the email.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -155,7 +156,6 @@
 \resumeItem{Linked worker PCs to the server over LAN or a one-path Cloudflare tunnel guarded by a secret header.}
 \resumeItem{Diagnosed a Windows crash (0xc000001d, illegal instruction): new library builds needed AVX-512, which the PC's i7-10870H CPU lacks; pinned a compatible build and resolved a Windows port error.}
 \resumeItem{Secured credentials with hashed tokens and encryption; added retries and auto-recovery for stuck jobs.}
-\resumeItem{Load-tested with Locust: 2,000 jobs, 0 duplicates; running 4 server processes cut p95 from 770 to 240 ms.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -183,6 +183,7 @@
     \textbf{Hardware and Systems}{: PC building, hardware troubleshooting, Windows (installation, drivers, patches), Linux} \\
     \textbf{Networking}{: TCP/IP, OSI model, LAN and Wi-Fi setup, routers, network cabling, Cloudflare Tunnel, WebSockets} \\
     \textbf{Scripting}{: PowerShell, Python, C++ (Arduino), Assembly, SQL, Excel} \\
+    \textbf{Security}{: Cloudflare Turnstile, honeypots, rate limiting, input validation, hashed and encrypted credentials} \\
     \textbf{In progress}{: Active Directory, ITSM incident and problem management (ITIL), CCNA, advanced Excel} \\
     \textbf{Languages}{: Arabic (native), English (fluent)}
   }}
