@@ -38,3 +38,4 @@ Added two "In progress" bullets under AI Task Platform: a LangGraph multi-agent 
 - School Management System expanded to 6 bullets from his 2026-12-20 project summary: AI-agent-built as product owner, architect and reviewer; reset to v1.0 in 3 days; 28 merged PRs, 5 releases, 16 ADRs, 22 explainers; v1.1 tenancy mini-versions with the isolation test matrix (679 tests, PR #29 open); hybrid auth incl. JWT for future AI agents; CI/CD with 450 tests and per-PR database branches; v2 design for 50 schools with a permission-aware AI assistant (planned).
 - TaskLeed (DEPI) and the university AI projects marked as built with AI agents (his statement).
 - Tbarak build bullet: built with AI coding agents under his direction.
+- Revolution Media added as Freelance Frontend Developer (May 2025, remote) with the storefront bullet and his 2026-12-20 statement that he used AI to document the work. Check github.com/Solimany04/e-commerce is public.
