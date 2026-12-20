@@ -131,17 +131,20 @@
 \resumeItemListEnd
 
 \resumeProjectHeading
-{\lnk{https://github.com/Solimany04/School-Management-System}{\textbf{School Management System}} $|$ \emph{Django, DRF, PostgreSQL, Next.js, GitHub Actions}}{Dec 2025 -- Present}
+{\lnk{https://github.com/Solimany04/School-Management-System}{\textbf{School Management System}} $|$ \emph{Django REST Framework, PostgreSQL, Next.js, CI/CD}}{Dec 2025 -- Present}
 \resumeItemListStart
-\resumeItem{Delivered a \lnk{https://school-tutorial-next-dashboard-ui.vercel.app}{live system} for admins, teachers, students and parents: role-based Next.js views over a Django REST API with 14 PostgreSQL entities.}
-\resumeItem{Led it as product owner directing AI coding agents: 16 decision records written, 24 PRs reviewed.}
-\resumeItem{Built CI/CD in GitHub Actions: 391 pytest tests gate each deploy; every PR gets a preview database.}
+\resumeItem{Led an AI-agent-built \lnk{https://school-tutorial-next-dashboard-ui.vercel.app}{live school platform} as product owner, architect and reviewer: repository reset to a production v1.0 in 3 days, with 14 entities and 4 server-enforced roles (admin, teacher, student, parent).}
+\resumeItem{Directed the AI coding agent through 28 merged PRs, 5 releases and 16 architecture decision records, with a written explainer for every step (22) so each change was reviewed and understood before merging.}
+\resumeItem{Building multi-school tenancy in small reviewed mini-versions: school-scoped queries, one login with a role per school, and a generated test matrix that attacks every endpoint from a second school (679 tests).}
+\resumeItem{Secured it with hybrid auth (session and CSRF for browsers, rotating JWT for services and future AI agents) and integrity in PostgreSQL: constraints, transactions, row locks and N+1 query guards.}
+\resumeItem{Set up CI/CD in GitHub Actions: lint, type checks and 450 tests on every PR, migrate-then-deploy, and a preview environment with its own database branch per PR, all at \$0 hosting cost.}
+\resumeItem{Designed v2 for 50 schools and about 50,000 students (930-line design, 14 diagrams), including an AI assistant that answers questions only from data the caller is allowed to see.}
 \resumeItemListEnd
 
 \resumeProjectHeading
 {\textbf{University AI Projects} $|$ \emph{PyTorch, TensorFlow, Hugging Face, Pandas, Prophet}}{2025 -- 2026}
 \resumeItemListStart
-\resumeItem{Fine-tuned DistilBERT (NER), MobileNetV2 (74\% image accuracy) and Prophet forecasting on 1.09M records.}
+\resumeItem{Built with AI agents: fine-tuned DistilBERT (NER), MobileNetV2 (74\% image accuracy) and Prophet forecasting on 1.09M records.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -151,7 +154,7 @@
 \resumeSubHeadingListStart
 
 \resumeSubheading
-{\lnk{https://eksaudi.com}{Software Engineer}}{Oct 2026 -- Dec 2026}
+{\lnk{https://eksaudi.com}{Applied AI Engineer}}{Oct 2026 -- Dec 2026}
 {eksaudi}{Cairo, Egypt}
 \resumeItemListStart
 \resumeItem{Turned the owners' needs into an AI solution spec for their CRM: an LLM reviews customer chats and flags tone, wrong info and missed sales with quotes; owners confirm or dismiss each flag to improve later reviews.}
@@ -160,10 +163,10 @@
 \resumeItemListEnd
 
 \resumeSubheading
-{\lnk{https://tbarak.org}{Software Engineer}}{Jan 2026 -- Oct 2026}
+{\lnk{https://tbarak.org}{Applied AI Engineer}}{Jan 2026 -- Oct 2026}
 {Tbarak Textiles}{Cairo, Egypt}
 \resumeItemListStart
-\resumeItem{Built tbarak.org in Next.js, React and TypeScript for a Cairo textile manufacturer, with a git-based CMS the owner's team edits without a developer, at zero monthly hosting cost on Cloudflare Pages.}
+\resumeItem{Built tbarak.org with AI coding agents under my direction (Next.js, React, TypeScript) for a Cairo textile manufacturer, with a CMS the owner's team edits without a developer, at \$0 hosting.}
 \resumeItem{Led a performance pass that raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\%, debugging a 1--2 s first-paint stall down to font loading with Chrome traces and 57 test runs.}
 \resumeItem{When the owner ruled out server fees, re-architected the site as a static export, acting as the technical voice between him, the designer and a DevOps engineer.}
 \resumeItemListEnd
@@ -193,6 +196,9 @@
 \resumeItemListEnd
 \resumeProjectHeading
 {\textbf{Digital Egypt Pioneers Initiative (DEPI)} $|$ \emph{Software Engineer Trainee, React track}}{Oct 2024 -- May 2025}
+\resumeItemListStart
+\resumeItem{Graduation project TaskLeed, a task management system built with AI agents: delivered global dark mode with the React Context API and CSS custom properties, with no flash of the wrong theme.}
+\resumeItemListEnd
 \resumeSubHeadingListEnd
 
 %-----------SKILLS-----------
@@ -203,7 +209,7 @@
     \textbf{RAG and Models}{: RAG, vector search, embeddings, prompt engineering, LLM evaluation, llama.cpp, PyTorch} \\
     \textbf{Integration}{: Python, APIs, system integration, Django REST Framework, PostgreSQL, Celery, Redis, webhooks} \\
     \textbf{Engineering}{: CI/CD pipelines (GitHub Actions, Azure DevOps), Git, Docker, pytest, technical documentation} \\
-    \textbf{Strengths}{: analytical problem solving, scalable AI architecture, fluent English, teamwork, working independently}
+    \textbf{Strengths}{: analytical problem solving, AI-assisted development, scalable AI architecture, fluent English, teamwork}
   }}
 \end{itemize}
 

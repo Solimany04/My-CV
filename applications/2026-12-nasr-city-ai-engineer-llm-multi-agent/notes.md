@@ -32,3 +32,9 @@ Missing: Azure DevOps, Semantic Kernel, vector databases (CV says vector search)
 
 ## 2026-12-20 update (his request)
 Added two "In progress" bullets under AI Task Platform: a LangGraph multi-agent system (planner, writer, reviewer agents) and moving source control and CI/CD to Azure DevOps (Repos, Boards, Pipelines); Azure DevOps added to the Engineering skills line. He will build both before the interview. Once shipped, rewrite both bullets in past tense with real numbers and drop "In progress".
+
+## 2026-12-20 update 2 (his request)
+- eksaudi and Tbarak titles changed from Software Engineer to Applied AI Engineer. Both were his own job titles to set; make sure Tbarak's owner and eksaudi would describe the role the same way if called.
+- School Management System expanded to 6 bullets from his 2026-12-20 project summary: AI-agent-built as product owner, architect and reviewer; reset to v1.0 in 3 days; 28 merged PRs, 5 releases, 16 ADRs, 22 explainers; v1.1 tenancy mini-versions with the isolation test matrix (679 tests, PR #29 open); hybrid auth incl. JWT for future AI agents; CI/CD with 450 tests and per-PR database branches; v2 design for 50 schools with a permission-aware AI assistant (planned).
+- TaskLeed (DEPI) and the university AI projects marked as built with AI agents (his statement).
+- Tbarak build bullet: built with AI coding agents under his direction.
