@@ -1,0 +1,191 @@
+%-------------------------
+% Base CV for any technical role (full-stack, backend, frontend, AI)
+% Built from Jake Gutierrez's resume template (MIT), same as the master CV.
+% A4 for the European market. Tailor per job in applications/<folder>/cv.tex.
+%-------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\hypersetup{
+  pdftitle={Abdelrhman Sherif Mahmoud - CV - Backend Engineer, Synapse Analytics},
+  pdfauthor={Abdelrhman Sherif Mahmoud},
+  pdfsubject={Backend Engineer},
+  pdfkeywords={Python, Django, Django Rest Framework, RESTful APIs, PostgreSQL, SQL, Docker, Git, CI, Linux, Machine Learning}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% A short underlined link
+\newcommand{\lnk}[2]{\href{#1}{\underline{#2}}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  \textbf{\Huge \scshape Abdelrhman Sherif Mahmoud} \\ \vspace{4pt}
+  \small Backend Engineer $|$ Python, Django Rest Framework, RESTful APIs, PostgreSQL, Docker, CI $|$ Cairo, Egypt \\ \vspace{2pt}
+  \small +201152563361 $|$ \lnk{mailto:abdurrahman.sherif.24@outlook.com}{abdurrahman.sherif.24@outlook.com} $|$
+  \lnk{https://linkedin.com/in/abdurrahman-sherif}{linkedin.com/in/abdurrahman-sherif} $|$
+  \lnk{https://github.com/Solimany04}{github.com/Solimany04}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    Backend developer building AI products with Python, Django Rest Framework and PostgreSQL, from load-tested RESTful APIs to self-hosted LLMs for private data. Root-cause problem solver who works with English teams.
+  }}
+\end{itemize}
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/AI-Platform}{\textbf{AI Task Platform}} $|$ \emph{Python, Django, DRF, Channels, PostgreSQL, Celery, Redis, Docker}}{May 2026 -- Present}
+\resumeItemListStart
+\resumeItem{Built a bring-your-own-compute AI platform for MUST University's Faculty of Pharmacy (volunteer): Django sends jobs over WebSocket to a user's PC running a local LLM, so no AI provider ever sees the data.}
+\resumeItem{Designed a versioned RESTful API in Django Rest Framework with hashed API keys, encrypted secrets, idempotent jobs, rate limits, cursor pagination and OpenAPI docs; 247 tests and CI on every PR.}
+\resumeItem{Kept job data consistent under concurrency with PostgreSQL row locks (FOR UPDATE SKIP LOCKED) and moved delivery to Celery and Redis with retries, backoff and scheduled reapers that requeue stuck jobs.}
+\resumeItem{Load-tested with Locust and 40 simulated workers on 10K jobs: 517 jobs/min end to end, zero duplicate claims; 4 server processes lifted reads from 52.9 to 120 req/s and p95 from 770 to 240 ms.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/School-Management-System}{\textbf{School Management System}} $|$ \emph{Django, DRF, PostgreSQL, Docker, GitHub Actions}}{Dec 2025 -- Present}
+\resumeItemListStart
+\resumeItem{Turned a school's needs into a \lnk{https://school-tutorial-next-dashboard-ui.vercel.app}{live system} for admins, teachers, students and parents: a DRF API over 14 PostgreSQL entities with filtering, search and pagination, led as product owner with AI coding agents.}
+\resumeItem{Secured access with session cookies and CSRF, rotating JWTs for services and server-side role checks.}
+\resumeItem{Enforced integrity in PostgreSQL with check and unique constraints, no-overlap lesson rules and transactional user creation under a row lock; added N+1 query guards to every list and dashboard endpoint.}
+\resumeItem{Built GitHub Actions CI/CD: lint, type checks, 391 pytest tests on PostgreSQL and Django deploy checks run before any production deploy; each PR gets a preview with its own Neon database branch.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ \emph{Django, DRF, Channels, PostgreSQL, MCP}}{Nov -- Dec 2026}
+\resumeItemListStart
+\resumeItem{Built a DRF and PostgreSQL backend that pushes PC status over WebSockets across reconnects; 240 tests.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{\lnk{https://eksaudi.com}{Software Engineer}}{Oct 2026 -- Dec 2026}
+{eksaudi}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Side work for eksaudi: deployed a partner's multi-tenant CRM (React, NestJS, PostgreSQL 18) live in one day at zero cost with Docker on Northflank and Neon, after 2 merged PRs to her repo fixed its build blockers.}
+\resumeItemListEnd
+
+\resumeSubheading
+{\lnk{https://tbarak.org}{Software Engineer}}{Jan 2026 -- Oct 2026}
+{Tbarak Textiles}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Led a performance pass on tbarak.org that raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\%, tracing a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Customer Service Agent}{Jul 2026 -- Present}
+{Concentrix}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Explored the software architecture of a top global tech company's enterprise CRM while resolving English cases in it under pressure and conflicting demands, as one of the floor's top performers in my first corporate job.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{6th of October University}{Cairo, Egypt}
+{B.Sc. Computer Science \& Information Systems (AI Department)}{Coursework completed, graduation pending}
+\resumeItemListStart
+\resumeItem{Coursework: Databases (SQL), Networks (TCP/IP), Operating Systems (Linux), Machine Learning, MLOps.}
+\resumeItemListEnd
+\resumeSubheading
+{Digital Egypt Pioneers Initiative (DEPI)}{Oct 2024 -- May 2025}
+{Software Engineer Trainee, React track: React, JavaScript, Node.js, REST APIs}{Cairo, Egypt}
+\resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Backend}{: Python, Django, Django Rest Framework, RESTful APIs, OpenAPI, Celery, Redis, Channels, WebSockets} \\
+    \textbf{Databases}{: PostgreSQL, SQL, relational database design, transactions, row locking, query optimization (N+1)} \\
+    \textbf{DevOps}{: automated testing (pytest, Playwright), continuous integration (GitHub Actions), Git, Docker}\\
+    \textbf{Systems and Networking}{: UNIX/Linux, TCP/IP, network programming (WebSockets), operating systems} \\
+    \textbf{Application Security}{: HTTPS, CSRF, JWT rotation, hashed API keys, Fernet encryption, rate limiting, Turnstile} \\
+    \textbf{Machine Learning}{: MLOps, local LLMs (llama.cpp), embeddings, PyTorch, TensorFlow, Hugging Face}
+  }}
+\end{itemize}
+
+%-------------------------------------------
+\end{document}
