@@ -1,9 +1,9 @@
 company = "Confidential"
 job_title = "IT Specialist"
 headline = ["IT Specialist", "Computer Science Graduate 2026", "Cairo, Egypt"]
-summary = "Computer Science graduate who traces technical faults to their cause, from a Windows crash down to the CPU to a blocked CRM deployment, and supports users every day in English by voice and email."
+summary = "Computer Science graduate who traces technical faults to their cause, from PC hardware and home networks to a Windows crash down to the CPU, and supports customers every day by voice and email."
 order = ["Experience", "Projects", "Education and Training"]
-keywords = ["IT Specialist", "Computer Science", "graduate", "troubleshooting", "technical", "faults", "support", "users", "Windows", "Linux", "hardware", "Networks", "TCP/IP", "Operating Systems", "SQL", "PostgreSQL", "Docker", "monitoring", "CRM", "Trained", "Computer Security", "Active Directory", "Cairo", "Arabic", "English"]
+keywords = ["IT Specialist", "Computer Science", "graduate", "troubleshooting", "technical", "faults", "support", "users", "Windows", "Linux", "hardware", "Networks", "TCP/IP", "Operating Systems", "SQL", "PostgreSQL", "Docker", "monitoring", "CRM", "Trained", "Computer Security", "Active Directory", "PowerShell", "router", "Wi-Fi", "cabling", "permissions", "Cairo", "Arabic", "English"]
 
 [[experience]]
 use = "concentrix"
@@ -24,14 +24,14 @@ use = "revolution"
 bullets = ["store1"]
 
 [[projects]]
+use = "homelab"
+bullets = ["pc1", "net1", "admin1"]
+
+[[projects]]
 use = "platform"
 stack = "Python, Django, PostgreSQL, Redis, Docker, Windows"
 bullets = ["crash2", "monitor2", "what2"]
 text = { crash2 = "Diagnosed a Windows crash (0xc000001d) down to the CPU: new library builds needed AVX-512, which the PC lacks; pinned a compatible build that runs on it." }
-
-[[projects]]
-use = "school"
-bullets = ["fullstack2", "roles1", "data2"]
 
 [[projects]]
 use = "robot"
@@ -52,8 +52,8 @@ use = "nvidia"
 bullets = []
 
 [skills]
-"IT Support" = "Troubleshooting, Windows, Linux, Hardware, Networks (TCP/IP, OSI), User Training, CRM"
-"Systems and Data" = "PostgreSQL, SQL, Docker, Cloudflare, GitHub Actions, Monitoring, Backend APIs"
+"IT Support" = "Troubleshooting, PC Assembly, Windows, Linux, User Accounts and Permissions, Routers, Wi-Fi, Cabling, TCP/IP"
+"Systems and Data" = "PowerShell, PostgreSQL, SQL, Docker, Cloudflare, GitHub Actions, Monitoring, Backend APIs"
 "Programming" = "Python, TypeScript, JavaScript, C++"
 "Languages" = "Arabic, English (fluent), German (actively learning)"
-"In Progress" = "Active Directory, Printer and Network Device Setup, Laboratory Information Systems (LIS)"
+"In Progress" = "Active Directory, Printer Support, Laboratory Information Systems (LIS)"
