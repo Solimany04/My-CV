@@ -1,6 +1,6 @@
 company = "Zendesk"
-job_title = "Junior Forward Deployed Engineer"
-headline = ["Junior Forward Deployed Engineer", "Python, TypeScript, LLM Integrations", "Cairo, Egypt", "Open to Relocation and Travel"]
+job_title = "Forward Deployed Engineer"
+headline = ["Forward Deployed Engineer", "Python, TypeScript, LLM Integrations", "Cairo, Egypt", "Open to Relocation and Travel"]
 summary = "Engineer who builds LLM integrations in Python and TypeScript and knows customer service from the inside: resolves customer cases in an enterprise CRM and specified an AI that reviews support chats."
 order = ["Projects", "Experience", "Education and Training"]
 keywords = ["Python", "TypeScript", "JavaScript", "API", "REST API", "integrations", "connector", "data pipelines", "RAG", "retrieval-augmented generation", "LLM", "vector databases", "evaluation", "LangChain", "LlamaIndex", "proof of concept", "production", "requirements", "handover", "customer service", "customers", "Docker", "Cloud", "privacy", "Security", "Zendesk", "backend", "CRM", "English", "German"]

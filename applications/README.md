@@ -6,4 +6,4 @@ One folder per job: `<YYYY-MM>-<company>-<role>/` with `job.md`, `plan.toml`, `c
 | Date | Company | Role | Folder | Status |
 | --- | --- | --- | --- | --- |
 | 2026-12-23 | Confidential (New Cairo) | IT Intern | [2026-12-confidential-it-intern](2026-12-confidential-it-intern/) | ready |
-| 2026-12-23 | Zendesk | Junior Forward Deployed Engineer | [2026-12-zendesk-junior-forward-deployed-engineer](2026-12-zendesk-junior-forward-deployed-engineer/) | ready |
+| 2026-12-23 | Zendesk | Forward Deployed Engineer | [2026-12-zendesk-forward-deployed-engineer](2026-12-zendesk-forward-deployed-engineer/) | ready |
