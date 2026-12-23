@@ -1,0 +1,57 @@
+company = "Confidential (New Cairo)"
+job_title = "IT Intern"
+headline = ["IT Intern", "Networking, Linux, Windows, Docker", "Cairo, Egypt", "Available for 6 months"]
+summary = "Computer Science graduate (2026) who troubleshoots real systems end to end, from a CPU-level Windows crash to live worker outages, and supports demanding users in English every day at Concentrix."
+order = ["Projects", "Experience", "Education and Training"]
+keywords = ["IT", "Networking", "TCP/IP", "Linux", "Windows", "troubleshooting", "hardware", "Docker", "cloud", "PostgreSQL", "SQL", "security", "monitoring", "deployment", "CI/CD", "GitHub Actions", "Python", "operating systems", "technical support", "users", "Active Directory", "Windows Server", "backup", "servers", "documentation"]
+
+[[projects]]
+use = "platform"
+stack = "Python, Django, PostgreSQL, Redis, Docker, Windows, Linux"
+bullets = ["crash2", "monitor2", "what2"]
+
+text = { crash2 = "Diagnosed a Windows crash (0xc000001d) on a user's PC down to the CPU: new library builds needed AVX-512 instructions the processor lacks; pinned a compatible build so the PC ran jobs again.", monitor2 = "Set up monitoring for live worker PCs so failures surface before users report them: 30 s heartbeats flag an offline PC within 90 s, reconnects back off and a reaper re-queues stuck jobs." }
+
+[[projects]]
+use = "school"
+bullets = ["ci2", "auth2", "led2"]
+
+[[projects]]
+use = "robot"
+bullets = ["build1"]
+
+[[experience]]
+use = "concentrix"
+bullets = ["tech2"]
+
+[[experience]]
+use = "eksaudi"
+title = "IT and Software Engineer"
+bullets = ["crm2", "site2"]
+
+[[experience]]
+use = "tbarak"
+title = "IT and Software Engineer"
+bullets = ["static2", "adoption1"]
+
+[[experience]]
+use = "revolution"
+bullets = ["store1"]
+
+[[education]]
+use = "university"
+bullets = ["course1"]
+text = { course1 = "Coursework: Networks (TCP/IP, OSI), Operating Systems (Linux), Computer Security, SQL, Cloud." }
+
+[[education]]
+use = "depi"
+
+[[education]]
+use = "nvidia"
+
+[skills]
+"IT and Networking" = "TCP/IP, OSI model, Windows and Linux, hardware troubleshooting, server monitoring, security"
+"Systems and Cloud" = "Docker, GitHub Actions CI/CD, Cloudflare, Northflank, Neon, PostgreSQL, Redis, Git"
+"Programming" = "Python, Django, SQL, TypeScript, Next.js, React, C++ (ESP32)"
+"Soft Skills" = "Fluent English, user support under pressure, explaining tech to non-technical owners"
+"In Progress" = "Active Directory and Windows Server, CCNA networking, ITIL help desk practice"
