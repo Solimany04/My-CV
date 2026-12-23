@@ -5,7 +5,7 @@ It lives in a tabbed Claude Doc: **AbdurRahman - CV Knowledge Base**
 https://claude.ai/artifact/AdiyNxTfFS83QLzXmd2Rzq (doc id `4e02e3cd-47e9-4d1b-a85b-057757715b62`)
 
 - Its "Start here" tab has the tab map (tab ids and body ids). Read only the tabs a task needs.
-- Its "Operating manual" tab holds the full rules for Interview, Sync and Tailor modes.
+- Its "Operating manual" tab holds the full rules for the Interview and Sync modes.
 - The old `knowledge/` folder was removed on 2026-10-24; it is in git history (commit 86bd49e) for reference only.
 
 ## Tailoring a CV

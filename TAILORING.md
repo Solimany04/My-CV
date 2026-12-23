@@ -1,6 +1,6 @@
 # Tailoring a CV: the whole procedure
 
-This file replaces Mode 3 of the Operating manual, the Tailoring checklist and CV lessons tabs, and `base/notes.md` for tailoring. Do not read those, older tailored CVs, or the knowledge base tabs. Everything needed is here and in `base/bank.toml`.
+This file replaces Mode 3 of the Operating manual, the Tailoring checklist and CV lessons tabs. Do not read those, older tailored CVs, or the knowledge base tabs. Everything needed is here and in `base/bank.toml`.
 
 Budget: about 12 tool calls. If a step needs more, say why on the checklist.
 
