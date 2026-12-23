@@ -158,6 +158,13 @@ def report(folder, plan, entries, pages, overfull, dropped):
         if wrapped and cur[3] - cur[1] < 110 and not cur[5].startswith("•"):
             problems.append(f"Nearly empty last line: '{cur[5]}'")
     bullets = [b["text"] for section in entries.values() for e in section for b in e["bullets"]]
+    counts = {e["use"]: sum(not b["text"].startswith("In progress") for b in e["bullets"])
+              for section in ("Projects", "Experience") for e in entries[section]}
+    for name in ("platform", "pab", "school"):
+        if counts.get(name, 3) != 3:
+            problems.append(f"{name}: has {counts[name]} bullets, needs 3")
+    if counts.get("eksaudi") != counts.get("tbarak"):
+        problems.append("eksaudi and tbarak have a different number of bullets")
     openers = [b.split()[0] for b in bullets]
     for word in sorted(set(openers)):
         if openers.count(word) > 3:

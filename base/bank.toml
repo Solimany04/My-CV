@@ -1,6 +1,7 @@
 # Bullet bank: every CV-ready bullet, merged from the 21 CVs built Oct-Dec 2026 and the knowledge base.
 # Tailoring reads THIS file instead of the knowledge base tabs. Plain text; tools/cv.py escapes LaTeX.
-# Key ending in 2 = two-line bullet (max ~210 chars), ending in 1 = one-line bullet (max ~106 chars).
+# Key ending in 2 = two-line bullet (max ~210 chars), ending in 1 = one-line bullet (max ~112 chars).
+# Every bullet follows Action + Problem + Result: a strong verb, what was needed or built and how, what changed.
 # `note` lines are facts and limits for the writer, never printed. New fact from him: add or fix it here first.
 
 [eksaudi]
@@ -34,10 +35,10 @@ note = "A job, not freelance; ended Oct 2026. Contact form is real code on a bra
 site2 = "Built tbarak.org in Next.js and TypeScript for a Cairo textile manufacturer, with a git-based CMS (Keystatic) the owner's team edits without a developer, at zero monthly hosting cost on Cloudflare Pages."
 discovery2 = "Interviewed the non-technical owner, wrote the requirements and shipped tbarak.org with AI coding agents, a designer and a DevOps engineer: Next.js, TypeScript and a CMS his team edits, at $0 hosting."
 discovery1 = "Shipped tbarak.org from the owner's requirements: Next.js, TypeScript and a CMS his team edits."
-perf2 = "Traced a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs; the fix raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65%."
+perf2 = "Raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65% by tracing a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs."
 perf1 = "Raised mobile PageSpeed from 61 to 94--97 and cut page weight 65% by tracing a font-loading stall."
 static2 = "When the owner ruled out server fees, re-architected the site as a static export, acting as the technical voice between him, the designer and a DevOps engineer."
-static1 = "Re-architected the site as a static export when the owner ruled out server fees."
+static1 = "Re-architected the site as a static export when the owner ruled out server fees, keeping hosting at $0."
 form2 = "Built a bot-resistant contact form: a Next.js route handler chaining a honeypot, Zod and phone validation, Upstash rate limiting and Cloudflare Turnstile before Resend sends the email."
 form1 = "Built a bot-resistant contact form API with Zod validation, Upstash rate limiting and Turnstile."
 adoption1 = "Trained the owner's team in person; with no ads, the site brought about 30 inbound B2B inquiries."
@@ -79,9 +80,9 @@ fullstack2 = "Built an AI platform end to end for MUST University's Faculty of P
 api2 = "Designed a versioned REST API with hashed API keys, idempotent job creation, cursor pagination, per-key rate limits and OpenAPI docs, so other apps can submit and track jobs."
 api1 = "Built a versioned REST API with hashed keys, idempotent jobs, rate limits and OpenAPI docs."
 integrate1 = "Integrated LLMs with a REST API and Telegram webhooks, with idempotent jobs and rate limits."
-queue2 = "Moved delivery from threads to Celery and Redis with retries and backoff; PostgreSQL row locks stop two workers claiming one job, and scheduled reapers requeue stuck jobs."
+queue2 = "Moved job delivery from threads to Celery and Redis with retries and backoff, so stuck jobs are requeued on schedule and PostgreSQL row locks stop two workers claiming the same one."
 queue1 = "Moved delivery to Celery and Redis with retries, backoff and reapers that requeue stuck jobs."
-load2 = "Load-tested with Locust and 40 simulated workers: 2,000 jobs at 517 jobs/min with zero duplicate claims; 4 server processes cut p95 from 770 to 240 ms on a 10K-job database."
+load2 = "Cut p95 response time from 770 to 240 ms on a 10K-job database with 4 server processes; Locust load tests with 40 simulated workers reached 517 jobs/min with zero duplicate claims."
 load1 = "Load-tested with 40 simulated workers: 517 jobs/min, zero duplicate claims, p95 cut from 770 to 240 ms."
 monitor2 = "Instrumented live workers so failures surface before users report them: 30 s heartbeats flag an offline PC within 90 s, reconnects back off and a reaper re-queues stuck jobs."
 monitor1 = "Added worker heartbeats that flag an offline PC in 90 s and a reaper that re-queues stuck jobs."
@@ -103,12 +104,13 @@ title = "PAB -- Personal Account GenAI Bridge"
 stack = "MCP, Node.js, Chrome Extension, Django"
 dates = "Nov -- Dec 2026"
 link = "https://github.com/Solimany04/PAB"
-note = "Gemini works live; ChatGPT, Copilot and Grok are beta. 240 tests."
+note = "1.8 s is simulated. Gemini works live; ChatGPT, Copilot and Grok are beta. 240 tests."
 [pab.b]
-mcp2 = "Built an MCP server and Manifest V3 extension that let Claude use a user's signed-in Gemini (3 more sites in beta), which offers no API there; several server copies share one browser link; 240 tests."
+hub1 = "Designed a hub/peer election so several MCP server copies can share one browser link."
+mcp2 = "Gave Claude the use of a user's own signed-in Gemini account, which has no API, by building an MCP server and a Manifest V3 Chrome extension (3 more sites in beta)."
 mcp1 = "Built an MCP server that gives Claude tools to use a signed-in Gemini (3 more sites in beta); 240 tests."
 backend2 = "Built a Django, DRF and PostgreSQL backend for a dashboard where users send prompts to their own PC and keep a job history and gallery, with live status pushed over WebSockets."
-state1 = "Kept job state correct across PC reconnects, so a late message never overwrites a finished job."
+state1 = "Kept job state correct when the PC drops and reconnects, backed by 240 automated tests."
 contract1 = "Built backend, frontend and PC link in parallel on one API contract; cross-testing caught a reconnect loop."
 
 [school]
@@ -119,10 +121,11 @@ dates = "Dec 2025 -- Present"
 link = "https://github.com/Solimany04/School-Management-System"
 note = "AI-agent-built; he is product owner, architect and reviewer. Say led or directed, not wrote. v2 is a design only."
 [school.b]
-led2 = "Led the AI-agent-built live system as product owner, architect and reviewer: production v1.0 in 3 days, 14 entities, 4 server-enforced roles, 28 merged PRs and 16 decision records."
+roles1 = "Secured access for 4 user roles with server-side checks, backed by permission tests for every role."
+led2 = "Led the AI-agent build of a live system for a school's admins, teachers, students and parents as product owner and reviewer, taking v1.0 to production in 3 days."
 led1 = "Led its AI-agent build as product owner and reviewer: v1.0 in 3 days, 28 merged PRs."
 ci2 = "Set up CI/CD in GitHub Actions: lint, type checks and 450 tests on every PR, migrate-then-deploy, and a preview environment with its own database branch per PR, at $0 hosting."
-ci1 = "CI/CD in GitHub Actions: 450 tests on every PR and a preview database per PR."
+ci1 = "Set up GitHub Actions CI/CD that runs 450 tests and opens a preview with its own database on every PR."
 auth2 = "Secured it with session cookies and CSRF for browsers, rotating JWTs for services and role checks on the server, with permission tests for every role."
 data2 = "Enforced integrity in PostgreSQL with check and unique constraints, no-overlap lesson rules and transactional user creation; added N+1 query guards to every list endpoint."
 tenancy1 = "Building multi-school tenancy: school-scoped queries, a role per school, 679 isolation tests."
