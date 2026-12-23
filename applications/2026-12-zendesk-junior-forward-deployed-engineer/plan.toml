@@ -1,0 +1,65 @@
+company = "Zendesk"
+job_title = "Junior Forward Deployed Engineer"
+headline = ["Junior Forward Deployed Engineer", "Python, TypeScript, LLM Integrations", "Cairo, Egypt", "Open to Relocation and Travel"]
+summary = "Engineer who builds LLM integrations in Python and TypeScript and knows customer service from the inside: resolves customer cases in an enterprise CRM and specified an AI that reviews support chats."
+order = ["Projects", "Experience", "Education and Training"]
+keywords = ["Python", "TypeScript", "JavaScript", "API", "REST API", "integrations", "connector", "data pipelines", "RAG", "retrieval-augmented generation", "LLM", "vector databases", "evaluation", "LangChain", "LlamaIndex", "proof of concept", "production", "requirements", "handover", "customer service", "customers", "Docker", "Cloud", "privacy", "Security", "Zendesk", "backend", "CRM", "English", "German"]
+
+[[projects]]
+use = "platform"
+bullets = ["what2", "rag2", "api2"]
+[projects.text]
+what2 = "Built an LLM platform for MUST University's Faculty of Pharmacy (volunteer): a Django backend sends AI jobs over WebSocket to models on users' own PCs for privacy, so no AI provider ever sees the data."
+rag2 = "Added retrieval-augmented generation (RAG) with multilingual embeddings, then ran model evaluation against the source chats, caught a hallucinated quote and added guardrails against invented content."
+api2 = "Designed a versioned REST API with hashed API keys, idempotent job creation, per-key rate limits and OpenAPI docs, so other apps can connect to the platform, submit jobs and track them."
+
+[[projects]]
+use = "pab"
+stack = "MCP, Node.js, JavaScript, Chrome Extension, Django"
+bullets = ["mcp2", "backend2", "state1"]
+[projects.text]
+mcp2 = "Created a custom connector that lets Claude use a user's own signed-in Gemini account, which has no API: an MCP server plus a Manifest V3 Chrome extension (3 more sites in beta)."
+backend2 = "Developed its Django, DRF and PostgreSQL backend and dashboard, where users send prompts to their own PC and keep a job history and gallery, with live status pushed over WebSockets."
+
+[[experience]]
+use = "eksaudi"
+bullets = ["aireview2", "crmdebug2", "?orders1"]
+[experience.text]
+crmdebug2 = "Debugged a partner's multi-tenant CRM (React, NestJS, PostgreSQL 18), fixed its build blockers in 2 merged PRs and had it in production in one day with Docker on Northflank and Neon."
+
+[[experience]]
+use = "tbarak"
+bullets = ["discovery2", "form2", "?adoption1"]
+[experience.text]
+discovery2 = "Interviewed the non-technical owner, wrote the requirements and took tbarak.org from discovery to handover in Next.js and TypeScript, with a CMS his team now edits without a developer."
+
+[[experience]]
+use = "concentrix"
+bullets = ["fde2"]
+[experience.text]
+fde2 = "Resolve English voice and email cases for European, American and Gulf customers in a top global tech company's enterprise CRM, balancing conflicting demands as one of the floor's top performers."
+
+[[experience]]
+use = "revolution"
+bullets = ["store1"]
+
+[[education]]
+use = "university"
+bullets = ["course1"]
+[education.text]
+course1 = "Coursework: Machine Learning, MLOps, SQL, Networks (TCP/IP), Cloud Computing, Computer Security."
+
+[[education]]
+use = "depi"
+bullets = []
+
+[[education]]
+use = "nvidia"
+bullets = []
+
+[skills]
+"Languages" = "Python, TypeScript, JavaScript, SQL"
+"AI and LLMs" = "RAG, embeddings, prompt engineering, model evaluation, structured output, LangChain, LangGraph, MCP"
+"Backend and Cloud" = "Django, REST APIs, webhooks, WebSockets, PostgreSQL, Redis, Celery, Docker, GitHub Actions, Linux"
+"Spoken Languages" = "English (fluent), German (actively learning), Arabic (native)"
+"In Progress" = "Zendesk API, vector databases, LlamaIndex"
