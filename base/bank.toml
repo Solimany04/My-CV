@@ -1,0 +1,172 @@
+# Bullet bank: every CV-ready bullet, merged from the 21 CVs built Oct-Dec 2026 and the knowledge base.
+# Tailoring reads THIS file instead of the knowledge base tabs. Plain text; tools/cv.py escapes LaTeX.
+# Key ending in 2 = two-line bullet (max ~210 chars), ending in 1 = one-line bullet (max ~106 chars).
+# `note` lines are facts and limits for the writer, never printed. New fact from him: add or fix it here first.
+
+[eksaudi]
+kind = "job"
+title = "Software Engineer"
+org = "eksaudi"
+place = "Cairo, Egypt"
+dates = "Oct 2026 -- Dec 2026"
+link = "https://eksaudi.com"
+note = "Client-facing work for a 27-year-old blanket shop, ended 2026-12-06. The CRM (Ordira) belongs to a partner. The AI review and mobile inbox are specs, NOT built: say designed or specified. Never write RAVEN Agency. 100+ orders and team of 7 are his own figures."
+[eksaudi.b]
+crm2 = "Deployed a partner's multi-tenant CRM (React, NestJS, PostgreSQL 18) to production in one day at zero cost with Docker on Northflank and Neon, after 2 merged PRs fixed its build blockers."
+crm1 = "Deployed a partner's multi-tenant CRM (React, NestJS, PostgreSQL) to production in one day with Docker."
+crmdebug2 = "Debugged a partner's multi-tenant CRM (React, NestJS, PostgreSQL 18), fixed its build blockers in 2 merged PRs and had it live in one day at zero cost with Docker on Northflank and Neon."
+site2 = "Rebuilt eksaudi.com for a 27-year-old Cairo blanket shop as a Next.js 16 and TypeScript static site with Tailwind v4 and shadcn/ui, type-checked on every build, at zero hosting cost on Cloudflare."
+site1 = "Rebuilt eksaudi.com in Next.js 16, TypeScript and Tailwind CSS at zero hosting cost on Cloudflare."
+aireview2 = "Turned the owners' needs into an AI spec for their CRM: an LLM reviews customer chats and flags tone, wrong info and missed sales with quoted evidence, and owners confirm or dismiss each flag."
+aireview1 = "Specified an LLM review of customer chats that flags tone, wrong info and missed sales with quotes."
+demo1 = "Mapped the CRM's architecture and built the demo tenant used to show it to clients."
+orders1 = "Took a 27-year-old Cairo shop online with its owner; led a team of 7 to 100+ orders in 15 days."
+
+[tbarak]
+kind = "job"
+title = "Software Engineer"
+org = "Tbarak Textiles"
+place = "Cairo, Egypt"
+dates = "Jan 2026 -- Oct 2026"
+link = "https://tbarak.org"
+note = "A job, not freelance; ended Oct 2026. Contact form is real code on a branch, not live (static export). Do not sell bilingual/RTL. PageSpeed measured on the preview deploy, merged 2026-12-02. 30 inquiries is his own figure."
+[tbarak.b]
+site2 = "Built tbarak.org in Next.js and TypeScript for a Cairo textile manufacturer, with a git-based CMS (Keystatic) the owner's team edits without a developer, at zero monthly hosting cost on Cloudflare Pages."
+discovery2 = "Interviewed the non-technical owner, wrote the requirements and shipped tbarak.org with AI coding agents, a designer and a DevOps engineer: Next.js, TypeScript and a CMS his team edits, at $0 hosting."
+discovery1 = "Shipped tbarak.org from the owner's requirements: Next.js, TypeScript and a CMS his team edits."
+perf2 = "Traced a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs; the fix raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65%."
+perf1 = "Raised mobile PageSpeed from 61 to 94--97 and cut page weight 65% by tracing a font-loading stall."
+static2 = "When the owner ruled out server fees, re-architected the site as a static export, acting as the technical voice between him, the designer and a DevOps engineer."
+static1 = "Re-architected the site as a static export when the owner ruled out server fees."
+form2 = "Built a bot-resistant contact form: a Next.js route handler chaining a honeypot, Zod and phone validation, Upstash rate limiting and Cloudflare Turnstile before Resend sends the email."
+form1 = "Built a bot-resistant contact form API with Zod validation, Upstash rate limiting and Turnstile."
+adoption1 = "Trained the owner's team in person; with no ads, the site brought about 30 inbound B2B inquiries."
+seo1 = "Shipped technical SEO: localized titles, canonical URLs, Open Graph tags, robots.txt and sitemap.xml."
+
+[concentrix]
+kind = "job"
+title = "Customer Service Agent"
+org = "Concentrix"
+place = "Cairo, Egypt"
+dates = "Jul 2026 -- Present"
+note = "Title never changes. Never name the client company, never use KPI or call-center terms. Top performer is his own assessment. Customers served: Saudi, Emirati, Egyptian, European, American. Cases by voice and email."
+[concentrix.b]
+fde2 = "Resolve English cases for American, European and Gulf customers in a top global tech company's enterprise CRM, balancing conflicting demands under pressure as one of the floor's top performers."
+tech2 = "Explored the software architecture of a top global tech company's enterprise CRM while resolving English cases in it under pressure and conflicting demands, as one of the floor's top performers."
+ai1 = "Mapped the contact center workflows that AI agents automate while resolving cases in the CRM."
+voice1 = "Resolve English voice and email cases in a top global tech company's enterprise CRM."
+
+[revolution]
+kind = "job"
+title = "Freelance Frontend Developer"
+org = "Revolution Media"
+place = "Remote"
+dates = "May 2025"
+note = "Always stays on the CV, one line."
+[revolution.b]
+store1 = "Built an e-commerce storefront in React 19, Vite and Tailwind CSS 4: product pages, cart and login."
+
+[platform]
+kind = "project"
+title = "AI Task Platform"
+stack = "Python, Django, DRF, PostgreSQL, Celery, Redis, Docker, Next.js"
+dates = "May 2026 -- Present"
+link = "https://github.com/Solimany04/AI-Platform"
+note = "Strongest entry; volunteer, real users at MUST Faculty of Pharmacy. Privacy wording is 'no AI provider ever sees the data', never 'data never leaves the PC'. RAG is in main (bge-m3, in memory, no vector database). AI agents wrote part of the code; he specified, reviewed, merged. Never open with 'Telegram bot'. An Angular 22 dashboard exists on a branch: use only for Angular posts. crash2 is for hardware or IT posts only."
+[platform.b]
+what2 = "Built an LLM platform for MUST University's Faculty of Pharmacy (volunteer): a Django orchestrator sends AI jobs over WebSocket to models on users' own PCs, so no AI provider ever sees the data."
+fullstack2 = "Built an AI platform end to end for MUST University's Faculty of Pharmacy (volunteer): a Django API and Next.js app send jobs over WebSockets to users' PCs, so no AI provider ever sees the data."
+api2 = "Designed a versioned REST API with hashed API keys, idempotent job creation, cursor pagination, per-key rate limits and OpenAPI docs, so other apps can submit and track jobs."
+api1 = "Built a versioned REST API with hashed keys, idempotent jobs, rate limits and OpenAPI docs."
+integrate1 = "Integrated LLMs with a REST API and Telegram webhooks, with idempotent jobs and rate limits."
+queue2 = "Moved delivery from threads to Celery and Redis with retries and backoff; PostgreSQL row locks stop two workers claiming one job, and scheduled reapers requeue stuck jobs."
+queue1 = "Moved delivery to Celery and Redis with retries, backoff and reapers that requeue stuck jobs."
+load2 = "Load-tested with Locust and 40 simulated workers: 2,000 jobs at 517 jobs/min with zero duplicate claims; 4 server processes cut p95 from 770 to 240 ms on a 10K-job database."
+load1 = "Load-tested with 40 simulated workers: 517 jobs/min, zero duplicate claims, p95 cut from 770 to 240 ms."
+monitor2 = "Instrumented live workers so failures surface before users report them: 30 s heartbeats flag an offline PC within 90 s, reconnects back off and a reaper re-queues stuck jobs."
+monitor1 = "Added worker heartbeats that flag an offline PC in 90 s and a reaper that re-queues stuck jobs."
+prompt2 = "Engineered Arabic and English few-shot prompts and a strict JSON schema so a 3B local model returns valid structured output; a bad answer is skipped, so the job still completes."
+prompt1 = "Got reliable structured output from a 3B local LLM with a strict JSON schema and few-shot prompts."
+eval2 = "Evaluated LLM output against the source chats, caught a hallucinated quote from a voice note and added guardrails that forbid inventing unseen content."
+eval1 = "Evaluated LLM output against source chats, caught a hallucinated quote and added guardrails."
+rag2 = "Built retrieval-augmented generation (RAG) with multilingual bge-m3 embeddings and similarity search; verified cross-language retrieval (0.78 for the same meaning vs 0.56 for different meanings)."
+rag1 = "Added local RAG over chats with bge-m3 embeddings, tested across Arabic and English."
+agents2 = "Directed AI coding agents (Claude Code) through 32 merged PRs: wrote the specs, reviewed every change and debugged on real hardware, with 247 tests and GitHub Actions CI on every PR."
+agents1 = "Specified, reviewed and merged 32 PRs built with Claude Code; 247 tests and CI on every PR."
+crash2 = "Diagnosed a Windows crash (0xc000001d) down to the CPU: new library builds needed AVX-512, which the PC lacks; pinned a compatible build."
+origin1 = "Grew out of a workflow that automated quiz creation for pharmacy students: 1.1K+ quizzes, zero cloud spend."
+angular2 = "Rebuilt the dashboard from Next.js in Angular 22 with signals, RxJS and typed reactive forms: 9 lazy-loaded pages, CSRF auth in an HTTP interceptor; 99 unit and 25 Playwright tests."
+
+[pab]
+kind = "project"
+title = "PAB -- Personal Account GenAI Bridge"
+stack = "MCP, Node.js, Chrome Extension, Django"
+dates = "Nov -- Dec 2026"
+link = "https://github.com/Solimany04/PAB"
+note = "Gemini works live; ChatGPT, Copilot and Grok are beta. 240 tests."
+[pab.b]
+mcp2 = "Built an MCP server and Manifest V3 extension that let Claude use a user's signed-in Gemini (3 more sites in beta), which offers no API there; several server copies share one browser link; 240 tests."
+mcp1 = "Built an MCP server that gives Claude tools to use a signed-in Gemini (3 more sites in beta); 240 tests."
+backend2 = "Built a Django, DRF and PostgreSQL backend for a dashboard where users send prompts to their own PC and keep a job history and gallery, with live status pushed over WebSockets."
+state1 = "Kept job state correct across PC reconnects, so a late message never overwrites a finished job."
+contract1 = "Built backend, frontend and PC link in parallel on one API contract; cross-testing caught a reconnect loop."
+
+[school]
+kind = "project"
+title = "School Management System"
+stack = "DRF, PostgreSQL, Next.js, GitHub Actions"
+dates = "Dec 2025 -- Present"
+link = "https://github.com/Solimany04/School-Management-System"
+note = "AI-agent-built; he is product owner, architect and reviewer. Say led or directed, not wrote. v2 is a design only."
+[school.b]
+led2 = "Led the AI-agent-built live system as product owner, architect and reviewer: production v1.0 in 3 days, 14 entities, 4 server-enforced roles, 28 merged PRs and 16 decision records."
+led1 = "Led its AI-agent build as product owner and reviewer: v1.0 in 3 days, 28 merged PRs."
+ci2 = "Set up CI/CD in GitHub Actions: lint, type checks and 450 tests on every PR, migrate-then-deploy, and a preview environment with its own database branch per PR, at $0 hosting."
+ci1 = "CI/CD in GitHub Actions: 450 tests on every PR and a preview database per PR."
+auth2 = "Secured it with session cookies and CSRF for browsers, rotating JWTs for services and role checks on the server, with permission tests for every role."
+data2 = "Enforced integrity in PostgreSQL with check and unique constraints, no-overlap lesson rules and transactional user creation; added N+1 query guards to every list endpoint."
+tenancy1 = "Building multi-school tenancy: school-scoped queries, a role per school, 679 isolation tests."
+fullstack2 = "Delivered a live system for admins, teachers, students and parents: role-based React 19 and Next.js 16 views in TypeScript over a Django REST API with 14 PostgreSQL entities."
+
+[robot]
+kind = "project"
+title = "ESP32 Robot"
+stack = "C++, ESP32"
+dates = "Course project"
+note = "Hardware, embedded or IT posts only."
+[robot.b]
+build1 = "Built a robot's hardware and programmed its ESP32 to take wireless commands from a phone."
+
+[ml]
+kind = "project"
+title = "University AI Projects"
+stack = "PyTorch, TensorFlow, Hugging Face, Pandas"
+dates = "2025 -- 2026"
+note = "AI or data posts only, one line. Built with AI agents."
+[ml.b]
+all1 = "Fine-tuned DistilBERT for NER (88.9% F1), MobileNetV2 (74% accuracy); forecast demand on 1.09M records."
+
+[university]
+kind = "edu"
+title = "6th of October University"
+org = "B.Sc. Computer Science & Information Systems (AI Department)"
+place = "Cairo, Egypt"
+dates = "Graduated 2026"
+note = "Coursework he has: Machine Learning, MLOps, Databases (SQL), Operating Systems, Linux, Networks (TCP/IP, OSI), Intelligent Autonomous Systems, Cloud Computing, Computer Security, Embedded Systems. Data Structures not confirmed."
+[university.b]
+course1 = "Coursework: Machine Learning, MLOps, SQL, Operating Systems (Linux), Networks (TCP/IP), Cloud."
+
+[depi]
+kind = "line"
+title = "DEPI"
+stack = "Software Engineer Trainee, React track; dark mode for the team's TaskLeed app"
+dates = "Oct 2024 -- May 2025"
+note = "Always stays on the CV. TaskLeed was built with AI agents."
+[depi.b]
+
+[nvidia]
+kind = "line"
+title = "NVIDIA AI for All: Generative AI"
+stack = "LangGraph agents, LangChain, tool calling, OpenAI API"
+dates = "Sep 2025"
+[nvidia.b]
