@@ -27,14 +27,14 @@ def esc(text):
 
 
 def ensure_latex():
-    if shutil.which("latexmk"):
+    if shutil.which("latexmk") and shutil.which("xelatex"):
         return
     print("Installing LaTeX (about 1 minute)...", flush=True)
     sudo = ["sudo"] if shutil.which("sudo") else []
     subprocess.run([*sudo, "apt-get", "update", "-qq"], check=True, capture_output=True)
     subprocess.run([*sudo, "apt-get", "install", "-y", "-qq", "--no-install-recommends", "latexmk",
                     "texlive-latex-base", "texlive-latex-recommended", "texlive-latex-extra",
-                    "texlive-fonts-recommended", "poppler-utils"], check=True, capture_output=True)
+                    "texlive-fonts-recommended", "texlive-xetex", "fonts-crosextra-carlito", "poppler-utils"], check=True, capture_output=True)
 
 
 def load(folder):
@@ -67,9 +67,9 @@ def render(plan, entries):
     head = head.replace("pdfsubject={Full-Stack Developer}", "pdfsubject={%s}" % esc(plan["job_title"]))
     head = re.sub(r"pdfkeywords=\{.*?\}", lambda _: "pdfkeywords={%s}" % esc(", ".join(plan["keywords"])), head)
     contact = re.search(r"  \\small \+20.*?(?=\\end\{center\})", source, re.S).group(0)
-    out = [head, "\\begin{center}\n  \\textbf{\\Huge \\scshape Abdelrhman Sherif Mahmoud} \\\\ \\vspace{4pt}\n",
+    out = [head, "\\begin{center}\n  \\textbf{\\LARGE Abdelrhman Sherif Mahmoud} \\\\ \\vspace{4pt}\n",
            "  \\small ", " $|$ ".join(esc(x) for x in plan["headline"]), " \\\\ \\vspace{2pt}\n", contact,
-           "\\end{center}\n\n\\section{Summary}\n\\begin{itemize}[leftmargin=0.15in, label={}]\n  \\small{\\item{",
+           "\\end{center}\n\n\\section{Summary}\n\\begin{itemize}[leftmargin=0in, label={}]\n  \\small{\\item{",
            esc(plan["summary"]), "}}\n\\end{itemize}\n"]
     for section in plan.get("order", ["Experience", "Projects", "Education and Training"]):
         out.append(f"\n\\section{{{section}}}\n\\resumeSubHeadingListStart\n")
@@ -84,7 +84,7 @@ def render(plan, entries):
                 title = r"\textbf{%s}" % title
                 if e.get("link"):
                     title = r"\lnk{%s}{%s}" % (e["link"], title)
-                out.append("\\resumeProjectHeading\n{%s $|$ \\emph{%s}}{%s}\n" % (
+                out.append("\\resumeProjectHeading\n{%s $|$ {\\small %s}}{%s}\n" % (
                     title, esc(e["stack"]), e["dates"]))
             if e["bullets"]:
                 out.append("\\resumeItemListStart\n")
@@ -92,18 +92,18 @@ def render(plan, entries):
                 out.append("\\resumeItemListEnd\n")
         out.append("\\resumeSubHeadingListEnd\n")
     rows = " \\\\\n    ".join(r"\textbf{%s}{: %s}" % (esc(k), esc(v)) for k, v in plan["skills"].items())
-    out.append("\n\\section{Skills}\n\\begin{itemize}[leftmargin=0.15in, label={}]\n  \\small{\\item{\n    "
+    out.append("\n\\section{Skills}\n\\begin{itemize}[leftmargin=0in, label={}]\n  \\small{\\item{\n    "
                + rows + "\n  }}\n\\end{itemize}\n\n\\end{document}\n")
     return "".join(out)
 
 
 def compile_tex(folder):
-    run = subprocess.run(["latexmk", "-pdf", "-interaction=nonstopmode", "cv.tex"], cwd=folder,
+    run = subprocess.run(["latexmk", "-xelatex", "-interaction=nonstopmode", "cv.tex"], cwd=folder,
                          capture_output=True, text=True)
     log = (folder / "cv.log").read_text(errors="replace")
     if run.returncode:
         sys.exit("LaTeX failed:\n" + "\n".join(re.findall(r"^!.*(?:\n.*){0,3}", log, re.M)[:3]))
-    pages = int(re.search(r"Output written on cv\.pdf \((\d+) page", log).group(1))
+    pages = int(re.search(r"Output written on cv\.(?:pdf|xdv) \((\d+) page", log).group(1))
     overfull = [float(x) for x in re.findall(r"Overfull \\hbox \(([\d.]+)pt", log)]
     return pages, [x for x in overfull if x > 2]
 
@@ -137,7 +137,7 @@ def build(folder):
         entry["bullets"].remove(bullet)
         dropped.append(f"{entry['use']}.{bullet['name']}")
     report(folder, plan, entries, pages, overfull, dropped)
-    for ext in ("aux", "fdb_latexmk", "fls", "log", "out"):
+    for ext in ("aux", "xdv", "fdb_latexmk", "fls", "log", "out"):
         (folder / f"cv.{ext}").unlink(missing_ok=True)
 
 
@@ -149,9 +149,11 @@ def report(folder, plan, entries, pages, overfull, dropped):
         problems.append(f"{pages} pages: about {len(over)} lines too many. Mark bullets optional or use 1-line versions.")
     if overfull:
         problems.append(f"{len(overfull)} line(s) stick out past the margin; shorten a heading or stack.")
+    names = {*entries, "Summary", "Skills"} | {e[k] for section in entries.values() for e in section
+                                               for k in ("title", "org") if k in e}
     for prev, cur in zip(lines, lines[1:]):
         wrapped = cur[0] == prev[0] and abs(cur[1] - prev[1]) < 12 and prev[3] - prev[1] > 400
-        if cur[5] in (*entries, "Summary", "Skills"):
+        if cur[5] in names:
             continue
         if wrapped and cur[3] - cur[1] < 110 and not cur[5].startswith("•"):
             problems.append(f"Nearly empty last line: '{cur[5]}'")

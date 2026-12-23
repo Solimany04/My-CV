@@ -1,4 +1,5 @@
 *.aux
+*.xdv
 *.fdb_latexmk
 *.fls
 *.log

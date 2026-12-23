@@ -16,7 +16,7 @@ Follow `TAILORING.md` and read only it and `base/bank.toml`. It replaces the doc
 
 | Path | What it is |
 |---|---|
-| `Abdelrhman Sherif CV.tex` / `.pdf` | Master CV (Jake's Resume LaTeX template) |
+| `Abdelrhman Sherif CV.tex` / `.pdf` | Master CV (older Jake's Resume layout; the base CV has the current one) |
 | `base/cv.tex` / `.pdf` | Base CV for any technical role (Full-Stack Developer + LLM integration, A4). `tools/cv.py` takes the layout and contact line from it |
 | `TAILORING.md` | The tailoring procedure and all his CV rules |
 | `base/bank.toml` | Every CV-ready bullet with its facts and limits; tailored CVs pick from it |
