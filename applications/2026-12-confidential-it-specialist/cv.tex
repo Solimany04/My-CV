@@ -1,0 +1,186 @@
+%-------------------------
+% Base CV for any technical role (full-stack, backend, frontend, AI)
+% Plain single-column layout in Carlito (same widths as Calibri). Compile with XeLaTeX.
+% Structure derived from Jake Gutierrez's resume template (MIT).
+% A4 for the European market. Tailor per job in applications/<folder>/cv.tex.
+%-------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{fontspec}
+\setmainfont{Carlito}[Ligatures={TeX,NoCommon}]
+\linespread{0.93}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+\hypersetup{
+  pdftitle={Abdelrhman Sherif Mahmoud - CV},
+  pdfauthor={Abdelrhman Sherif Mahmoud},
+  pdfsubject={IT Specialist},
+  pdfkeywords={IT Specialist, Computer Science, graduate, troubleshooting, technical, faults, support, users, Windows, Linux, hardware, Networks, TCP/IP, Operating Systems, SQL, PostgreSQL, Docker, monitoring, CRM, Trained, Computer Security, Active Directory, Cairo, Arabic, English}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections
+\titleformat{\section}{
+  \vspace{-4pt}\bfseries\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \small #3 & \small #4 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      #1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemi{\small\textbullet}
+\renewcommand\labelitemii{\small\textbullet}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% A short underlined link
+\newcommand{\lnk}[2]{\href{#1}{#2}}
+
+%-------------------------------------------
+\begin{document}
+
+\begin{center}
+  \textbf{\LARGE Abdelrhman Sherif Mahmoud} \\ \vspace{4pt}
+  \small IT Specialist $|$ Computer Science Graduate 2026 $|$ Cairo, Egypt \\ \vspace{2pt}
+  \small +201152563361 $|$ \lnk{mailto:abdurrahman.sherif.24@outlook.com}{abdurrahman.sherif.24@outlook.com} $|$
+  \lnk{https://linkedin.com/in/abdurrahman-sherif}{linkedin.com/in/abdurrahman-sherif} $|$
+  \lnk{https://github.com/Solimany04}{github.com/Solimany04}
+\end{center}
+
+\section{Summary}
+\begin{itemize}[leftmargin=0in, label={}]
+  \small{\item{Computer Science graduate who traces technical faults to their cause, from a Windows crash down to the CPU to a blocked CRM deployment, and supports users every day in English by voice and email.}}
+\end{itemize}
+
+\section{Experience}
+\resumeSubHeadingListStart
+\resumeSubheading
+{Customer Service Agent}{Jul 2026 -- Present}
+{Concentrix}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Resolve English voice and email cases for American, European and Gulf customers in a top global tech company's enterprise CRM, staying courteous under pressure as one of the floor's top performers.}
+\resumeItemListEnd
+\resumeSubheading
+{\lnk{https://eksaudi.com}{IT Specialist}}{Oct 2026 -- Dec 2026}
+{eksaudi}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Debugged a partner's multi-tenant CRM (React, NestJS, PostgreSQL 18), fixed its build blockers in 2 merged PRs and had it live in one day at zero cost with Docker on Northflank and Neon.}
+\resumeItem{Took a 27-year-old Cairo shop online with its owner; led a team of 7 to 100+ orders in 15 days.}
+\resumeItem{Mapped the CRM's architecture and built the demo tenant used to show it to clients.}
+\resumeItemListEnd
+\resumeSubheading
+{\lnk{https://tbarak.org}{IT Specialist}}{Jan 2026 -- Oct 2026}
+{Tbarak Textiles}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Trained the owner's team in person to edit their new website, tbarak.org, without calling a developer.}
+\resumeItem{Raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\% by tracing a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs.}
+\resumeItem{Protected the contact form from bots with input validation, rate limiting and Cloudflare Turnstile.}
+\resumeItemListEnd
+\resumeSubheading
+{Freelance Frontend Developer}{May 2025}
+{Revolution Media}{Remote}
+\resumeItemListStart
+\resumeItem{Built an e-commerce storefront in React 19, Vite and Tailwind CSS 4: product pages, cart and login.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/AI-Platform}{\textbf{AI Task Platform}} $|$ {\small Python, Django, PostgreSQL, Redis, Docker, Windows}}{May 2026 -- Present}
+\resumeItemListStart
+\resumeItem{Diagnosed a Windows crash (0xc000001d) down to the CPU: new library builds needed AVX-512, which the PC lacks; pinned a compatible build that runs on it.}
+\resumeItem{Instrumented live workers so failures surface before users report them: 30 s heartbeats flag an offline PC within 90 s, reconnects back off and a reaper re-queues stuck jobs.}
+\resumeItem{Built an LLM platform for MUST University's Faculty of Pharmacy (volunteer): a Django orchestrator sends AI jobs over WebSocket to models on users' own PCs, so no AI provider ever sees the data.}
+\resumeItemListEnd
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/School-Management-System}{\textbf{School Management System}} $|$ {\small DRF, PostgreSQL, Next.js, GitHub Actions}}{Dec 2025 -- Present}
+\resumeItemListStart
+\resumeItem{Delivered a live system for admins, teachers, students and parents: role-based React 19 and Next.js 16 views in TypeScript over a Django REST API with 14 PostgreSQL entities.}
+\resumeItem{Secured access for 4 user roles with server-side checks, backed by permission tests for every role.}
+\resumeItem{Enforced integrity in PostgreSQL with check and unique constraints, no-overlap lesson rules and transactional user creation; added N+1 query guards to every list endpoint.}
+\resumeItemListEnd
+\resumeProjectHeading
+{\textbf{ESP32 Robot} $|$ {\small C++, ESP32}}{Course project}
+\resumeItemListStart
+\resumeItem{Assembled a robot's hardware and programmed its ESP32 to take wireless commands from a phone.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Education and Training}
+\resumeSubHeadingListStart
+\resumeSubheading
+{6th of October University}{Graduated 2026}
+{B.Sc. Computer Science \& Information Systems (AI Department)}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Coursework: Operating Systems (Linux), Networks (TCP/IP, OSI), Computer Security, Databases (SQL), Cloud.}
+\resumeItemListEnd
+\resumeProjectHeading
+{\textbf{DEPI} $|$ {\small Software Engineer Trainee, React track; dark mode for the team's TaskLeed app}}{Oct 2024 -- May 2025}
+\resumeProjectHeading
+{\textbf{NVIDIA AI for All: Generative AI} $|$ {\small LangGraph agents, LangChain, tool calling, OpenAI API}}{Sep 2025}
+\resumeSubHeadingListEnd
+
+\section{Skills}
+\begin{itemize}[leftmargin=0in, label={}]
+  \small{\item{
+    \textbf{IT Support}{: Troubleshooting, Windows, Linux, Hardware, Networks (TCP/IP, OSI), User Training, CRM} \\
+    \textbf{Systems and Data}{: PostgreSQL, SQL, Docker, Cloudflare, GitHub Actions, Monitoring, Backend APIs} \\
+    \textbf{Programming}{: Python, TypeScript, JavaScript, C++} \\
+    \textbf{Languages}{: Arabic, English (fluent), German (actively learning)} \\
+    \textbf{In Progress}{: Active Directory, Printer and Network Device Setup, Laboratory Information Systems (LIS)}
+  }}
+\end{itemize}
+
+\end{document}
