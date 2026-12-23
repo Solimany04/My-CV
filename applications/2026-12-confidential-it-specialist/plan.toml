@@ -1,0 +1,59 @@
+company = "Confidential"
+job_title = "IT Specialist"
+headline = ["IT Specialist", "Computer Science Graduate 2026", "Cairo, Egypt"]
+summary = "Computer Science graduate who traces technical faults to their cause, from a Windows crash down to the CPU to a blocked CRM deployment, and supports users every day in English by voice and email."
+order = ["Experience", "Projects", "Education and Training"]
+keywords = ["IT Specialist", "Computer Science", "graduate", "troubleshooting", "technical", "faults", "support", "users", "Windows", "Linux", "hardware", "Networks", "TCP/IP", "Operating Systems", "SQL", "PostgreSQL", "Docker", "monitoring", "CRM", "Trained", "Computer Security", "Active Directory", "Cairo", "Arabic", "English"]
+
+[[experience]]
+use = "concentrix"
+bullets = ["fde2"]
+text = { fde2 = "Resolve English voice and email cases for American, European and Gulf customers in a top global tech company's enterprise CRM, staying courteous under pressure as one of the floor's top performers." }
+
+[[experience]]
+use = "eksaudi"
+bullets = ["crmdebug2", "orders1", "?demo1"]
+
+[[experience]]
+use = "tbarak"
+bullets = ["adoption1", "perf2", "?form2"]
+text = { adoption1 = "Trained the owner's team in person to edit their new website, tbarak.org, without calling a developer.", form2 = "Protected the contact form from bots with input validation, rate limiting and Cloudflare Turnstile." }
+
+[[experience]]
+use = "revolution"
+bullets = ["store1"]
+
+[[projects]]
+use = "platform"
+stack = "Python, Django, PostgreSQL, Redis, Docker, Windows"
+bullets = ["crash2", "monitor2", "what2"]
+text = { crash2 = "Diagnosed a Windows crash (0xc000001d) down to the CPU: new library builds needed AVX-512, which the PC lacks; pinned a compatible build that runs on it." }
+
+[[projects]]
+use = "school"
+bullets = ["fullstack2", "roles1", "data2"]
+
+[[projects]]
+use = "robot"
+bullets = ["build1"]
+text = { build1 = "Assembled a robot's hardware and programmed its ESP32 to take wireless commands from a phone." }
+
+[[education]]
+use = "university"
+bullets = ["course1"]
+text = { course1 = "Coursework: Operating Systems (Linux), Networks (TCP/IP, OSI), Computer Security, Databases (SQL), Cloud." }
+
+[[education]]
+use = "depi"
+bullets = []
+
+[[education]]
+use = "nvidia"
+bullets = []
+
+[skills]
+"IT Support" = "Troubleshooting, Windows, Linux, Hardware, Networks (TCP/IP, OSI), User Training, CRM"
+"Systems and Data" = "PostgreSQL, SQL, Docker, Cloudflare, GitHub Actions, Monitoring, Backend APIs"
+"Programming" = "Python, TypeScript, JavaScript, C++"
+"Languages" = "Arabic, English (fluent), German (actively learning)"
+"In Progress" = "Active Directory, Printer and Network Device Setup, Laboratory Information Systems (LIS)"
