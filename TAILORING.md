@@ -25,6 +25,7 @@ Budget: about 12 tool calls. If a step needs more, say why on the checklist.
 - Each bullet says what he did, how, and what changed. No bullet squeezed until it reads like a telegram; drop one instead.
 - Every line would make sense to someone who has never seen his projects.
 - The summary is 2 lines, specific to this job, and could not sit on anyone else's CV. Nothing tacked on at the end.
+- Rules serve one goal: getting him hired. Read every title, label and line as the recruiter: does it make him look smaller than his work? If following a rule or the post word for word does that, change the line.
 - No fact twice. No keyword that he could not talk about for two minutes.
 
 ## Structure of each entry (his rule, 2026-12-23: follow the popular standard)
@@ -39,7 +40,7 @@ Budget: about 12 tool calls. If a step needs more, say why on the checklist.
 
 - One full page, A4. Two full pages only if he asks.
 - Tailor hard to the post and use its exact words. Unmet requirements never stop or weaken a CV; gaps go in `notes.md` only.
-- eksaudi and Tbarak take the post's exact job title (`job_title` does this). Concentrix stays Customer Service Agent.
+- eksaudi and Tbarak take the post's job title (`job_title` does this), without its level word: never print Junior, Entry-level, Intern, Trainee, Graduate or Senior in the headline, on those jobs or in the folder name (it becomes the PDF name) (his rule, 2026-12-23). Concentrix stays Customer Service Agent.
 - Keep every tech entry, including Revolution Media and DEPI. Shrink Concentrix before dropping one. Concentrix always has at least one full two-line bullet.
 - University coursework counts as skills he has (list in the bank).
 - Skills the post wants and he lacks: an "In Progress" item in Skills, plus an "In progress:" bullet under the project it fits best when there is room (his rule, 2026-12-20). List the 3 that matter most, and name them in the reply so he can prepare.
@@ -53,7 +54,7 @@ Budget: about 12 tool calls. If a step needs more, say why on the checklist.
 
 ```toml
 company = "Acme"
-job_title = "Backend Engineer"          # exact title from the post
+job_title = "Backend Engineer"          # title from the post, without Junior/Intern/Senior
 headline = ["Backend Engineer", "Python, Django, PostgreSQL", "Cairo, Egypt", "Open to Relocation"]
 summary = "Two lines, about 190 characters."
 order = ["Projects", "Experience", "Education and Training"]
