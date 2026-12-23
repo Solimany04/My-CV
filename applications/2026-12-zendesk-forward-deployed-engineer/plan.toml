@@ -1,7 +1,7 @@
 company = "Zendesk"
 job_title = "Forward Deployed Engineer"
 headline = ["Forward Deployed Engineer", "Python, TypeScript, LLM Integrations", "Cairo, Egypt", "Open to Relocation and Travel"]
-summary = "Engineer who builds LLM integrations in Python and TypeScript and knows customer service from the inside: resolves customer cases in an enterprise CRM and specified an AI that reviews support chats."
+summary = "Engineer who builds LLM integrations in Python and TypeScript, meets customers on site to find what they really need, and knows customer service from the inside, resolving cases in an enterprise CRM."
 order = ["Projects", "Experience", "Education and Training"]
 keywords = ["Python", "TypeScript", "JavaScript", "API", "REST API", "integrations", "connector", "data pipelines", "RAG", "retrieval-augmented generation", "LLM", "vector databases", "evaluation", "LangChain", "LlamaIndex", "proof of concept", "production", "requirements", "handover", "customer service", "customers", "Docker", "Cloud", "privacy", "Security", "Zendesk", "backend", "CRM", "English", "German"]
 
@@ -25,13 +25,14 @@ backend2 = "Developed its Django, DRF and PostgreSQL backend and dashboard, wher
 use = "eksaudi"
 bullets = ["aireview2", "crmdebug2", "?orders1"]
 [experience.text]
+aireview2 = "Met the owners on site, face to face, and turned their needs into an AI spec for their CRM: an LLM reviews customer chats and flags tone, wrong info and missed sales with quoted evidence."
 crmdebug2 = "Debugged a partner's multi-tenant CRM (React, NestJS, PostgreSQL 18), fixed its build blockers in 2 merged PRs and had it in production in one day with Docker on Northflank and Neon."
 
 [[experience]]
 use = "tbarak"
 bullets = ["discovery2", "form2", "?adoption1"]
 [experience.text]
-discovery2 = "Interviewed the non-technical owner, wrote the requirements and took tbarak.org from discovery to handover in Next.js and TypeScript, with a CMS his team now edits without a developer."
+discovery2 = "Interviewed the non-technical owner face to face on site, wrote the requirements and took tbarak.org from discovery to handover in Next.js and TypeScript, with a CMS his team edits themselves."
 
 [[experience]]
 use = "concentrix"

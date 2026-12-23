@@ -5,7 +5,7 @@
 - Screens for, in order:
   1. Python and TypeScript on real integrations: platform.what2, platform.api2, pab.mcp2
   2. RAG, LLMs and evaluation: platform.rag2 with platform.eval2
-  3. Comfortable with customers and unclear needs: concentrix.fde2, tbarak.discovery2
+  3. Comfortable with customers and unclear needs: on-site stakeholder interviews at both shops (tbarak.discovery2, eksaudi.aireview2), concentrix.fde2
   4. Investigates failures in someone else's system: eksaudi.crmdebug2
   5. Fluent English and German: English fluent, German A1 and improving (gap)
 - Lead: the AI Task Platform (LLM, RAG, API, real users). The hook: he works customer service cases daily and specified an AI that reviews support chats, which is Zendesk's own product area.
