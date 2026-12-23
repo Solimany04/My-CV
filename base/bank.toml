@@ -1,6 +1,7 @@
 # Bullet bank: every CV-ready bullet, merged from the 21 CVs built Oct-Dec 2026 and the knowledge base.
 # Tailoring reads THIS file instead of the knowledge base tabs. Plain text; tools/cv.py escapes LaTeX.
-# Key ending in 2 = two-line bullet (max ~210 chars), ending in 1 = one-line bullet (max ~106 chars).
+# Key ending in 2 = two-line bullet (max ~210 chars), ending in 1 = one-line bullet (max ~112 chars).
+# Projects are told in 3 bullets: problem, method, result. `story` lists which keys fit each step.
 # `note` lines are facts and limits for the writer, never printed. New fact from him: add or fix it here first.
 
 [eksaudi]
@@ -72,6 +73,7 @@ title = "AI Task Platform"
 stack = "Python, Django, DRF, PostgreSQL, Celery, Redis, Docker, Next.js"
 dates = "May 2026 -- Present"
 link = "https://github.com/Solimany04/AI-Platform"
+story = { problem = ["what2", "fullstack2"], method = ["queue2", "api2", "monitor2", "prompt2", "rag2", "angular2"], result = ["load2", "eval2", "agents2"] }
 note = "Strongest entry; volunteer, real users at MUST Faculty of Pharmacy. Privacy wording is 'no AI provider ever sees the data', never 'data never leaves the PC'. RAG is in main (bge-m3, in memory, no vector database). AI agents wrote part of the code; he specified, reviewed, merged. Never open with 'Telegram bot'. An Angular 22 dashboard exists on a branch: use only for Angular posts. crash2 is for hardware or IT posts only."
 [platform.b]
 what2 = "Built an LLM platform for MUST University's Faculty of Pharmacy (volunteer): a Django orchestrator sends AI jobs over WebSocket to models on users' own PCs, so no AI provider ever sees the data."
@@ -103,8 +105,14 @@ title = "PAB -- Personal Account GenAI Bridge"
 stack = "MCP, Node.js, Chrome Extension, Django"
 dates = "Nov -- Dec 2026"
 link = "https://github.com/Solimany04/PAB"
-note = "Gemini works live; ChatGPT, Copilot and Grok are beta. 240 tests."
+story = { problem = ["problem1"], method = ["method1", "method2", "backend2"], result = ["result1", "result2"] }
+note = "1.8 s is simulated. Gemini works live; ChatGPT, Copilot and Grok are beta. 240 tests."
 [pab.b]
+problem1 = "Gave Claude the use of a user's own signed-in Gemini account, which has no API (3 more sites in beta)."
+method2 = "Built an MCP server and a Manifest V3 Chrome extension, with hub/peer election so several server copies share one browser link, and a Django dashboard updated live over WebSockets."
+result2 = "Job state stays correct when the PC drops and reconnects, and images reach the dashboard 1.8 s after upload (simulated); covered by 240 tests."
+method1 = "Built an MCP server and a Manifest V3 Chrome extension that let several server copies share one browser link."
+result1 = "Kept job state correct through PC reconnects, with images on the dashboard in 1.8 s (simulated); 240 tests."
 mcp2 = "Built an MCP server and Manifest V3 extension that let Claude use a user's signed-in Gemini (3 more sites in beta), which offers no API there; several server copies share one browser link; 240 tests."
 mcp1 = "Built an MCP server that gives Claude tools to use a signed-in Gemini (3 more sites in beta); 240 tests."
 backend2 = "Built a Django, DRF and PostgreSQL backend for a dashboard where users send prompts to their own PC and keep a job history and gallery, with live status pushed over WebSockets."
@@ -117,8 +125,14 @@ title = "School Management System"
 stack = "DRF, PostgreSQL, Next.js, GitHub Actions"
 dates = "Dec 2025 -- Present"
 link = "https://github.com/Solimany04/School-Management-System"
+story = { problem = ["problem1", "problem2"], method = ["method1", "method2", "auth2", "data2", "ci2"], result = ["result1"] }
 note = "AI-agent-built; he is product owner, architect and reviewer. Say led or directed, not wrote. v2 is a design only."
 [school.b]
+problem2 = "Led the AI-agent build of one live system for a school's admins, teachers, students and parents, as product owner, architect and reviewer."
+method2 = "Directed a Django REST API and Next.js app with 4 roles enforced on the server, and GitHub Actions CI/CD that gives every PR its own preview database."
+problem1 = "Led the AI-agent build of a live system for a school's admins, teachers, students and parents."
+method1 = "Directed a Django REST API with 4 server-enforced roles, and CI/CD with a preview database for every PR."
+result1 = "Took v1.0 to production in 3 days, with 28 merged PRs and 450 tests run on every PR."
 led2 = "Led the AI-agent-built live system as product owner, architect and reviewer: production v1.0 in 3 days, 14 entities, 4 server-enforced roles, 28 merged PRs and 16 decision records."
 led1 = "Led its AI-agent build as product owner and reviewer: v1.0 in 3 days, 28 merged PRs."
 ci2 = "Set up CI/CD in GitHub Actions: lint, type checks and 450 tests on every PR, migrate-then-deploy, and a preview environment with its own database branch per PR, at $0 hosting."

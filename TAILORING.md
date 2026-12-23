@@ -12,7 +12,7 @@ Budget: about 12 tool calls. If a step needs more, say why on the checklist.
    - The 5 things the reader screens for, in order. For each: his strongest proof (bank key), or "gap".
    - The lead: which single entry should they remember, and why.
    - What on his CV is noise for this reader.
-3. **Write `plan.toml`** from that brief (format below). Pick bullets by key, best first, and mark the weakest ones optional with `?`. Rewrite a bullet with `text` when the post's own words fit the same fact better. Save the post's key content as `job.md`.
+3. **Write `plan.toml`** from that brief (format below). Pick bullets by key, best first, and mark the weakest job bullets optional with `?`. Rewrite a bullet with `text` when the post's own words fit the same fact better. Save the post's key content as `job.md`.
 4. **Build:** `python3 tools/cv.py build applications/<folder>`. It installs LaTeX, drops optional bullets until one page fits, and reports keywords, overflow and awkward lines. Fix what it reports in one pass. Do not hand-edit `cv.tex`.
 5. **Look at the page once** (`pdftoppm -r 80 -png`), then judge it as the hiring manager with the checks below. Rewrite what fails and rebuild.
 6. **Deliver:** `python3 tools/cv.py log applications/<folder>`, commit, push, open the PR and merge it (his standing instruction, 2026-12-21: he never merges a CV himself). Do not watch the PR. Do not write to the knowledge base doc.
@@ -26,6 +26,14 @@ Budget: about 12 tool calls. If a step needs more, say why on the checklist.
 - Every line would make sense to someone who has never seen his projects.
 - The summary is 2 lines, specific to this job, and could not sit on anyone else's CV. Nothing tacked on at the end.
 - No fact twice. No keyword that he could not talk about for two minutes.
+
+## Structure of each entry (his rule, 2026-12-23)
+
+- **Every project has exactly 3 bullets, in this order:** the problem and who had it, the method, the result with a number. Take them from the `story` keys in the bank; choose the method and result this post cares about most. Never mark one optional: if the page overflows, drop a job bullet or a whole project.
+- **A job covers several pieces of work,** so each bullet is its own short story: what was wrong or needed, what he did, what changed. eksaudi and Tbarak have the same number of bullets, 3 when they fit and 2 when they do not.
+- Concentrix, Revolution Media, the robot and the university AI projects keep 1 bullet.
+- An "In progress:" bullet comes after the 3 and does not count.
+- Never print the words Problem, Method or Result, and never invent a result. No number means say what now works.
 
 ## His rules
 
@@ -54,7 +62,7 @@ keywords = ["Python", "REST API"]       # 25 to 35 real terms from the post, for
 [[projects]]                            # also [[experience]] and [[education]]
 use = "platform"                        # section name in base/bank.toml
 stack = "Python, Django, PostgreSQL"    # optional override
-bullets = ["what2", "api2", "?rag1"]    # ? = may be dropped to fit
+bullets = ["what2", "api2", "load2"]    # problem, method, result; in jobs "?key" may be dropped to fit
 text = { api2 = "Reworded bullet, same facts." }   # optional
 
 [skills]

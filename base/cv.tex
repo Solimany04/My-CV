@@ -115,9 +115,9 @@
 {\lnk{https://eksaudi.com}{Software Engineer}}{Oct 2026 -- Dec 2026}
 {eksaudi}{Cairo, Egypt}
 \resumeItemListStart
-\resumeItem{Rebuilt \lnk{https://eksaudi.com}{eksaudi.com} for a 27-year-old Cairo blanket shop as a Next.js 16 and TypeScript static site with Tailwind v4 and shadcn/ui, type-checked on every build, at zero hosting cost on Cloudflare.}
-\resumeItem{Side work for eksaudi: deployed a partner's multi-tenant CRM (React, NestJS, PostgreSQL 18) live in one day at zero cost with Docker on Northflank and Neon, after 2 merged PRs fixed its build blockers.}
-\resumeItem{On the same CRM, designed a mobile inbox system and planned AI quality reviews of customer chats.}
+\resumeItem{Rebuilt eksaudi.com for a 27-year-old Cairo blanket shop as a Next.js 16 and TypeScript static site with Tailwind v4 and shadcn/ui, type-checked on every build, at zero hosting cost on Cloudflare.}
+\resumeItem{Debugged a partner's multi-tenant CRM (React, NestJS, PostgreSQL 18), fixed its build blockers in 2 merged PRs and had it live in one day at zero cost with Docker on Northflank and Neon.}
+\resumeItem{Turned the owners' needs into an AI spec for their CRM: an LLM reviews customer chats and flags tone, wrong info and missed sales with quoted evidence, and owners confirm or dismiss each flag.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -125,16 +125,22 @@
 {Tbarak Textiles}{Cairo, Egypt}
 \resumeItemListStart
 \resumeItem{Built tbarak.org in Next.js and TypeScript for a Cairo textile manufacturer, with a git-based CMS (Keystatic) the owner's team edits without a developer, at zero monthly hosting cost on Cloudflare Pages.}
-\resumeItem{Led a performance pass that raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\%, tracing a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs.}
-\resumeItem{Built a bot-resistant contact form: a Next.js route handler chaining a honeypot, Zod and phone validation, Upstash rate limiting and Cloudflare Turnstile before Resend emails.}
-\resumeItem{When the owner ruled out server fees, re-architected the site as a static export with WhatsApp contact and kept the form on its own branch, acting as the technical voice between him, the designer and a DevOps engineer.}
+\resumeItem{Traced a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs; the fix raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\%.}
+\resumeItem{Re-architected the site as a static export when the owner ruled out server fees.}
 \resumeItemListEnd
 
 \resumeSubheading
 {Customer Service Agent}{Jul 2026 -- Present}
 {Concentrix}{Cairo, Egypt}
 \resumeItemListStart
-\resumeItem{Explored the software architecture of a top global tech company's enterprise CRM while resolving English cases in it under pressure and conflicting demands, as one of the floor's top performers in my first corporate job.}
+\resumeItem{Explored the software architecture of a top global tech company's enterprise CRM while resolving English cases in it under pressure and conflicting demands, as one of the floor's top performers.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Freelance Frontend Developer}{May 2025}
+{Revolution Media}{Remote}
+\resumeItemListStart
+\resumeItem{Built an e-commerce storefront in React 19, Vite and Tailwind CSS 4: product pages, cart and login.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -146,20 +152,25 @@
 \resumeProjectHeading
 {\lnk{https://github.com/Solimany04/AI-Platform}{\textbf{AI Task Platform}} $|$ {\small Django, DRF, Channels, PostgreSQL, Celery, Redis, Docker, Next.js}}{May 2026 -- Present}
 \resumeItemListStart
-\resumeItem{Built a bring-your-own-compute AI platform for MUST University's Faculty of Pharmacy (volunteer): Django and Next.js send jobs via WebSocket to a user's PC running a local LLM, so no AI provider ever sees the data.}
-\resumeItem{Built a versioned REST API with hashed keys, idempotent jobs, rate limits, paging and OpenAPI docs.}
-\resumeItem{Moved delivery to Celery and Redis with retries, backoff and scheduled reapers that requeue stuck jobs.}
-\resumeItem{Load-tested with Locust and 40 simulated workers on 10K jobs: 517 jobs/min end to end, zero duplicate claims; 4 server processes lifted reads from 52.9 to 120 req/s and p95 from 770 to 240 ms.}
-\resumeItem{Added private chat summaries and semantic search that run on the user's PC; 247 tests, CI on every PR.}
+\resumeItem{Built an AI platform end to end for MUST University's Faculty of Pharmacy (volunteer): a Django API and Next.js app send jobs over WebSockets to users' PCs, so no AI provider ever sees the data.}
+\resumeItem{Moved delivery from threads to Celery and Redis with retries and backoff; PostgreSQL row locks stop two workers claiming one job, and scheduled reapers requeue stuck jobs.}
+\resumeItem{Load-tested with Locust and 40 simulated workers: 2,000 jobs at 517 jobs/min with zero duplicate claims; 4 server processes cut p95 from 770 to 240 ms on a 10K-job database.}
 \resumeItemListEnd
 
 \resumeProjectHeading
-{\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ {\small Django, Channels, PostgreSQL, Next.js, MCP}}{Nov -- Dec 2026}
+{\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ {\small MCP, Django, Channels, PostgreSQL, Next.js}}{Nov -- Dec 2026}
 \resumeItemListStart
-\resumeItem{Built a Django, DRF and PostgreSQL backend for a web dashboard where users send prompts to their own PC and keep a job history, gallery and prompt library, with device and site status pushed live over WebSockets.}
-\resumeItem{Kept job state correct across PC reconnects; images reach the dashboard 1.8 s after upload (simulated).}
-\resumeItem{Built backend, frontend and PC link in parallel on one API contract; cross-testing caught a reconnect loop.}
-\resumeItem{Bridged Claude to the user's signed-in Gemini (3 more sites in beta) through an MCP server and a Manifest V3 extension, with hub/peer election so server copies share one browser link; 240 tests.}
+\resumeItem{Gave Claude the use of a user's own signed-in Gemini account, which has no API (3 more sites in beta).}
+\resumeItem{Built an MCP server and a Manifest V3 Chrome extension that let several server copies share one browser link.}
+\resumeItem{Kept job state correct through PC reconnects, with images on the dashboard in 1.8 s (simulated); 240 tests.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/School-Management-System}{\textbf{School Management System}} $|$ {\small DRF, PostgreSQL, Next.js, GitHub Actions}}{Dec 2025 -- Present}
+\resumeItemListStart
+\resumeItem{Led the AI-agent build of a live system for a school's admins, teachers, students and parents.}
+\resumeItem{Directed a Django REST API with 4 server-enforced roles, and CI/CD with a preview database for every PR.}
+\resumeItem{Took v1.0 to production in 3 days, with 28 merged PRs and 450 tests run on every PR.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
