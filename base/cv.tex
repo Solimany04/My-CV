@@ -125,8 +125,8 @@
 {Tbarak Textiles}{Cairo, Egypt}
 \resumeItemListStart
 \resumeItem{Built tbarak.org in Next.js and TypeScript for a Cairo textile manufacturer, with a git-based CMS (Keystatic) the owner's team edits without a developer, at zero monthly hosting cost on Cloudflare Pages.}
-\resumeItem{Traced a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs; the fix raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\%.}
-\resumeItem{Re-architected the site as a static export when the owner ruled out server fees.}
+\resumeItem{Raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65\% by tracing a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs.}
+\resumeItem{Re-architected the site as a static export when the owner ruled out server fees, keeping hosting at \$0.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -153,24 +153,24 @@
 {\lnk{https://github.com/Solimany04/AI-Platform}{\textbf{AI Task Platform}} $|$ {\small Django, DRF, Channels, PostgreSQL, Celery, Redis, Docker, Next.js}}{May 2026 -- Present}
 \resumeItemListStart
 \resumeItem{Built an AI platform end to end for MUST University's Faculty of Pharmacy (volunteer): a Django API and Next.js app send jobs over WebSockets to users' PCs, so no AI provider ever sees the data.}
-\resumeItem{Moved delivery from threads to Celery and Redis with retries and backoff; PostgreSQL row locks stop two workers claiming one job, and scheduled reapers requeue stuck jobs.}
-\resumeItem{Load-tested with Locust and 40 simulated workers: 2,000 jobs at 517 jobs/min with zero duplicate claims; 4 server processes cut p95 from 770 to 240 ms on a 10K-job database.}
+\resumeItem{Moved job delivery from threads to Celery and Redis with retries and backoff, so stuck jobs are requeued on schedule and PostgreSQL row locks stop two workers claiming the same one.}
+\resumeItem{Cut p95 response time from 770 to 240 ms on a 10K-job database with 4 server processes; Locust load tests with 40 simulated workers reached 517 jobs/min with zero duplicate claims.}
 \resumeItemListEnd
 
 \resumeProjectHeading
 {\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ {\small MCP, Django, Channels, PostgreSQL, Next.js}}{Nov -- Dec 2026}
 \resumeItemListStart
-\resumeItem{Gave Claude the use of a user's own signed-in Gemini account, which has no API (3 more sites in beta).}
-\resumeItem{Built an MCP server and a Manifest V3 Chrome extension that let several server copies share one browser link.}
-\resumeItem{Kept job state correct through PC reconnects, with images on the dashboard in 1.8 s (simulated); 240 tests.}
+\resumeItem{Gave Claude the use of a user's own signed-in Gemini account, which has no API, by building an MCP server and a Manifest V3 Chrome extension (3 more sites in beta).}
+\resumeItem{Designed a hub/peer election so several MCP server copies can share one browser link.}
+\resumeItem{Kept job state correct when the PC drops and reconnects, backed by 240 automated tests.}
 \resumeItemListEnd
 
 \resumeProjectHeading
 {\lnk{https://github.com/Solimany04/School-Management-System}{\textbf{School Management System}} $|$ {\small DRF, PostgreSQL, Next.js, GitHub Actions}}{Dec 2025 -- Present}
 \resumeItemListStart
-\resumeItem{Led the AI-agent build of a live system for a school's admins, teachers, students and parents.}
-\resumeItem{Directed a Django REST API with 4 server-enforced roles, and CI/CD with a preview database for every PR.}
-\resumeItem{Took v1.0 to production in 3 days, with 28 merged PRs and 450 tests run on every PR.}
+\resumeItem{Led the AI-agent build of a live system for a school's admins, teachers, students and parents as product owner and reviewer, taking v1.0 to production in 3 days.}
+\resumeItem{Secured access for 4 user roles with server-side checks, backed by permission tests for every role.}
+\resumeItem{Set up GitHub Actions CI/CD that runs 450 tests and opens a preview with its own database on every PR.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd

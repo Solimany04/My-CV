@@ -27,13 +27,13 @@ Budget: about 12 tool calls. If a step needs more, say why on the checklist.
 - The summary is 2 lines, specific to this job, and could not sit on anyone else's CV. Nothing tacked on at the end.
 - No fact twice. No keyword that he could not talk about for two minutes.
 
-## Structure of each entry (his rule, 2026-12-23)
+## Structure of each entry (his rule, 2026-12-23: follow the popular standard)
 
-- **Every project has exactly 3 bullets, in this order:** the problem and who had it, the method, the result with a number. Take them from the `story` keys in the bank; choose the method and result this post cares about most. Never mark one optional: if the page overflows, drop a job bullet or a whole project.
-- **A job covers several pieces of work,** so each bullet is its own short story: what was wrong or needed, what he did, what changed. eksaudi and Tbarak have the same number of bullets, 3 when they fit and 2 when they do not.
-- Concentrix, Revolution Media, the robot and the university AI projects keep 1 bullet.
+- **Every bullet follows Action + Problem + Result inside the one bullet:** a strong verb, what was needed or built and how, then what changed. Lead with the result when it has a strong number (Google's X-Y-Z: accomplished X, measured by Y, by doing Z).
+- Never invent a result. No number means say what now works. If he never gave a result, ask him for it in the final reply.
+- **Every main project (platform, pab, school) has 3 bullets,** most relevant to the post first. Never mark one optional: if the page overflows, drop a job bullet or a whole project.
+- eksaudi and Tbarak have the same number of bullets, 3 when they fit and 2 when they do not. Concentrix, Revolution Media, the robot and the university AI projects keep 1.
 - An "In progress:" bullet comes after the 3 and does not count.
-- Never print the words Problem, Method or Result, and never invent a result. No number means say what now works.
 
 ## His rules
 
@@ -62,7 +62,7 @@ keywords = ["Python", "REST API"]       # 25 to 35 real terms from the post, for
 [[projects]]                            # also [[experience]] and [[education]]
 use = "platform"                        # section name in base/bank.toml
 stack = "Python, Django, PostgreSQL"    # optional override
-bullets = ["what2", "api2", "load2"]    # problem, method, result; in jobs "?key" may be dropped to fit
+bullets = ["what2", "api2", "load2"]    # 3 per main project; in jobs "?key" may be dropped to fit
 text = { api2 = "Reworded bullet, same facts." }   # optional
 
 [skills]
