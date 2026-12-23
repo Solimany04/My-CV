@@ -5,3 +5,4 @@ One folder per job: `<YYYY-MM>-<company>-<role>/` with `job.md`, `plan.toml`, `c
 
 | Date | Company | Role | Folder | Status |
 | --- | --- | --- | --- | --- |
+| 2026-12-23 | Confidential (New Cairo) | IT Intern | [2026-12-confidential-it-intern](2026-12-confidential-it-intern/) | ready |

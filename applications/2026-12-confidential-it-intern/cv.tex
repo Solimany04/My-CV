@@ -1,0 +1,184 @@
+%-------------------------
+% Base CV for any technical role (full-stack, backend, frontend, AI)
+% Plain single-column layout in Carlito (same widths as Calibri). Compile with XeLaTeX.
+% Structure derived from Jake Gutierrez's resume template (MIT).
+% A4 for the European market. Tailor per job in applications/<folder>/cv.tex.
+%-------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{fontspec}
+\setmainfont{Carlito}[Ligatures={TeX,NoCommon}]
+\linespread{0.93}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+\hypersetup{
+  pdftitle={Abdelrhman Sherif Mahmoud - CV},
+  pdfauthor={Abdelrhman Sherif Mahmoud},
+  pdfsubject={IT Intern},
+  pdfkeywords={IT, Networking, TCP/IP, Linux, Windows, troubleshooting, hardware, Docker, cloud, PostgreSQL, SQL, security, monitoring, deployment, CI/CD, GitHub Actions, Python, operating systems, technical support, users, Active Directory, Windows Server, backup, servers, documentation}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections
+\titleformat{\section}{
+  \vspace{-4pt}\bfseries\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \small #3 & \small #4 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      #1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemi{\small\textbullet}
+\renewcommand\labelitemii{\small\textbullet}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% A short underlined link
+\newcommand{\lnk}[2]{\href{#1}{#2}}
+
+%-------------------------------------------
+\begin{document}
+
+\begin{center}
+  \textbf{\LARGE Abdelrhman Sherif Mahmoud} \\ \vspace{4pt}
+  \small IT Intern $|$ Networking, Linux, Windows, Docker $|$ Cairo, Egypt $|$ Available for 6 months \\ \vspace{2pt}
+  \small +201152563361 $|$ \lnk{mailto:abdurrahman.sherif.24@outlook.com}{abdurrahman.sherif.24@outlook.com} $|$
+  \lnk{https://linkedin.com/in/abdurrahman-sherif}{linkedin.com/in/abdurrahman-sherif} $|$
+  \lnk{https://github.com/Solimany04}{github.com/Solimany04}
+\end{center}
+
+\section{Summary}
+\begin{itemize}[leftmargin=0in, label={}]
+  \small{\item{Computer Science graduate (2026) who troubleshoots real systems end to end, from a CPU-level Windows crash to live worker outages, and supports demanding users in English every day at Concentrix.}}
+\end{itemize}
+
+\section{Projects}
+\resumeSubHeadingListStart
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/AI-Platform}{\textbf{AI Task Platform}} $|$ {\small Python, Django, PostgreSQL, Redis, Docker, Windows, Linux}}{May 2026 -- Present}
+\resumeItemListStart
+\resumeItem{Diagnosed a Windows crash (0xc000001d) on a user's PC down to the CPU: new library builds needed AVX-512 instructions the processor lacks; pinned a compatible build so the PC ran jobs again.}
+\resumeItem{Set up monitoring for live worker PCs so failures surface before users report them: 30 s heartbeats flag an offline PC within 90 s, reconnects back off and a reaper re-queues stuck jobs.}
+\resumeItem{Built an LLM platform for MUST University's Faculty of Pharmacy (volunteer): a Django orchestrator sends AI jobs over WebSocket to models on users' own PCs, so no AI provider ever sees the data.}
+\resumeItemListEnd
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/School-Management-System}{\textbf{School Management System}} $|$ {\small DRF, PostgreSQL, Next.js, GitHub Actions}}{Dec 2025 -- Present}
+\resumeItemListStart
+\resumeItem{Set up CI/CD in GitHub Actions: lint, type checks and 450 tests on every PR, migrate-then-deploy, and a preview environment with its own database branch per PR, at \$0 hosting.}
+\resumeItem{Secured it with session cookies and CSRF for browsers, rotating JWTs for services and role checks on the server, with permission tests for every role.}
+\resumeItem{Led the AI-agent build of a live system for a school's admins, teachers, students and parents as product owner and reviewer, taking v1.0 to production in 3 days.}
+\resumeItemListEnd
+\resumeProjectHeading
+{\textbf{ESP32 Robot} $|$ {\small C++, ESP32}}{Course project}
+\resumeItemListStart
+\resumeItem{Built a robot's hardware and programmed its ESP32 to take wireless commands from a phone.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Experience}
+\resumeSubHeadingListStart
+\resumeSubheading
+{Customer Service Agent}{Jul 2026 -- Present}
+{Concentrix}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Explored the software architecture of a top global tech company's enterprise CRM while resolving English cases in it under pressure and conflicting demands, as one of the floor's top performers.}
+\resumeItemListEnd
+\resumeSubheading
+{\lnk{https://eksaudi.com}{IT and Software Engineer}}{Oct 2026 -- Dec 2026}
+{eksaudi}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Deployed a partner's multi-tenant CRM (React, NestJS, PostgreSQL 18) to production in one day at zero cost with Docker on Northflank and Neon, after 2 merged PRs fixed its build blockers.}
+\resumeItem{Rebuilt eksaudi.com for a 27-year-old Cairo blanket shop as a Next.js 16 and TypeScript static site with Tailwind v4 and shadcn/ui, type-checked on every build, at zero hosting cost on Cloudflare.}
+\resumeItemListEnd
+\resumeSubheading
+{\lnk{https://tbarak.org}{IT and Software Engineer}}{Jan 2026 -- Oct 2026}
+{Tbarak Textiles}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{When the owner ruled out server fees, re-architected the site as a static export, acting as the technical voice between him, the designer and a DevOps engineer.}
+\resumeItem{Trained the owner's team in person; with no ads, the site brought about 30 inbound B2B inquiries.}
+\resumeItemListEnd
+\resumeSubheading
+{Freelance Frontend Developer}{May 2025}
+{Revolution Media}{Remote}
+\resumeItemListStart
+\resumeItem{Built an e-commerce storefront in React 19, Vite and Tailwind CSS 4: product pages, cart and login.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Education and Training}
+\resumeSubHeadingListStart
+\resumeSubheading
+{6th of October University}{Graduated 2026}
+{B.Sc. Computer Science \& Information Systems (AI Department)}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Coursework: Networks (TCP/IP, OSI), Operating Systems (Linux), Computer Security, SQL, Cloud.}
+\resumeItemListEnd
+\resumeProjectHeading
+{\textbf{DEPI} $|$ {\small Software Engineer Trainee, React track; dark mode for the team's TaskLeed app}}{Oct 2024 -- May 2025}
+\resumeProjectHeading
+{\textbf{NVIDIA AI for All: Generative AI} $|$ {\small LangGraph agents, LangChain, tool calling, OpenAI API}}{Sep 2025}
+\resumeSubHeadingListEnd
+
+\section{Skills}
+\begin{itemize}[leftmargin=0in, label={}]
+  \small{\item{
+    \textbf{IT and Networking}{: TCP/IP, OSI model, Windows and Linux, hardware troubleshooting, server monitoring, security} \\
+    \textbf{Systems and Cloud}{: Docker, GitHub Actions CI/CD, Cloudflare, Northflank, Neon, PostgreSQL, Redis, Git} \\
+    \textbf{Programming}{: Python, Django, SQL, TypeScript, Next.js, React, C++ (ESP32)} \\
+    \textbf{Soft Skills}{: Fluent English, user support under pressure, explaining tech to non-technical owners} \\
+    \textbf{In Progress}{: Active Directory and Windows Server, CCNA networking, ITIL help desk practice}
+  }}
+\end{itemize}
+
+\end{document}
