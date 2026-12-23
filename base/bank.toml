@@ -142,6 +142,17 @@ note = "Hardware, embedded or IT posts only."
 [robot.b]
 build1 = "Built a robot's hardware and programmed its ESP32 to take wireless commands from a phone."
 
+[homelab]
+kind = "project"
+title = "Home PC and Network Setup"
+stack = "PC Hardware, Windows, Linux, PowerShell"
+dates = "Personal"
+note = "IT posts only. His own PCs and home network (stated 2026-12-20): never imply an office, clients or paid work. No printer work stated."
+[homelab.b]
+pc1 = "Build my own PCs and debug their hardware, connectivity and network faults without outside help."
+net1 = "Set up my home network end to end: router, Wi-Fi and cabling."
+admin1 = "Manage Windows and Linux user accounts and permissions; wrote a PowerShell script that scans disk usage."
+
 [ml]
 kind = "project"
 title = "University AI Projects"
