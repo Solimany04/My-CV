@@ -13,10 +13,11 @@ Budget: about 12 tool calls. If a step needs more, say why on the checklist.
    - The lead: which single entry should they remember, and why.
    - What on his CV is noise for this reader.
 3. **Write `plan.toml`** from that brief (format below). Pick bullets by key, best first, and mark the weakest ones optional with `?`. Rewrite a bullet with `text` when the post's own words fit the same fact better. Save the post's key content as `job.md`.
+   **Then stop for his review (his rule, 2026-12-20).** Before any LaTeX, send him the bullets by entry, marked KEEP, MAYBE or DROP with a short reason, including the bank bullets you left out. Ask about any requirement you would call a gap. Build only after he approves.
 4. **Build:** `python3 tools/cv.py build applications/<folder>`. It installs LaTeX, drops optional bullets until one page fits, and reports keywords, overflow and awkward lines. Fix what it reports in one pass. Do not hand-edit `cv.tex`.
 5. **Look at the page once** (`pdftoppm -r 80 -png`), then judge it as the hiring manager with the checks below. Rewrite what fails and rebuild.
 6. **Deliver:** `python3 tools/cv.py log applications/<folder>`, commit, push, open the PR and merge it (his standing instruction, 2026-12-21: he never merges a CV himself). Do not watch the PR. Do not write to the knowledge base doc.
-7. **Reply** with the PDF and at most 8 short lines: the lead you chose and why, what you left out and why, real gaps to prepare for, and only questions whose answer would change this CV (at most 2). Never stop to ask before delivering.
+7. **Reply** with the PDF and at most 8 short lines: the lead you chose and why, what you left out and why, real gaps to prepare for, and anything he left unanswered that would change this CV.
 
 ## Quality checks (step 5)
 
