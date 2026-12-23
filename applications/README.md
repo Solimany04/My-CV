@@ -1,3 +1,7 @@
 # Applications
 
-One folder per job: `<YYYY-MM>-<company>-<role>/` with `job.md`, `cv.tex`, `cv.pdf`, `notes.md`. See `../CLAUDE.md` -> Mode 3.
+One folder per job: `<YYYY-MM>-<company>-<role>/` with `job.md`, `plan.toml`, `cv.tex`, `cv.pdf`, `notes.md`. How to make one: `../TAILORING.md`.
+`python3 tools/cv.py log` adds the row below. CVs made before 2026-12-23 are listed in the Applications tab of the knowledge base.
+
+| Date | Company | Role | Folder | Status |
+| --- | --- | --- | --- | --- |
