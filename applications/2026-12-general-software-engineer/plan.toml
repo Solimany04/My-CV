@@ -1,9 +1,9 @@
 company = "General"
 job_title = "Software Engineer"
 headline = ["Software Engineer", "Python, Django, TypeScript, React", "Cairo, Egypt", "Open to Relocation"]
-summary = "Software engineer who works from the root cause: I measure, trace and test until a slow page, a stuck job or a broken build is explained, then ship the fix across Python, Django, TypeScript and React."
+summary = "Software engineer who finds the root cause of slow pages, stuck jobs and broken builds, then ships the fix in Python, Django and React. Fluent in English, I work directly with clients to turn their needs into working software."
 order = ["Projects", "Experience", "Education and Training"]
-keywords = ["Software Engineer", "Python", "Django", "TypeScript", "JavaScript", "React", "Next.js", "Node.js", "SQL", "PostgreSQL", "Redis", "Celery", "REST API", "WebSocket", "Docker", "Linux", "Git", "GitHub Actions", "CI/CD", "Debugging", "Root-cause analysis", "Load testing", "Automated testing", "Concurrency", "System design", "Performance", "Operating Systems", "Networks", "C++"]
+keywords = ["Software Engineer", "Python", "Django", "TypeScript", "JavaScript", "React", "Next.js", "Node.js", "SQL", "PostgreSQL", "Redis", "Celery", "REST API", "WebSocket", "Docker", "Linux", "Git", "GitHub Actions", "CI/CD", "Debugging", "Root-cause analysis", "Load testing", "Automated testing", "Concurrency", "System design", "Performance", "Operating Systems", "Networks", "C++", "English", "Clients"]
 
 [[projects]]
 use = "platform"
