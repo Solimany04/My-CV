@@ -1,0 +1,59 @@
+company = "Confidential"
+job_title = "React.js Developer"
+headline = ["React.js Developer", "TypeScript, Next.js, REST APIs", "Cairo, Egypt", "Open to Remote"]
+summary = "React.js developer who ships responsive TypeScript sites and apps to production, from REST API to interface, and took a live client site from 61 to 94+ on mobile PageSpeed by debugging its loading."
+order = ["Experience", "Projects", "Education and Training"]
+keywords = ["React.js", "React", "JavaScript", "TypeScript", "HTML5", "CSS3", "Redux", "React Hooks", "REST API", "REST APIs", "responsive", "Git", "GitHub", "debugging", "Remote", "frontend", "Next.js", "Tailwind CSS", "production", "Developer", "components", "version control", "Vite", "performance", "tests"]
+
+[[experience]]
+use = "tbarak"
+bullets = ["site2", "perf2", "?static2"]
+[experience.text]
+site2 = "Built tbarak.org, a responsive React and Next.js site in TypeScript for a Cairo textile manufacturer, with a git-based CMS the owner's team edits without a developer, at zero monthly hosting cost."
+perf2 = "Raised mobile PageSpeed from 61 to 94--97 and cut page weight by 65% by debugging a 1--2 s first-paint stall in Chrome performance traces and tracing it to font loading over 57 test runs."
+
+[[experience]]
+use = "eksaudi"
+bullets = ["site2", "crmdebug2", "?orders1"]
+[experience.text]
+site2 = "Rebuilt eksaudi.com for a 27-year-old Cairo blanket shop in React, Next.js 16 and TypeScript with Tailwind CSS and shadcn/ui components, type-checked on every build, at zero hosting cost."
+orders1 = "Led a team of 7 that took the shop online with its owner and reached 100+ orders in 15 days."
+
+[[experience]]
+use = "revolution"
+bullets = ["store1"]
+
+[[experience]]
+use = "concentrix"
+bullets = ["fde2"]
+
+[[projects]]
+use = "school"
+stack = "React 19, Next.js 16, TypeScript, Django REST API, PostgreSQL"
+bullets = ["fullstack2", "ci2", "roles1"]
+[projects.text]
+fullstack2 = "Delivered a live system for a school's admins, teachers, students and parents by directing AI coding agents: role-based React 19 views in TypeScript over a Django REST API, with v1.0 out in 3 days."
+
+[[projects]]
+use = "platform"
+stack = "Next.js, React, Python, Django, PostgreSQL, Redis, Docker"
+bullets = ["fullstack2", "api2", "agents1"]
+
+[[education]]
+use = "university"
+bullets = ["course1"]
+
+[[education]]
+use = "depi"
+bullets = []
+
+[[education]]
+use = "nvidia"
+bullets = []
+
+[skills]
+"Frontend" = "React.js, React Hooks, Next.js, JavaScript, TypeScript, HTML5, CSS3, Tailwind CSS, shadcn/ui, Vite, responsive design"
+"Backend and APIs" = "REST APIs, WebSockets, Python, Django, PostgreSQL, SQL"
+"Tools" = "Git version control, GitHub, GitHub Actions, Docker, Chrome DevTools, Claude Code"
+"Spoken Languages" = "English (fluent), German (actively learning), Arabic (native)"
+"In Progress" = "Redux Toolkit"
