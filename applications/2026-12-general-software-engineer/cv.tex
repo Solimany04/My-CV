@@ -1,0 +1,187 @@
+%-------------------------
+% Base CV for any technical role (full-stack, backend, frontend, AI)
+% Plain single-column layout in Carlito (same widths as Calibri). Compile with XeLaTeX.
+% Structure derived from Jake Gutierrez's resume template (MIT).
+% A4 for the European market. Tailor per job in applications/<folder>/cv.tex.
+%-------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{fontspec}
+\setmainfont{Carlito}[Ligatures={TeX,NoCommon}]
+\linespread{0.93}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+\hypersetup{
+  pdftitle={Abdelrhman Sherif Mahmoud - CV},
+  pdfauthor={Abdelrhman Sherif Mahmoud},
+  pdfsubject={Software Engineer},
+  pdfkeywords={Software Engineer, Python, Django, TypeScript, JavaScript, React, Next.js, Node.js, SQL, PostgreSQL, Redis, Celery, REST API, WebSocket, Docker, Linux, Git, GitHub Actions, CI/CD, Debugging, Root-cause analysis, Load testing, Automated testing, Concurrency, System design, Performance, Operating Systems, Networks, C++}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections
+\titleformat{\section}{
+  \vspace{-4pt}\bfseries\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \small #3 & \small #4 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      #1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemi{\small\textbullet}
+\renewcommand\labelitemii{\small\textbullet}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% A short underlined link
+\newcommand{\lnk}[2]{\href{#1}{#2}}
+
+%-------------------------------------------
+\begin{document}
+
+\begin{center}
+  \textbf{\LARGE Abdelrhman Sherif Mahmoud} \\ \vspace{4pt}
+  \small Software Engineer $|$ Python, Django, TypeScript, React $|$ Cairo, Egypt $|$ Open to Relocation \\ \vspace{2pt}
+  \small +201152563361 $|$ \lnk{mailto:abdurrahman.sherif.24@outlook.com}{abdurrahman.sherif.24@outlook.com} $|$
+  \lnk{https://linkedin.com/in/abdurrahman-sherif}{linkedin.com/in/abdurrahman-sherif} $|$
+  \lnk{https://github.com/Solimany04}{github.com/Solimany04}
+\end{center}
+
+\section{Summary}
+\begin{itemize}[leftmargin=0in, label={}]
+  \small{\item{Software engineer who works from the root cause: I measure, trace and test until a slow page, a stuck job or a broken build is explained, then ship the fix across Python, Django, TypeScript and React.}}
+\end{itemize}
+
+\section{Projects}
+\resumeSubHeadingListStart
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/AI-Platform}{\textbf{AI Task Platform}} $|$ {\small Python, Django, DRF, PostgreSQL, Celery, Redis, Docker, Next.js}}{May 2026 -- Present}
+\resumeItemListStart
+\resumeItem{Built an LLM platform for MUST University's Faculty of Pharmacy (volunteer): a Django orchestrator sends AI jobs over WebSocket to models on users' own PCs, so no AI provider ever sees the data.}
+\resumeItem{Cut p95 response time from 770 to 240 ms on a 10K-job database with 4 server processes; Locust load tests with 40 simulated workers reached 517 jobs/min with zero duplicate claims.}
+\resumeItem{Moved job delivery from threads to Celery and Redis with retries and backoff, so stuck jobs are requeued on schedule and PostgreSQL row locks stop two workers claiming the same one.}
+\resumeItemListEnd
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/PAB}{\textbf{PAB -- Personal Account GenAI Bridge}} $|$ {\small MCP, Node.js, Chrome Extension, Django}}{Nov -- Dec 2026}
+\resumeItemListStart
+\resumeItem{Gave Claude the use of a user's own signed-in Gemini account, which has no API, by building an MCP server and a Manifest V3 Chrome extension (3 more sites in beta).}
+\resumeItem{Designed a hub/peer election so several MCP server copies can share one browser link.}
+\resumeItem{Kept job state correct when the PC drops and reconnects, backed by 240 automated tests.}
+\resumeItemListEnd
+\resumeProjectHeading
+{\lnk{https://github.com/Solimany04/School-Management-System}{\textbf{School Management System}} $|$ {\small DRF, PostgreSQL, Next.js, GitHub Actions}}{Dec 2025 -- Present}
+\resumeItemListStart
+\resumeItem{Enforced integrity in PostgreSQL with check and unique constraints, no-overlap lesson rules and transactional user creation; added N+1 query guards to every list endpoint.}
+\resumeItem{Set up GitHub Actions CI/CD that runs 450 tests and opens a preview with its own database on every PR.}
+\resumeItem{Secured access for 4 user roles with server-side checks, backed by permission tests for every role.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Experience}
+\resumeSubHeadingListStart
+\resumeSubheading
+{\lnk{https://eksaudi.com}{Software Engineer}}{Oct 2026 -- Dec 2026}
+{eksaudi}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Debugged a partner's multi-tenant CRM (React, NestJS, PostgreSQL 18), fixed its build blockers in 2 merged PRs and had it live in one day at zero cost with Docker on Northflank and Neon.}
+\resumeItem{Rebuilt eksaudi.com for a 27-year-old Cairo blanket shop as a Next.js 16 and TypeScript static site with Tailwind v4 and shadcn/ui, type-checked on every build, at zero hosting cost on Cloudflare.}
+\resumeItemListEnd
+\resumeSubheading
+{\lnk{https://tbarak.org}{Software Engineer}}{Jan 2026 -- Oct 2026}
+{Tbarak Textiles}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Raised mobile PageSpeed of a textile manufacturer's site, tbarak.org, from 61 to 94--97 by tracing a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs; page weight fell 65\%.}
+\resumeItem{Re-architected the site as a static export when the owner ruled out server fees, keeping hosting at \$0.}
+\resumeItemListEnd
+\resumeSubheading
+{Customer Service Agent}{Jul 2026 -- Present}
+{Concentrix}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Explored the software architecture of a top global tech company's enterprise CRM while resolving English cases in it under pressure and conflicting demands, as one of the floor's top performers.}
+\resumeItemListEnd
+\resumeSubheading
+{Freelance Frontend Developer}{May 2025}
+{Revolution Media}{Remote}
+\resumeItemListStart
+\resumeItem{Built an e-commerce storefront in React 19, Vite and Tailwind CSS 4: product pages, cart and login.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Education and Training}
+\resumeSubHeadingListStart
+\resumeSubheading
+{6th of October University}{Graduated 2026}
+{B.Sc. Computer Science \& Information Systems (AI Department)}{Cairo, Egypt}
+\resumeItemListStart
+\resumeItem{Coursework: Machine Learning, MLOps, SQL, Operating Systems (Linux), Networks (TCP/IP), Cloud.}
+\resumeItemListEnd
+\resumeProjectHeading
+{\textbf{DEPI} $|$ {\small Software Engineer Trainee, React track; dark mode for the team's TaskLeed app}}{Oct 2024 -- May 2025}
+\resumeProjectHeading
+{\textbf{NVIDIA AI for All: Generative AI} $|$ {\small LangGraph agents, LangChain, tool calling, OpenAI API}}{Sep 2025}
+\resumeSubHeadingListEnd
+
+\section{Skills}
+\begin{itemize}[leftmargin=0in, label={}]
+  \small{\item{
+    \textbf{Problem Solving}{: Debugging, root-cause analysis, performance profiling, load testing (Locust), concurrency, system design} \\
+    \textbf{Languages}{: Python, TypeScript, JavaScript, SQL, C++} \\
+    \textbf{Backend and Data}{: Django, Django REST Framework, Node.js, REST API design, WebSockets, Celery, PostgreSQL, Redis} \\
+    \textbf{Frontend}{: React, Next.js, Redux, Tailwind CSS} \\
+    \textbf{Tools}{: Git, GitHub Actions (CI/CD), Docker, Linux, automated testing, Claude Code} \\
+    \textbf{Spoken}{: Arabic (native), English (fluent), German (actively learning)}
+  }}
+\end{itemize}
+
+\end{document}
