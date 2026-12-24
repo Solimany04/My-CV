@@ -1,0 +1,54 @@
+company = "General"
+job_title = "Software Engineer"
+headline = ["Software Engineer", "Python, Django, TypeScript, React", "Cairo, Egypt", "Open to Relocation"]
+summary = "Software engineer who works from the root cause: I measure, trace and test until a slow page, a stuck job or a broken build is explained, then ship the fix across Python, Django, TypeScript and React."
+order = ["Projects", "Experience", "Education and Training"]
+keywords = ["Software Engineer", "Python", "Django", "TypeScript", "JavaScript", "React", "Next.js", "Node.js", "SQL", "PostgreSQL", "Redis", "Celery", "REST API", "WebSocket", "Docker", "Linux", "Git", "GitHub Actions", "CI/CD", "Debugging", "Root-cause analysis", "Load testing", "Automated testing", "Concurrency", "System design", "Performance", "Operating Systems", "Networks", "C++"]
+
+[[projects]]
+use = "platform"
+bullets = ["what2", "load2", "queue2"]
+
+[[projects]]
+use = "pab"
+bullets = ["mcp2", "hub1", "state1"]
+
+[[projects]]
+use = "school"
+bullets = ["data2", "ci1", "roles1"]
+
+[[experience]]
+use = "eksaudi"
+bullets = ["crmdebug2", "site2"]
+
+[[experience]]
+use = "tbarak"
+bullets = ["perf2", "static1"]
+[experience.text]
+perf2 = "Raised mobile PageSpeed of a textile manufacturer's site, tbarak.org, from 61 to 94--97 by tracing a 1--2 s first-paint stall to font loading with Chrome traces and 57 test runs; page weight fell 65%."
+
+[[experience]]
+use = "concentrix"
+bullets = ["tech2"]
+
+[[experience]]
+use = "revolution"
+bullets = ["store1"]
+
+[[education]]
+use = "university"
+bullets = ["course1"]
+
+[[education]]
+use = "depi"
+
+[[education]]
+use = "nvidia"
+
+[skills]
+"Problem Solving" = "Debugging, root-cause analysis, performance profiling, load testing (Locust), concurrency, system design"
+"Languages" = "Python, TypeScript, JavaScript, SQL, C++"
+"Backend and Data" = "Django, Django REST Framework, Node.js, REST API design, WebSockets, Celery, PostgreSQL, Redis"
+"Frontend" = "React, Next.js, Redux, Tailwind CSS"
+"Tools" = "Git, GitHub Actions (CI/CD), Docker, Linux, automated testing, Claude Code"
+"Spoken" = "Arabic (native), English (fluent), German (actively learning)"
