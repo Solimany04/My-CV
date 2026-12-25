@@ -1,0 +1,61 @@
+company = "zvoove"
+job_title = "Forward Deployed Engineer"
+headline = ["Forward Deployed Engineer", "AI Coding Agents, React, TypeScript, Python", "Cairo, Egypt", "Open to Relocation"]
+summary = "Engineer who takes customer problems from on-site interview to production: I write the specs, direct AI coding agents, review and test what they build, and own what ships."
+order = ["Projects", "Experience", "Education and Training"]
+keywords = ["Forward Deployed Engineer", "coding agents", "specs", "spec-driven", "tests", "quality gate", "production", "requirements", "customer", "hallucinat", "architecture", "integration", "REST API", "data privacy", "Responsible AI", "AWS", "React", "TypeScript", "CRM", "B2B", "German", "English", "feedback", "workflows", "deterministic", "CI/CD"]
+
+[[projects]]
+use = "platform"
+bullets = ["what2", "agents2", "eval2"]
+[projects.text]
+agents2 = "Directed AI coding agents (Claude Code) through 32 merged PRs, spec-driven: wrote the specs, reviewed every change and debugged on real hardware, with 247 tests and CI as the quality gate on every PR."
+eval2 = "Tested LLM output against the source chats, caught a hallucinated quote from a voice note and added guardrails; a strict JSON schema check skips any malformed answer, so the job still completes."
+
+[[projects]]
+use = "school"
+stack = "React, TypeScript, Next.js, DRF, PostgreSQL, GitHub Actions"
+bullets = ["led2", "ci2", "roles1"]
+[projects.text]
+led2 = "Led the AI-agent build of a live system for a school's admins, teachers, students and parents as product owner, architect and reviewer, taking v1.0 to production in 3 days."
+
+[[projects]]
+use = "pab"
+bullets = ["mcp2", "contract1", "state1"]
+
+[[experience]]
+use = "eksaudi"
+bullets = ["crmdebug2", "aireview2"]
+[experience.text]
+aireview2 = "Interviewed the owners on site and turned their needs into an AI spec for their CRM: an LLM flags tone, wrong info and missed sales in chats with quoted evidence, and owners confirm or dismiss each flag."
+
+[[experience]]
+use = "tbarak"
+bullets = ["discovery2", "adoption1"]
+
+[[experience]]
+use = "concentrix"
+bullets = ["fde2"]
+
+[[experience]]
+use = "revolution"
+bullets = ["store1"]
+
+[[education]]
+use = "university"
+bullets = ["course1"]
+
+[[education]]
+use = "depi"
+bullets = []
+
+[[education]]
+use = "nvidia"
+bullets = []
+
+[skills]
+"AI Engineering" = "Claude Code, spec-driven development, LLM evaluation, prompt engineering, RAG, MCP, LangGraph, data privacy"
+"Development" = "TypeScript, React, Next.js, Python, Django, REST API integration, PostgreSQL, SQL"
+"Delivery" = "Docker, CI/CD (GitHub Actions), automated testing, Linux, requirements interviews, user training"
+"Languages" = "English (fluent), Arabic (native), German (actively learning)"
+"In Progress" = "AWS"
