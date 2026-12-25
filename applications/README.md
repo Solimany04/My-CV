@@ -10,3 +10,4 @@ One folder per job: `<YYYY-MM>-<company>-<role>/` with `job.md`, `plan.toml`, `c
 | 2026-12-23 | Confidential | IT Specialist | [2026-12-confidential-it-specialist](2026-12-confidential-it-specialist/) | ready |
 | 2026-12-24 | Confidential | React.js Developer | [2026-12-confidential-react-js-developer](2026-12-confidential-react-js-developer/) | ready |
 | 2026-12-24 | General | Software Engineer | [2026-12-general-software-engineer](2026-12-general-software-engineer/) | ready |
+| 2026-12-25 | zvoove | Forward Deployed Engineer | [2026-12-zvoove-forward-deployed-engineer](2026-12-zvoove-forward-deployed-engineer/) | ready |
