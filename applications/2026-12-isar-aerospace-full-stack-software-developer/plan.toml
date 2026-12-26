@@ -1,0 +1,54 @@
+company = "Isar Aerospace"
+job_title = "Full Stack Software Developer"
+headline = ["Full Stack Software Developer", "React, Python, PostgreSQL", "Cairo, Egypt", "Open to Relocation"]
+summary = "Full stack developer who turns complex workflows into dependable web tools: React and TypeScript interfaces, Python REST APIs and validated PostgreSQL data, tested in CI and running in production."
+order = ["Projects", "Experience", "Education and Training"]
+keywords = ["React", "TypeScript", "Python", "PostgreSQL", "REST API", "Docker", "Linux", "Git", "CI/CD", "data modelling", "migrations", "validation", "transactional", "role-based access control", "OpenAPI", "Swagger", "FastAPI", "SQLAlchemy", "OAuth 2.0", "OpenID Connect", "YAML", "integration", "end-to-end", "automated testing", "code review", "debugging", "component libraries", "state management", "production", "software architecture", "JSON Schema"]
+
+[[projects]]
+use = "school"
+stack = "React, TypeScript, Python, Django, PostgreSQL"
+bullets = ["fullstack2", "data2", "ci2"]
+text = { fullstack2 = "Delivered a live system for a school's admins, teachers, students and parents: React 19 and TypeScript views over a Django REST API, with role-based access control enforced on the server.", data2 = "Modelled 14 related entities in PostgreSQL and kept them valid with check and unique constraints, no-overlap lesson rules and transactional user creation; query guards keep list pages fast.", ci2 = "Set up CI/CD in GitHub Actions: lint, type checks and 450 automated tests on every PR, migrations before each deploy, and a separate preview environment with its own database per PR." }
+
+[[projects]]
+use = "platform"
+bullets = ["fullstack2", "api2", "load2"]
+text = { api2 = "Designed a versioned REST API with hashed API keys, idempotent job creation, cursor pagination, rate limits and OpenAPI docs, so other tools can integrate, submit jobs and track them." }
+
+[[experience]]
+use = "eksaudi"
+bullets = ["crmdebug2", "site2"]
+text = { crmdebug2 = "Debugged a partner's multi-tenant CRM (React, NestJS, PostgreSQL 18), fixed its build blockers in 2 merged PRs and had it running in production within one day, using Docker on Northflank and Neon." }
+
+[[experience]]
+use = "tbarak"
+bullets = ["discovery2", "perf2"]
+text = { discovery2 = "Interviewed the non-technical owner on site, wrote the requirements and shipped tbarak.org with AI coding agents, a designer and a DevOps engineer: Next.js, TypeScript and a CMS his team edits themselves." }
+
+[[experience]]
+use = "concentrix"
+bullets = ["fde2"]
+
+[[experience]]
+use = "revolution"
+bullets = ["store1"]
+
+[[education]]
+use = "university"
+bullets = ["course1"]
+
+[[education]]
+use = "depi"
+bullets = []
+
+[[education]]
+use = "nvidia"
+bullets = []
+
+[skills]
+"Frontend" = "TypeScript, React, Next.js, Redux (state management), Tailwind CSS, shadcn/ui (component libraries)"
+"Backend and Data" = "Python, Django, DRF, REST API design, OpenAPI/Swagger, PostgreSQL, data modelling, migrations, Celery"
+"Delivery" = "Docker, Linux, Git, GitHub Actions (YAML), CI/CD, automated testing, end-to-end testing, code review, debugging"
+"In Progress" = "FastAPI and SQLAlchemy, OAuth 2.0 / OpenID Connect (SSO), YAML schema validation"
+"Languages" = "Arabic (native), English (fluent), German (actively learning)"
