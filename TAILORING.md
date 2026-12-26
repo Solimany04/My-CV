@@ -24,7 +24,7 @@ Budget: about 12 tool calls. If a step needs more, say why on the checklist.
 - The strongest proof for this job is in the top half. For AI, backend and forward deployed roles that is usually the AI Task Platform, so put Projects before Experience.
 - Each bullet says what he did, how, and what changed. No bullet squeezed until it reads like a telegram; drop one instead.
 - Every line would make sense to someone who has never seen his projects.
-- The summary is 2 lines, specific to this job, and could not sit on anyone else's CV. Nothing tacked on at the end.
+- The summary is 2 nearly full lines, specific to this job, and could not sit on anyone else's CV. Nothing tacked on at the end.
 - Rules serve one goal: getting him hired. Read every title, label and line as the recruiter: does it make him look smaller than his work? If following a rule or the post word for word does that, change the line.
 - No fact twice. No keyword that he could not talk about for two minutes.
 
@@ -56,7 +56,7 @@ Budget: about 12 tool calls. If a step needs more, say why on the checklist.
 company = "Acme"
 job_title = "Backend Engineer"          # title from the post, without Junior/Intern/Senior
 headline = ["Backend Engineer", "Python, Django, PostgreSQL", "Cairo, Egypt", "Open to Relocation"]
-summary = "Two lines, about 190 characters."
+summary = "Two nearly full lines, about 235 characters (a line fits about 125)."
 order = ["Projects", "Experience", "Education and Training"]
 keywords = ["Python", "REST API"]       # 25 to 35 real terms from the post, for the coverage report
 
