@@ -1,0 +1,76 @@
+company = "Rahma Medical Center"
+job_title = "IT Associate"
+headline = ["IT Associate", "SQL, Networking, Technical Support", "Cairo, Egypt"]
+summary = "Computer Science graduate who builds SQL-backed systems for non-technical staff and resolves user cases under pressure. Led a live school system with 4 user roles and built a privacy-first AI platform for a Faculty of Pharmacy."
+order = ["Projects", "Experience", "Education and Training"]
+keywords = ["IT Associate", "SQL", "databases", "PostgreSQL", "ERP", "HIS", "Hospital Information Systems", "integration", "reporting", "data checks", "technical support", "troubleshooting", "backup", "documentation", "scripting", "PowerShell", "Python", "networking", "TCP/IP", "Linux", "Windows", "Computer Science", "confidentiality", "staff", "access control"]
+
+[[projects]]
+use = "school"
+stack = "ERP-style system, PostgreSQL, Django, Next.js"
+bullets = ["led2", "data2", "roles1"]
+[projects.text]
+led2 = "Led the AI-agent build of a live ERP-style system that gives a school's admins, teachers, students and parents one shared database, as product owner and reviewer, taking v1.0 to production in 3 days."
+data2 = "Protected record accuracy with data checks inside the PostgreSQL database: check and unique constraints, rules that block overlapping lessons, and user creation that either completes fully or not at all."
+roles1 = "Set access control for 4 user roles on the server, with permission tests for every role."
+
+[[projects]]
+use = "platform"
+stack = "Python, Django, PostgreSQL, Docker"
+bullets = ["what2", "monitor2", "crash2"]
+[projects.text]
+what2 = "Built an AI platform for MUST University's Faculty of Pharmacy (volunteer) with confidentiality in mind: jobs run on models on the users' own PCs, so no AI provider ever sees the data."
+monitor2 = "Added monitoring so failures surface before users report them: an offline PC is flagged within 90 seconds and any stuck job is put back in the queue automatically."
+crash2 = "Diagnosed a Windows crash down to the CPU: a new library build needed instructions the PC lacks, so I pinned a compatible version and the software ran again."
+
+[[projects]]
+use = "homelab"
+bullets = ["admin1", "pc1", "net1"]
+
+[[projects]]
+use = "robot"
+bullets = ["?build1"]
+
+[[experience]]
+use = "concentrix"
+bullets = ["voice2"]
+[experience.text]
+voice2 = "Resolve English voice and email cases in a top global tech company's enterprise CRM, staying calm under pressure and balancing conflicting demands while customers wait for an answer."
+
+[[experience]]
+use = "eksaudi"
+title = "Software Engineer"
+bullets = ["crmdebug2", "site1"]
+[experience.text]
+crmdebug2 = "Debugged a partner's CRM (React, NestJS, PostgreSQL), fixed its build faults and had it live in one day with Docker."
+
+[[experience]]
+use = "tbarak"
+title = "Software Engineer"
+bullets = ["discovery2", "adoption1"]
+[experience.text]
+discovery2 = "Interviewed the non-technical owner on site, wrote the requirements and worked with a designer and a DevOps engineer to ship tbarak.org, with a CMS his team edits without a developer."
+adoption1 = "Trained the owner's team in person; with no ads, the site brought about 30 inbound B2B inquiries."
+
+[[experience]]
+use = "revolution"
+bullets = ["store1"]
+
+[[education]]
+use = "university"
+bullets = ["course1"]
+[education.text]
+course1 = "Coursework: Databases (SQL), Networks (TCP/IP, OSI), Operating Systems (Linux), Computer Security, Cloud."
+
+[[education]]
+use = "depi"
+
+[[education]]
+use = "nvidia"
+
+[skills]
+"Databases and Scripting" = "SQL, PostgreSQL, Python, PowerShell, JavaScript, TypeScript, Git, Docker"
+"IT and Networking" = "Technical Support, Troubleshooting, PC Hardware, Windows, Linux, TCP/IP, Routers and Wi-Fi"
+"Working with Staff" = "Requirements Gathering, Documentation, User Training, Confidentiality"
+"Learning Next" = "Hospital Information Systems (HIS), Backup and Recovery, SQL Reporting"
+"Languages" = "Arabic (native), English (fluent), German (actively learning)"
