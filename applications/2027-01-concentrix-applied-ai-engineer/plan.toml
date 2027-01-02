@@ -1,0 +1,63 @@
+company = "Concentrix"
+job_title = "Applied AI Engineer"
+headline = ["Applied AI Engineer", "Python, LLMs, RAG, AI Agents", "Cairo, Egypt", "Open to Relocation"]
+summary = "Applied AI engineer who built a privacy-first LLM platform with RAG, evaluation and guardrails, used by a university faculty. Works at Concentrix today, so knows first-hand the customer conversations that AI assistants have to get right."
+order = ["Projects", "Experience", "Education and Training"]
+keywords = ["Applied AI Engineer", "Large Language Models", "Generative AI", "Retrieval-Augmented Generation", "RAG", "embeddings", "semantic search", "vector", "function calling", "AI agents", "LangChain", "LangGraph", "OpenAI API", "prompt engineering", "evaluation", "hallucination", "guardrails", "fine-tuning", "Python", "SQL", "TypeScript", "JavaScript", "REST API", "Git", "Docker", "Kubernetes", "CI/CD", "Azure", "MLOps", "monitoring", "privacy", "latency"]
+
+[[projects]]
+use = "platform"
+bullets = ["what2", "rag2", "eval2"]
+[projects.text]
+rag2 = "Implemented retrieval-augmented generation (RAG) over chats with multilingual bge-m3 embeddings and semantic search; verified that it matches meaning across Arabic and English (0.78 for the same meaning vs 0.56 for different)."
+eval2 = "Evaluated LLM output against the source chats, caught a hallucinated quote and added guardrails; few-shot prompts and a strict JSON schema now get valid structured output from a 3B local model."
+
+[[projects]]
+use = "pab"
+bullets = ["mcp2", "backend2", "state1"]
+[projects.text]
+backend2 = "Built its Django, DRF and PostgreSQL backend, with live job status pushed over WebSockets."
+
+[[projects]]
+use = "school"
+bullets = ["led1", "ci1", "roles1"]
+[projects.text]
+led1 = "Led the AI-agent build of a live system for a school's staff, students and parents: v1.0 in 3 days."
+
+[[experience]]
+use = "concentrix"
+bullets = ["fde2"]
+[experience.text]
+fde2 = "Resolve English cases for American, European and Gulf customers in a top global tech company's enterprise CRM as one of the floor's top performers; mapped the contact center workflows that AI agents automate."
+
+[[experience]]
+use = "eksaudi"
+bullets = ["aireview2", "crm1", "?orders1"]
+
+[[experience]]
+use = "tbarak"
+bullets = ["discovery1", "form1", "?adoption1"]
+[experience.text]
+form1 = "Secured its contact form API against bots with Zod validation, Upstash rate limiting and Turnstile."
+
+[[experience]]
+use = "revolution"
+bullets = ["store1"]
+
+[[education]]
+use = "university"
+bullets = ["course1"]
+[education.text]
+course1 = "Coursework: Machine Learning, MLOps, SQL, Cloud. Fine-tuned DistilBERT for entity recognition (88.9% F1)."
+
+[[education]]
+use = "nvidia"
+
+[[education]]
+use = "depi"
+
+[skills]
+"AI" = "Large Language Models, Generative AI, RAG, embeddings, prompt engineering, function calling, AI agents, MCP, LangChain, LangGraph, OpenAI API, fine-tuning, PyTorch, Hugging Face, MLOps"
+"Languages and Backend" = "Python, SQL, TypeScript, JavaScript, Django, DRF, REST API design, WebSockets, PostgreSQL, Celery, Redis"
+"Frontend and DevOps" = "React, Next.js, Docker, CI/CD (GitHub Actions), Git, Linux, monitoring, load testing"
+"In Progress" = "Vector databases (Qdrant), Kubernetes, Azure AI (Azure OpenAI, AI Search)"
